@@ -1,0 +1,2465 @@
+{
+  "grok/une-portiere": {
+    "nom": "grok/une-portiere",
+    "source": "recu/grok/une-portiere.jpg",
+    "role": "ouverture",
+    "alt": "Un chauffeur aux gants blancs tient ouverte la portière arrière d'une berline noire",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9944ca2f587ac511",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 144,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "sans 1920 px (source de 1152 px de large après recadrage) : agrandie par le navigateur sur les très grands écrans",
+      "agrandie 1,11 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/une-portiere-640.webp",
+      "grok/une-portiere-1280.webp",
+      "grok/une-portiere-mobile-640.webp",
+      "grok/une-portiere-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/une-portiere-640.webp": 22752,
+      "grok/une-portiere-1280.webp": 54286,
+      "grok/une-portiere-mobile-640.webp": 26164,
+      "grok/une-portiere-mobile-1080.webp": 49662
+    },
+    "media": "c.media({ nom: 'grok/une-portiere', alt: \"Un chauffeur aux gants blancs tient ouverte la portière arrière d'une berline noire\", cadrage: '45% 50%', cadrageMobile: '50% 50%', sizes: '100vw', priorite: true })"
+  },
+  "grok/appel-nuit": {
+    "nom": "grok/appel-nuit",
+    "source": "recu/grok/appel-nuit.jpg",
+    "role": "section-fond",
+    "alt": "Banquette arrière en cuir gris clair, la nuit, lumières de la ville floues derrière la vitre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "194052a12598faf6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 46%"
+    },
+    "cadrage": "68% 46%",
+    "sujet": {
+      "x": 46.9,
+      "y": 11.1,
+      "l": 40.6,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.96,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-nuit-640.webp",
+      "grok/appel-nuit-1280.webp",
+      "grok/appel-nuit-1920.webp",
+      "grok/appel-nuit-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/appel-nuit-640.webp": 12112,
+      "grok/appel-nuit-1280.webp": 31698,
+      "grok/appel-nuit-1920.webp": 52346,
+      "grok/appel-nuit-mobile-640.webp": 34604
+    },
+    "media": "c.media({ nom: 'grok/appel-nuit', alt: \"Banquette arrière en cuir gris clair, la nuit, lumières de la ville floues derrière la vitre\", cadrage: '68% 46%', cadrageMobile: '50% 46%', sizes: '100vw' })"
+  },
+  "grok/conciergerie-plateau": {
+    "nom": "grok/conciergerie-plateau",
+    "source": "recu/grok/conciergerie-plateau.jpg",
+    "role": "carte-service",
+    "alt": "Plateau d'argent, enveloppe ivoire et flûte de champagne sur un bureau de cuir gris",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "385d12a529ce2482",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/conciergerie-plateau-480.webp",
+      "grok/conciergerie-plateau-640.webp",
+      "grok/conciergerie-plateau-1168.webp"
+    ],
+    "poids": {
+      "grok/conciergerie-plateau-480.webp": 10718,
+      "grok/conciergerie-plateau-640.webp": 19334,
+      "grok/conciergerie-plateau-1168.webp": 67170
+    },
+    "media": "c.media({ nom: 'grok/conciergerie-plateau', alt: \"Plateau d'argent, enveloppe ivoire et flûte de champagne sur un bureau de cuir gris\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/evenements-convoi": {
+    "nom": "grok/evenements-convoi",
+    "source": "recu/grok/evenements-convoi.jpg",
+    "role": "section-fond",
+    "alt": "Plusieurs berlines et vans noirs alignés à l'heure bleue, portières ouvertes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d8db409427c56405",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 100,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/evenements-convoi-640.webp",
+      "grok/evenements-convoi-1280.webp",
+      "grok/evenements-convoi-1920.webp",
+      "grok/evenements-convoi-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/evenements-convoi-640.webp": 14930,
+      "grok/evenements-convoi-1280.webp": 43718,
+      "grok/evenements-convoi-1920.webp": 74988,
+      "grok/evenements-convoi-mobile-640.webp": 39948
+    },
+    "media": "c.media({ nom: 'grok/evenements-convoi', alt: \"Plusieurs berlines et vans noirs alignés à l'heure bleue, portières ouvertes\", cadrage: '52% 50%', cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "grok/flotte-laque": {
+    "nom": "grok/flotte-laque",
+    "source": "recu/grok/flotte-laque.jpg",
+    "role": "section-fond",
+    "alt": "Flanc d'une carrosserie noire laquée et un long reflet froid",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "3e494a2faddff861",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 74%"
+    },
+    "cadrage": "53% 74%",
+    "sujet": {
+      "x": 3.1,
+      "y": 33.3,
+      "l": 96.9,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.83,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/flotte-laque-640.webp",
+      "grok/flotte-laque-1280.webp",
+      "grok/flotte-laque-1920.webp",
+      "grok/flotte-laque-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/flotte-laque-640.webp": 10234,
+      "grok/flotte-laque-1280.webp": 32940,
+      "grok/flotte-laque-1920.webp": 54370,
+      "grok/flotte-laque-mobile-640.webp": 17686
+    },
+    "media": "c.media({ nom: 'grok/flotte-laque', alt: \"Flanc d'une carrosserie noire laquée et un long reflet froid\", cadrage: '53% 74%', cadrageMobile: '50% 74%', sizes: '100vw' })"
+  },
+  "grok/devis-gants": {
+    "nom": "grok/devis-gants",
+    "source": "recu/grok/devis-gants.jpg",
+    "role": "carte-service",
+    "alt": "Gants blancs de chauffeur et clé de voiture sur un cuir gris",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "3cd4b9554270961d",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/devis-gants-480.webp",
+      "grok/devis-gants-640.webp",
+      "grok/devis-gants-1168.webp"
+    ],
+    "poids": {
+      "grok/devis-gants-480.webp": 9548,
+      "grok/devis-gants-640.webp": 17148,
+      "grok/devis-gants-1168.webp": 48916
+    },
+    "media": "c.media({ nom: 'grok/devis-gants', alt: \"Gants blancs de chauffeur et clé de voiture sur un cuir gris\", cadrage: '47% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/404-gant": {
+    "nom": "grok/404-gant",
+    "source": "recu/grok/404-gant.jpg",
+    "role": "404",
+    "alt": "Banquette arrière vide, portière ouverte, un gant blanc oublié",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7540b28cf61efbf0",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 40%"
+    },
+    "cadrage": "49% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/404-gant-640.webp",
+      "grok/404-gant-1280.webp",
+      "grok/404-gant-1600.webp",
+      "grok/404-gant-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/404-gant-640.webp": 10950,
+      "grok/404-gant-1280.webp": 27866,
+      "grok/404-gant-1600.webp": 38598,
+      "grok/404-gant-mobile-640.webp": 17718
+    },
+    "media": "c.media({ nom: 'grok/404-gant', alt: \"Banquette arrière vide, portière ouverte, un gant blanc oublié\", cadrage: '49% 40%', cadrageMobile: '50% 40%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "chauffeur-parapluie-reel": {
+    "nom": "chauffeur-parapluie-reel",
+    "source": "recu/platinum-paris-professional-chauffeur.jpg",
+    "role": "carte-service",
+    "alt": "Un chauffeur de Platinum Paris tient un parapluie au-dessus de la portière ouverte d'une Classe S",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2e9540ab51f47949",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "80% 29%",
+    "sujet": {
+      "x": 68.9,
+      "y": 12.1,
+      "l": 25.2,
+      "h": 74.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 381,
+      "top": 0,
+      "width": 947,
+      "height": 1184,
+      "source": [
+        1328,
+        1184
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,23 fois (source de 947 px après recadrage)"
+    ],
+    "fichiers": [
+      "chauffeur-parapluie-reel-480.webp",
+      "chauffeur-parapluie-reel-640.webp",
+      "chauffeur-parapluie-reel-1168.webp"
+    ],
+    "poids": {
+      "chauffeur-parapluie-reel-480.webp": 32770,
+      "chauffeur-parapluie-reel-640.webp": 45316,
+      "chauffeur-parapluie-reel-1168.webp": 89556
+    },
+    "media": "c.media({ nom: 'chauffeur-parapluie-reel', alt: \"Un chauffeur de Platinum Paris tient un parapluie au-dessus de la portière ouverte d'une Classe S\", cadrage: '80% 29%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "chauffeur-berline": {
+    "nom": "chauffeur-berline",
+    "source": "recu/tailored-transport.jpg",
+    "role": "carte-service",
+    "alt": "Un chauffeur attend à côté d'une berline noire devant un immeuble en pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5051d37cea599b9e",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "65% 48%",
+    "sujet": {
+      "x": 61.9,
+      "y": 36.9,
+      "l": 10.5,
+      "h": 45.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 179,
+      "top": 0,
+      "width": 1421,
+      "height": 1066,
+      "source": [
+        1600,
+        1066
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chauffeur-berline-480.webp",
+      "chauffeur-berline-640.webp",
+      "chauffeur-berline-1168.webp"
+    ],
+    "poids": {
+      "chauffeur-berline-480.webp": 26246,
+      "chauffeur-berline-640.webp": 40690,
+      "chauffeur-berline-1168.webp": 97716
+    },
+    "media": "c.media({ nom: 'chauffeur-berline', alt: \"Un chauffeur attend à côté d'une berline noire devant un immeuble en pierre\", cadrage: '65% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "accueil-tablette": {
+    "nom": "accueil-tablette",
+    "source": "recu/meet-greet.jpg",
+    "role": "carte-service",
+    "alt": "Un agent tient une tablette au nom de Platinum Paris dans un hall d'arrivée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a82210787a9a4fac",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 11,
+      "y": 0,
+      "l": 79.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 131,
+      "width": 1558,
+      "height": 1039,
+      "source": [
+        1558,
+        1327
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-tablette-480.webp",
+      "accueil-tablette-640.webp",
+      "accueil-tablette-1168.webp"
+    ],
+    "poids": {
+      "accueil-tablette-480.webp": 10178,
+      "accueil-tablette-640.webp": 14316,
+      "accueil-tablette-1168.webp": 28952
+    },
+    "media": "c.media({ nom: 'accueil-tablette', alt: \"Un agent tient une tablette au nom de Platinum Paris dans un hall d'arrivée\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "evenement-photographes": {
+    "nom": "evenement-photographes",
+    "source": "recu/evenementiel.jpg",
+    "role": "carte-service",
+    "alt": "Une invitée face aux photographes sur un tapis rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5e53b8c5b084ff0e",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 43%",
+    "sujet": {
+      "x": 39.8,
+      "y": 22.3,
+      "l": 32.9,
+      "h": 77.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "evenement-photographes-480.webp",
+      "evenement-photographes-640.webp",
+      "evenement-photographes-1168.webp"
+    ],
+    "poids": {
+      "evenement-photographes-480.webp": 13738,
+      "evenement-photographes-640.webp": 20662,
+      "evenement-photographes-1168.webp": 45328
+    },
+    "media": "c.media({ nom: 'evenement-photographes', alt: \"Une invitée face aux photographes sur un tapis rouge\", cadrage: '52% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "excursion-versailles": {
+    "nom": "excursion-versailles",
+    "source": "recu/explore-royal-castles-around.jpg",
+    "role": "carte-service",
+    "alt": "La galerie des Glaces du château de Versailles",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a7266faef1932acc",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "43% 41%",
+    "sujet": {
+      "x": 22.1,
+      "y": 26.5,
+      "l": 51.5,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "excursion-versailles-480.webp",
+      "excursion-versailles-640.webp",
+      "excursion-versailles-1168.webp"
+    ],
+    "poids": {
+      "excursion-versailles-480.webp": 36194,
+      "excursion-versailles-640.webp": 58510,
+      "excursion-versailles-1168.webp": 146744
+    },
+    "media": "c.media({ nom: 'excursion-versailles', alt: \"La galerie des Glaces du château de Versailles\", cadrage: '43% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })",
+    "lieu_reel": "Versailles"
+  },
+  "conciergerie-helicoptere": {
+    "nom": "conciergerie-helicoptere",
+    "source": "recu/book-private-helicopter-flight.jpg",
+    "role": "carte-service",
+    "alt": "Un hélicoptère posé sur la neige en montagne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5f28c262f51509e1",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "39% 53%",
+    "sujet": {
+      "x": 17.7,
+      "y": 41.6,
+      "l": 39.4,
+      "h": 33.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 2,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "conciergerie-helicoptere-480.webp",
+      "conciergerie-helicoptere-640.webp",
+      "conciergerie-helicoptere-1168.webp"
+    ],
+    "poids": {
+      "conciergerie-helicoptere-480.webp": 17764,
+      "conciergerie-helicoptere-640.webp": 29266,
+      "conciergerie-helicoptere-1168.webp": 76306
+    },
+    "media": "c.media({ nom: 'conciergerie-helicoptere', alt: \"Un hélicoptère posé sur la neige en montagne\", cadrage: '39% 53%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "securite-agent": {
+    "nom": "securite-agent",
+    "source": "recu/securite-rapprochee.jpg",
+    "role": "carte-service",
+    "alt": "Un agent de protection rapprochée à côté d'une voiture",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8d5c04850bf8e18c",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "44% 39%",
+    "sujet": {
+      "x": 52.2,
+      "y": 10.7,
+      "l": 44.7,
+      "h": 89.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 2,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "securite-agent-480.webp",
+      "securite-agent-640.webp",
+      "securite-agent-1168.webp"
+    ],
+    "poids": {
+      "securite-agent-480.webp": 12374,
+      "securite-agent-640.webp": 18210,
+      "securite-agent-1168.webp": 37988
+    },
+    "media": "c.media({ nom: 'securite-agent', alt: \"Un agent de protection rapprochée à côté d'une voiture\", cadrage: '44% 39%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "chauffeur-maybach": {
+    "nom": "chauffeur-maybach",
+    "source": "recu/mercedes-maybach-s-680.png",
+    "role": "ouverture",
+    "alt": "Une Mercedes-Maybach de Platinum Paris, portières ouvertes sur l'intérieur crème",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3e9aca5b04845376",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 35%"
+    },
+    "cadrage": "57% 35%",
+    "sujet": {
+      "x": 2.2,
+      "y": 0.3,
+      "l": 97.8,
+      "h": 82.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "chauffeur-maybach-640.webp",
+      "chauffeur-maybach-1280.webp",
+      "chauffeur-maybach-1920.webp",
+      "chauffeur-maybach-mobile-640.webp",
+      "chauffeur-maybach-mobile-1080.webp"
+    ],
+    "poids": {
+      "chauffeur-maybach-640.webp": 57296,
+      "chauffeur-maybach-1280.webp": 183954,
+      "chauffeur-maybach-1920.webp": 303790,
+      "chauffeur-maybach-mobile-640.webp": 63512,
+      "chauffeur-maybach-mobile-1080.webp": 145724
+    },
+    "media": "c.media({ nom: 'chauffeur-maybach', alt: \"Une Mercedes-Maybach de Platinum Paris, portières ouvertes sur l'intérieur crème\", cadrage: '57% 35%', cadrageMobile: '50% 35%', sizes: '100vw', priorite: true })"
+  },
+  "chauffeur-jet": {
+    "nom": "chauffeur-jet",
+    "source": "recu/tailored-transport-2.jpg",
+    "role": "carte-service",
+    "alt": "Une berline et son chauffeur au pied d'un jet privé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "db6c5613d8e237bc",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "57% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 10.7,
+      "l": 94.6,
+      "h": 66
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1089,
+      "height": 726,
+      "source": [
+        1349,
+        726
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1089 px après recadrage)"
+    ],
+    "fichiers": [
+      "chauffeur-jet-480.webp",
+      "chauffeur-jet-640.webp",
+      "chauffeur-jet-1168.webp"
+    ],
+    "poids": {
+      "chauffeur-jet-480.webp": 19740,
+      "chauffeur-jet-640.webp": 35024,
+      "chauffeur-jet-1168.webp": 90102
+    },
+    "media": "c.media({ nom: 'chauffeur-jet', alt: \"Une berline et son chauffeur au pied d'un jet privé\", cadrage: '57% 36%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "cortege-maybach": {
+    "nom": "cortege-maybach",
+    "source": "recu/diplomatic-vehicle-motorcycle-escort.jpg",
+    "role": "carte-service",
+    "alt": "Une Maybach escortée par des motards de la police",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e1dd4c7039c9f227",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 44%",
+    "sujet": {
+      "x": 29.8,
+      "y": 26.9,
+      "l": 70.1,
+      "h": 53.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1104,
+      "height": 828,
+      "source": [
+        1104,
+        828
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 1104 px après recadrage)"
+    ],
+    "fichiers": [
+      "cortege-maybach-480.webp",
+      "cortege-maybach-640.webp",
+      "cortege-maybach-1168.webp"
+    ],
+    "poids": {
+      "cortege-maybach-480.webp": 25296,
+      "cortege-maybach-640.webp": 33720,
+      "cortege-maybach-1168.webp": 62470
+    },
+    "media": "c.media({ nom: 'cortege-maybach', alt: \"Une Maybach escortée par des motards de la police\", cadrage: '47% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "evenements-berlines": {
+    "nom": "evenements-berlines",
+    "source": "recu/shuttles-between-venues-platinum.jpg",
+    "role": "carte-service",
+    "alt": "Des berlines noires alignées devant les façades de la place Vendôme",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8caf5582c1b8e6c8",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 68%",
+    "sujet": {
+      "x": 5.6,
+      "y": 56.2,
+      "l": 77.3,
+      "h": 30.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 33,
+      "top": 0,
+      "width": 1015,
+      "height": 1269,
+      "source": [
+        1200,
+        1269
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,15 fois (source de 1015 px après recadrage)"
+    ],
+    "fichiers": [
+      "evenements-berlines-480.webp",
+      "evenements-berlines-640.webp",
+      "evenements-berlines-1168.webp"
+    ],
+    "poids": {
+      "evenements-berlines-480.webp": 58258,
+      "evenements-berlines-640.webp": 95618,
+      "evenements-berlines-1168.webp": 218772
+    },
+    "media": "c.media({ nom: 'evenements-berlines', alt: \"Des berlines noires alignées devant les façades de la place Vendôme\", cadrage: '50% 68%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })",
+    "lieu_reel": "Place Vendôme"
+  },
+  "logo-platinum": {
+    "nom": "logo-platinum",
+    "source": "recu/logo-sombre.jpg",
+    "role": "logo",
+    "alt": "Platinum Paris",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "c42c3307544bd228",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-platinum-240.webp"
+    ],
+    "poids": {
+      "logo-platinum-240.webp": 2050
+    },
+    "media": "c.media({ nom: 'logo-platinum', alt: \"Platinum Paris\", sizes: '240px' })"
+  },
+  "vehicule-goldwing": {
+    "nom": "vehicule-goldwing",
+    "source": "recu/honda-goldwing-pilote-prive.jpg",
+    "role": "produit",
+    "alt": "Honda Goldwing 1800",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d35a2724e2ef7960",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 16.8,
+      "y": 25.6,
+      "l": 62.3,
+      "h": 62.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 140,
+      "top": 0,
+      "width": 1800,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-goldwing-480.webp",
+      "vehicule-goldwing-640.webp",
+      "vehicule-goldwing-800.webp"
+    ],
+    "poids": {
+      "vehicule-goldwing-480.webp": 8522,
+      "vehicule-goldwing-640.webp": 12604,
+      "vehicule-goldwing-800.webp": 16806
+    },
+    "media": "c.media({ nom: 'vehicule-goldwing', alt: \"Honda Goldwing 1800\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-classe-e": {
+    "nom": "vehicule-classe-e",
+    "source": "recu/book-mercedes-e-class.png",
+    "role": "produit",
+    "alt": "Mercedes-Benz Classe E",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dfd4708d10ecfb21",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 1.4,
+      "y": 27.6,
+      "l": 96.2,
+      "h": 65.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 15,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-classe-e-480.webp",
+      "vehicule-classe-e-640.webp",
+      "vehicule-classe-e-800.webp"
+    ],
+    "poids": {
+      "vehicule-classe-e-480.webp": 14890,
+      "vehicule-classe-e-640.webp": 23718,
+      "vehicule-classe-e-800.webp": 33172
+    },
+    "media": "c.media({ nom: 'vehicule-classe-e', alt: \"Mercedes-Benz Classe E\", cadrage: '48% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-eqe": {
+    "nom": "vehicule-eqe",
+    "source": "recu/voyagez-mercedes-eqe-100.jpg",
+    "role": "produit",
+    "alt": "Mercedes-Benz EQE",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f5866e6282213d54",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 3.8,
+      "y": 31.5,
+      "l": 92.8,
+      "h": 48.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 130,
+      "top": 0,
+      "width": 1584,
+      "height": 990,
+      "source": [
+        1920,
+        990
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-eqe-480.webp",
+      "vehicule-eqe-640.webp",
+      "vehicule-eqe-800.webp"
+    ],
+    "poids": {
+      "vehicule-eqe-480.webp": 7170,
+      "vehicule-eqe-640.webp": 10850,
+      "vehicule-eqe-800.webp": 15110
+    },
+    "media": "c.media({ nom: 'vehicule-eqe', alt: \"Mercedes-Benz EQE\", cadrage: '50% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-bmw-i7": {
+    "nom": "vehicule-bmw-i7",
+    "source": "recu/reservez-bmw-i7-chauffeur.jpg",
+    "role": "produit",
+    "alt": "BMW i7",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d0e5f217887bf793",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "62% 57%",
+    "sujet": {
+      "x": 5.6,
+      "y": 18,
+      "l": 88.5,
+      "h": 63.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 81,
+      "width": 1200,
+      "height": 750,
+      "source": [
+        1200,
+        831
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-bmw-i7-480.webp",
+      "vehicule-bmw-i7-640.webp",
+      "vehicule-bmw-i7-800.webp"
+    ],
+    "poids": {
+      "vehicule-bmw-i7-480.webp": 13872,
+      "vehicule-bmw-i7-640.webp": 22892,
+      "vehicule-bmw-i7-800.webp": 33842
+    },
+    "media": "c.media({ nom: 'vehicule-bmw-i7', alt: \"BMW i7\", cadrage: '62% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-classe-s": {
+    "nom": "vehicule-classe-s",
+    "source": "recu/mercedes-benz-s-class.png",
+    "role": "produit",
+    "alt": "Mercedes-Benz Classe S",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8eb4fb0004e0727e",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 7.4,
+      "l": 96,
+      "h": 73.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 198,
+      "top": 0,
+      "width": 1325,
+      "height": 828,
+      "source": [
+        2000,
+        828
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-classe-s-480.webp",
+      "vehicule-classe-s-640.webp",
+      "vehicule-classe-s-800.webp"
+    ],
+    "poids": {
+      "vehicule-classe-s-480.webp": 24256,
+      "vehicule-classe-s-640.webp": 34886,
+      "vehicule-classe-s-800.webp": 47340
+    },
+    "media": "c.media({ nom: 'vehicule-classe-s', alt: \"Mercedes-Benz Classe S\", cadrage: '50% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-maybach": {
+    "nom": "vehicule-maybach",
+    "source": "recu/mercedes-benz-maybach-s.jpg",
+    "role": "produit",
+    "alt": "Mercedes-Maybach Classe S",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b17b23e30d0d1996",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "55% 43%",
+    "sujet": {
+      "x": 3.1,
+      "y": 15.5,
+      "l": 91.3,
+      "h": 73.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1200,
+      "source": [
+        1920,
+        1279
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-maybach-480.webp",
+      "vehicule-maybach-640.webp",
+      "vehicule-maybach-800.webp"
+    ],
+    "poids": {
+      "vehicule-maybach-480.webp": 19538,
+      "vehicule-maybach-640.webp": 33500,
+      "vehicule-maybach-800.webp": 48770
+    },
+    "media": "c.media({ nom: 'vehicule-maybach', alt: \"Mercedes-Maybach Classe S\", cadrage: '55% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-cullinan": {
+    "nom": "vehicule-cullinan",
+    "source": "recu/rolls-royce-cullinan-chauffeur.png",
+    "role": "produit",
+    "alt": "Rolls-Royce Cullinan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c4700032211071d1",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 5,
+      "y": 15.9,
+      "l": 88.2,
+      "h": 65.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 66,
+      "top": 0,
+      "width": 990,
+      "height": 619,
+      "source": [
+        1100,
+        619
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-cullinan-480.webp",
+      "vehicule-cullinan-640.webp",
+      "vehicule-cullinan-800.webp"
+    ],
+    "poids": {
+      "vehicule-cullinan-480.webp": 13582,
+      "vehicule-cullinan-640.webp": 20900,
+      "vehicule-cullinan-800.webp": 29498
+    },
+    "media": "c.media({ nom: 'vehicule-cullinan', alt: \"Rolls-Royce Cullinan\", cadrage: '50% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-range-vogue": {
+    "nom": "vehicule-range-vogue",
+    "source": "recu/reservez-range-rover-vogue.jpg",
+    "role": "produit",
+    "alt": "Range Rover Vogue",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "81125a8a60b5a125",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 5.3,
+      "y": 12.9,
+      "l": 94.7,
+      "h": 75.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1702,
+      "height": 1064,
+      "source": [
+        1920,
+        1064
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-range-vogue-480.webp",
+      "vehicule-range-vogue-640.webp",
+      "vehicule-range-vogue-800.webp"
+    ],
+    "poids": {
+      "vehicule-range-vogue-480.webp": 12312,
+      "vehicule-range-vogue-640.webp": 18498,
+      "vehicule-range-vogue-800.webp": 24722
+    },
+    "media": "c.media({ nom: 'vehicule-range-vogue', alt: \"Range Rover Vogue\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-range-sport": {
+    "nom": "vehicule-range-sport",
+    "source": "recu/reservez-range-rover-sport.jpg",
+    "role": "produit",
+    "alt": "Range Rover Sport",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "471bdacf41da6a1a",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 16,
+      "l": 99.9,
+      "h": 72.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 65,
+      "top": 0,
+      "width": 1339,
+      "height": 837,
+      "source": [
+        1440,
+        837
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-range-sport-480.webp",
+      "vehicule-range-sport-640.webp",
+      "vehicule-range-sport-800.webp"
+    ],
+    "poids": {
+      "vehicule-range-sport-480.webp": 13502,
+      "vehicule-range-sport-640.webp": 19800,
+      "vehicule-range-sport-800.webp": 26288
+    },
+    "media": "c.media({ nom: 'vehicule-range-sport', alt: \"Range Rover Sport\", cadrage: '50% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-escalade": {
+    "nom": "vehicule-escalade",
+    "source": "recu/cadillac-escalade-private-chauffeur.jpg",
+    "role": "produit",
+    "alt": "Cadillac Escalade",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "995780837457d5fc",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 8.7,
+      "y": 12.9,
+      "l": 83.7,
+      "h": 79
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 1521,
+      "height": 951,
+      "source": [
+        1521,
+        1044
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-escalade-480.webp",
+      "vehicule-escalade-640.webp",
+      "vehicule-escalade-800.webp"
+    ],
+    "poids": {
+      "vehicule-escalade-480.webp": 16464,
+      "vehicule-escalade-640.webp": 27424,
+      "vehicule-escalade-800.webp": 41238
+    },
+    "media": "c.media({ nom: 'vehicule-escalade', alt: \"Cadillac Escalade\", cadrage: '48% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-classe-v": {
+    "nom": "vehicule-classe-v",
+    "source": "recu/mercedes-benz-v-class.png",
+    "role": "produit",
+    "alt": "Mercedes-Benz Classe V",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "efa4ffcabccdf4c7",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "36% 50%",
+    "sujet": {
+      "x": 14.5,
+      "y": 38.2,
+      "l": 45.3,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1624,
+      "height": 1015,
+      "source": [
+        2000,
+        1015
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-classe-v-480.webp",
+      "vehicule-classe-v-640.webp",
+      "vehicule-classe-v-800.webp"
+    ],
+    "poids": {
+      "vehicule-classe-v-480.webp": 22620,
+      "vehicule-classe-v-640.webp": 32900,
+      "vehicule-classe-v-800.webp": 43646
+    },
+    "media": "c.media({ nom: 'vehicule-classe-v', alt: \"Mercedes-Benz Classe V\", cadrage: '36% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-eqv": {
+    "nom": "vehicule-eqv",
+    "source": "recu/mercedes-eqv-electrique-100.png",
+    "role": "produit",
+    "alt": "Mercedes-Benz EQV",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "80ed4f4a5260d16e",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 4.1,
+      "y": 19.1,
+      "l": 95.9,
+      "h": 57.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 20,
+      "top": 0,
+      "width": 1298,
+      "height": 811,
+      "source": [
+        1486,
+        811
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-eqv-480.webp",
+      "vehicule-eqv-640.webp",
+      "vehicule-eqv-800.webp"
+    ],
+    "poids": {
+      "vehicule-eqv-480.webp": 15226,
+      "vehicule-eqv-640.webp": 22178,
+      "vehicule-eqv-800.webp": 29366
+    },
+    "media": "c.media({ nom: 'vehicule-eqv', alt: \"Mercedes-Benz EQV\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-sprinter": {
+    "nom": "vehicule-sprinter",
+    "source": "recu/mercedes-sprinter-grand-tourer.png",
+    "role": "produit",
+    "alt": "Mercedes-Benz Sprinter",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "303a7035028450ac",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 2,
+      "y": 0,
+      "l": 97.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 435,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-sprinter-480.webp",
+      "vehicule-sprinter-640.webp",
+      "vehicule-sprinter-800.webp"
+    ],
+    "poids": {
+      "vehicule-sprinter-480.webp": 20248,
+      "vehicule-sprinter-640.webp": 30058,
+      "vehicule-sprinter-800.webp": 40250
+    },
+    "media": "c.media({ nom: 'vehicule-sprinter', alt: \"Mercedes-Benz Sprinter\", cadrage: '45% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "vehicule-autocar": {
+    "nom": "vehicule-autocar",
+    "source": "recu/minibus-coach-private-chauffeur.png",
+    "role": "produit",
+    "alt": "Autocar grand tourisme",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "782159e50f38b340",
+    "ratio": "16:10",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 18.2,
+      "y": 25,
+      "l": 57.7,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1938,
+      "height": 1211,
+      "source": [
+        2000,
+        1211
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-autocar-480.webp",
+      "vehicule-autocar-640.webp",
+      "vehicule-autocar-800.webp"
+    ],
+    "poids": {
+      "vehicule-autocar-480.webp": 23356,
+      "vehicule-autocar-640.webp": 32984,
+      "vehicule-autocar-800.webp": 42982
+    },
+    "media": "c.media({ nom: 'vehicule-autocar', alt: \"Autocar grand tourisme\", cadrage: '47% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 10' })"
+  },
+  "grok/evenements-tapis": {
+    "nom": "grok/evenements-tapis",
+    "source": "recu/grok/evenements-tapis.jpg",
+    "role": "ouverture",
+    "alt": "Un tapis bordeaux la nuit, une invitée descend d'une voiture noire",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "94123e4b4331be92",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 32%"
+    },
+    "cadrage": "32% 32%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 71.9,
+      "h": 38.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.96,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/evenements-tapis-640.webp",
+      "grok/evenements-tapis-1280.webp",
+      "grok/evenements-tapis-1920.webp",
+      "grok/evenements-tapis-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/evenements-tapis-640.webp": 7586,
+      "grok/evenements-tapis-1280.webp": 21018,
+      "grok/evenements-tapis-1920.webp": 38218,
+      "grok/evenements-tapis-mobile-640.webp": 12030
+    },
+    "media": "c.media({ nom: 'grok/evenements-tapis', alt: \"Un tapis bordeaux la nuit, une invitée descend d'une voiture noire\", cadrage: '32% 32%', cadrageMobile: '50% 32%', sizes: '100vw', priorite: true })"
+  }
+}

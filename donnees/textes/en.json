@@ -1,0 +1,483 @@
+{
+  "commun": {
+    "navigation": "Main navigation",
+    "menu": "Menu",
+    "fermer": "Close",
+    "langueAutre": "Version française",
+    "actionEntete": "Request a quote",
+    "appeler": "Call",
+    "whatsapp": "WhatsApp",
+    "sommaire": "Site map",
+    "confort": "Follow us",
+    "retourHaut": "Back to top",
+    "maquette": "Demonstration mock-up: forms are simulated, nothing is sent.",
+    "evitement": "Skip to content",
+    "mentionIa": "AI-generated illustration",
+    "pause": "Pause",
+    "lecture": "Play",
+    "introLigne": "Chauffeur · Concierge · 24/7",
+    "jusqua": "up to",
+    "passagers": "passengers",
+    "passager": "passenger",
+    "mentions": "Legal notice and privacy policy: to be completed",
+    "disponible": "Available 24/7",
+    "reseaux": "LinkedIn, TikTok and YouTube"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Platinum Paris: private chauffeur and concierge in Paris, 24/7",
+      "description": "Private chauffeur, Fast Track, events, concierge and security coordination in Paris, on the French Riviera and in the Alps. Quote within 2 hours.",
+      "nav": "Home",
+      "partageAlt": "Platinum Paris: a chauffeur in white gloves opens the door of a black saloon",
+      "accroche": "Private chauffeur and concierge, in Paris"
+    },
+    "chauffeur": {
+      "titre": "Private chauffeur and airports: Platinum Paris",
+      "description": "Chauffeur by the hour or by the day, CDG, Orly and Le Bourget transfers, Fast Track, railway stations, roadshows and long distance.",
+      "nav": "Chauffeur",
+      "partageAlt": "A chauffeur holds an umbrella over the car door",
+      "accroche": "Chauffeur and airports"
+    },
+    "flotte": {
+      "titre": "The fleet: fourteen chauffeured models, Platinum Paris",
+      "description": "Saloons, SUVs, vans, electric cars, minibus and coach: from 1 to 59 passengers. Choose by the number of travellers.",
+      "nav": "Fleet",
+      "partageAlt": "A reflection on the black body of a car",
+      "accroche": "From 1 to 59 passengers"
+    },
+    "evenements": {
+      "titre": "Events and references: Platinum Paris",
+      "description": "Chauffeured transport for trade fairs, galas, festivals and major sporting events, coordinated by a single contact.",
+      "nav": "Events",
+      "partageAlt": "A red carpet leads to the open door of a black car",
+      "accroche": "The major events"
+    },
+    "devis": {
+      "titre": "Request a quote: Platinum Paris",
+      "description": "Your quote within two hours, 24/7. By phone, WhatsApp, email or form.",
+      "nav": "Quote",
+      "partageAlt": "White chauffeur gloves and a car key",
+      "accroche": "Quote within 2 hours"
+    },
+    "404": {
+      "titre": "Page not found: Platinum Paris",
+      "description": "This page does not exist or no longer exists.",
+      "nav": "Page not found",
+      "partageAlt": "Page not found",
+      "accroche": "Page not found"
+    }
+  },
+  "accueil": {
+    "une": {
+      "surtitre": "The House of Platinum Paris",
+      "titre1": "Private chauffeur",
+      "titre2": "and concierge,",
+      "titre3": "in Paris.",
+      "texte": "For more than ten years, private clients, executives and delegations have trusted us with their journeys, their events and their most particular requests. One contact, at any hour.",
+      "info": "24/7 · quote within 2 hours",
+      "prix": "European Travel Awards 2026 · Best Luxury Private Chauffeur Service, France",
+      "alt": "A chauffeur in white gloves holds open the rear door of a black saloon"
+    },
+    "metiers": {
+      "titre": "Six services, one contact.",
+      "texte": "The chauffeur first, then everything around it: airport welcome, events, excursions, concierge requests and security.",
+      "chauffeur": {
+        "titre": "Private chauffeur",
+        "texte": "By the hour, by the day, from an airport, a railway station or from one city to the next: roadshows, long distance and a partner network abroad.",
+        "alt": "A chauffeur waits beside a black saloon in front of a stone building"
+      },
+      "fasttrack": {
+        "titre": "Fast Track and welcome",
+        "texte": "An agent meets you on arrival at CDG or Orly, takes care of the luggage and walks you to the car.",
+        "alt": "An agent holds a Platinum Paris tablet in an arrivals hall"
+      },
+      "evenements": {
+        "titre": "Events",
+        "texte": "Trade fairs, galas, festivals and major sporting events: every vehicle coordinated by one team.",
+        "alt": "A guest facing photographers on a red carpet"
+      },
+      "citytours": {
+        "titre": "City tours and excursions",
+        "texte": "Paris, Versailles, Giverny, Champagne, the Loire or Mont-Saint-Michel: nine chauffeured excursions, with a guide on request.",
+        "alt": "The Hall of Mirrors at the Palace of Versailles"
+      },
+      "conciergerie": {
+        "titre": "Concierge",
+        "texte": "A table, a concert seat, a helicopter, a yacht on the Riviera, an artwork to deliver: twelve services, 24/7.",
+        "alt": "Silver tray, envelope and champagne flute"
+      },
+      "securite": {
+        "titre": "Private security",
+        "texte": "Close protection, event security and surveillance, provided by CNAPS-approved partners and coordinated by us.",
+        "alt": "A close-protection officer beside a car"
+      }
+    },
+    "horloge": {
+      "titre": "A major event almost every month.",
+      "consigne": "Turn the hand: here, month by month, are the events we serve.",
+      "groupe": "Choose a month",
+      "poignee": "Month hand",
+      "paris": "Paris",
+      "souvenir": "We were there:",
+      "vide": "No major event on our list that month. The rest of the service never stops: 24/7.",
+      "action": "Book a chauffeur",
+      "actionVide": "Request a quote",
+      "precedent": "Previous month",
+      "suivant": "Next month",
+      "note": "Usual months: dates change with each edition."
+    },
+    "flotte": {
+      "titre": "From a motorbike to a 59-seat coach.",
+      "texte": "Fourteen chauffeured models, saloons, SUVs, vans, electric cars, minibus and coach: for one traveller in a hurry or a whole delegation.",
+      "lien": "See the whole fleet"
+    },
+    "engagements": {
+      "titre": "What we promise.",
+      "c1": "Available",
+      "c2": "To receive your quote, at most",
+      "c3": "Of experience, at least",
+      "c4": "Models in the fleet",
+      "ans": "years",
+      "e1": {
+        "titre": "Care at every step",
+        "texte": "From booking to drop-off, the same attention, and your preferences remembered."
+      },
+      "e2": {
+        "titre": "Tailored",
+        "texte": "The itinerary is planned with you, and we coordinate everyone involved."
+      },
+      "e3": {
+        "titre": "Security and confidentiality",
+        "texte": "Discreet transport, carefully chosen staff, and your privacy respected."
+      }
+    },
+    "zones": {
+      "titre": "Paris, the Riviera, the Alps. And the world.",
+      "paris": {
+        "titre": "Paris and Île-de-France",
+        "texte": "CDG, Orly and Le Bourget airports, and the seven main railway stations."
+      },
+      "riviera": {
+        "titre": "French Riviera",
+        "texte": "Nice, Cannes, Saint-Tropez, and Monaco for its major events."
+      },
+      "alpes": {
+        "titre": "French Alps",
+        "texte": "Courchevel, Megève, Val d'Isère."
+      },
+      "monde": {
+        "titre": "Abroad",
+        "texte": "London, Milan, Dubai and New York, then Geneva, Miami, Riyadh, Doha and Abu Dhabi with our partner network."
+      }
+    },
+    "distinctions": {
+      "titre": "Awarded in 2025 and 2026.",
+      "d1": {
+        "annee": "2026",
+        "nom": "Best Luxury Private Chauffeur Service, France",
+        "par": "European Travel Awards"
+      },
+      "d2": {
+        "annee": "2026",
+        "nom": "Event Logistics Excellence Award, France",
+        "par": "European Travel Awards"
+      },
+      "d3": {
+        "annee": "2025",
+        "nom": "Best Luxury Chauffeur & Concierge Service, France",
+        "par": "European Travel Awards"
+      },
+      "d4": {
+        "annee": "2026",
+        "nom": "One of the Most Admired Companies to Watch",
+        "par": "BizTech Outlook"
+      }
+    },
+    "appel": {
+      "titre": "Tell us where, when and how many.",
+      "texte": "Your quote arrives within two hours, day or night.",
+      "alt": "Pale grey leather rear seat at night, city lights behind the window"
+    }
+  },
+  "zones": {
+    "carteAlt": "Map of France: from Boulogne-Billancourt, routes to the Riviera and the Alps, and departures to London, New York, Milan and Dubai",
+    "paris": "Paris",
+    "nice": "Nice",
+    "cannes": "Cannes",
+    "sttropez": "Saint-Tropez",
+    "courchevel": "Courchevel",
+    "megeve": "Megève",
+    "valdisere": "Val d'Isère",
+    "londres": "London",
+    "newyork": "New York",
+    "milan": "Milan",
+    "dubai": "Dubai"
+  },
+  "villes": {
+    "lyon": "Lyon",
+    "marseille": "Marseille",
+    "nice": "Nice",
+    "lille": "Lille",
+    "bordeaux": "Bordeaux",
+    "strasbourg": "Strasbourg",
+    "nantes": "Nantes",
+    "toulouse": "Toulouse",
+    "bruxelles": "Brussels",
+    "geneve": "Geneva",
+    "luxembourg": "Luxembourg",
+    "milan": "Milan",
+    "francfort": "Frankfurt"
+  },
+  "chauffeur": {
+    "tete": {
+      "titre": "Your chauffeur, by the hour, by the day or from one airport to another.",
+      "texte": "Selected, discreet and punctual chauffeurs for your transfers, business meetings, evenings and tours, in France and abroad.",
+      "info": "CDG · Orly · Le Bourget · 7 stations",
+      "alt": "A chauffeur holds a black umbrella over the car door in light evening rain",
+      "altReel": "A Platinum Paris chauffeur holds an umbrella over the open car door"
+    },
+    "formules": {
+      "titre": "Six ways to hand us the road.",
+      "f1": {
+        "titre": "By the hour or by the day",
+        "texte": "In Paris, Île-de-France and on the Riviera: dinners, galas, private events, shopping days."
+      },
+      "f2": {
+        "titre": "Airports",
+        "texte": "Charles-de-Gaulle, Orly and Le Bourget: welcome with a name board, priority access to certain areas."
+      },
+      "f3": {
+        "titre": "Railway stations",
+        "texte": "Gare du Nord, Gare de Lyon, Montparnasse, Gare de l'Est, Austerlitz, Saint-Lazare and Bercy."
+      },
+      "f4": {
+        "titre": "Roadshows",
+        "texte": "A tour of investors, clients or partners: the same chauffeur from city to city."
+      },
+      "f5": {
+        "titre": "Long distance",
+        "texte": "From Paris: Brussels, Geneva, Luxembourg, Milan, Frankfurt, Lyon, Marseille, Bordeaux."
+      },
+      "f6": {
+        "titre": "International",
+        "texte": "Geneva, London, New York, Miami, Dubai, Riyadh, Doha and Abu Dhabi, with a network of chosen partners."
+      }
+    },
+    "fasttrack": {
+      "titre": "Fast Track and airport welcome.",
+      "texte": "At Charles-de-Gaulle and Orly, an agent welcomes you, accompanies you and opens the priority lanes offered by the airport and your service.",
+      "alt": "A leather suitcase placed on a luggage trolley",
+      "e1": {
+        "titre": "On arrival",
+        "texte": "The agent waits with a board bearing your name, guides you to the baggage belt, then to your chauffeur."
+      },
+      "e2": {
+        "titre": "On departure",
+        "texte": "Help with luggage, easier security checks, escort to the lounge or the gate. For a VAT refund, a stop at the desk before check-in."
+      },
+      "e3": {
+        "titre": "In transit",
+        "texte": "Formalities, luggage and the next flight: a representative guides you from one plane to the other. Just give us both flight numbers."
+      },
+      "bon": "Good to know",
+      "n1": "Fast Track does not give your luggage priority.",
+      "n2": "Priority lanes depend on the airport, the terminal and the destination.",
+      "n3": "The chauffeur transfer is an option, including between CDG and Orly.",
+      "n4": "Economy, business or first class: on request, subject to availability.",
+      "altTablette": "An agent holds a Platinum Paris tablet in an arrivals hall"
+    },
+    "routes": {
+      "titre": "From roadshows to long distance.",
+      "texte": "A day in Lyon, an eight-city tour, a return trip to Geneva: your chauffeur leaves from Paris and follows you, with no change of car or contact.",
+      "carteAlt": "Map: routes from Paris to eight French cities and five neighbouring cities (Brussels, Geneva, Luxembourg, Milan, Frankfurt)",
+      "france": "In France",
+      "voisins": "Next door"
+    },
+    "securite": {
+      "titre": "Chauffeurs used to delegations.",
+      "texte": "Our chauffeurs have driven presidential motorcades, foreign delegations and political figures, in coordination with the French State security forces. The vehicles meet embassy requirements.",
+      "v1": "Discipline and organisation",
+      "v2": "Diplomatic transport",
+      "v3": "Official trips",
+      "v4": "Mobility for dignitaries",
+      "cnaps": "Close protection is entrusted to CNAPS-approved partners; Platinum Paris coordinates it.",
+      "alt": "Collar of a dark suit with a discreet earpiece",
+      "altCortege": "A Maybach escorted by police motorcyclists"
+    },
+    "fin": {
+      "titre": "A flight to prepare?",
+      "texte": "Give us the date, the number of passengers and the flight number: we take care of the rest.",
+      "action": "Request an airport quote",
+      "alt": "A saloon and its chauffeur at the foot of a private jet"
+    }
+  },
+  "flotte": {
+    "tete": {
+      "titre": "Fourteen models, from one passenger to a delegation.",
+      "texte": "Every vehicle comes with its chauffeur. Tell us how many you are: we suggest the right one, or several.",
+      "info": "Saloons, SUVs, vans, electric, minibus and coach",
+      "choisir": "How many are you?",
+      "alt": "The flank of a black lacquered body with one long cool reflection"
+    },
+    "choix": {
+      "titre": "How many are you?",
+      "texte": "Slide: the vehicles that suit you light up.",
+      "curseur": "Number of passengers",
+      "conviennent": "vehicles suit you",
+      "convient": "vehicle suits you",
+      "tous": "All",
+      "berline": "Saloons",
+      "suv": "SUVs",
+      "van": "Vans",
+      "electrique": "Electric",
+      "groupe": "Groups",
+      "moto": "Motorbike",
+      "filtres": "Filter by type",
+      "demander": "Request this vehicle",
+      "note": "Number of seats given by Platinum Paris for each model."
+    },
+    "electriques": {
+      "titre": "Three electric models.",
+      "texte": "A limousine, a saloon and a van: the same comfort, with no tailpipe emissions, for city transfers as well as groups."
+    },
+    "groupes": {
+      "titre": "For groups and delegations.",
+      "texte": "A 15-seat Sprinter minibus, a 59-seat touring coach, and as many saloons and vans as needed, coordinated by one team.",
+      "lien": "See events",
+      "alt": "Several black saloons and vans lined up at blue hour"
+    },
+    "fin": {
+      "titre": "Torn between two models?",
+      "texte": "Tell us how many you are and what you plan: we advise you in the quote.",
+      "action": "Ask for advice"
+    }
+  },
+  "evenements": {
+    "tete": {
+      "titre": "The major events, without ever waiting for a car.",
+      "texte": "Conferences, galas, weddings, trade fairs, festivals and competitions: we organise your guests' transport, from the airport to the last shuttle.",
+      "info": "One contact for every vehicle",
+      "alt": "A red carpet at night leads to the open door of a black car"
+    },
+    "coordination": {
+      "titre": "One contact, all the logistics.",
+      "texte": "We build the schedule with you, then adapt it live.",
+      "l1": {
+        "titre": "A single point of contact",
+        "texte": "One person follows your event, from the quote to the last drop-off."
+      },
+      "l2": {
+        "titre": "The right vehicles",
+        "texte": "Saloons, vans, minibus or coach, depending on the number of passengers."
+      },
+      "l3": {
+        "titre": "Chauffeurs on standby",
+        "texte": "They wait on site and follow every change of schedule."
+      },
+      "l4": {
+        "titre": "Welcome and shuttles",
+        "texte": "Airport and station transfers, hotel-to-venue shuttles, VIP welcome."
+      },
+      "l5": {
+        "titre": "White label",
+        "texte": "For agencies: our chauffeurs in your event's colours."
+      },
+      "l6": {
+        "titre": "Hostesses and security",
+        "texte": "Coordinated with approved partners, at the venue."
+      },
+      "alt": "Several black saloons and vans lined up at blue hour, doors open",
+      "altBerlines": "Black saloons lined up in front of the façades of Place Vendôme"
+    },
+    "rendezvous": {
+      "titre": "Twenty major events we know our way around.",
+      "mode": "Fashion and art",
+      "sport": "Sport",
+      "salons": "Trade fairs",
+      "riviera": "French Riviera"
+    },
+    "references": {
+      "titre": "They trusted us with their guests.",
+      "texte": "From the Paris 2024 Olympic Games to the G7 in Biarritz: thirty-five references, from sport to international summits.",
+      "nombre": "references",
+      "sport": "Sport",
+      "institutions": "Summits and institutions",
+      "salons": "Trade fairs and industry",
+      "culture": "Culture, fashion and shows"
+    },
+    "faq": {
+      "titre": "Frequently asked questions",
+      "q1": "What kinds of events do you handle?",
+      "r1": "Conferences, weddings, festivals, trade fairs, galas and sporting competitions, in Paris, in France and in Europe.",
+      "q2": "Can you organise shuttles?",
+      "r2": "Yes: between the airport, the station, the hotel and the venue, with vehicles suited to the number of guests.",
+      "q3": "Can the chauffeur wait on site?",
+      "r3": "Yes, they stay on standby and follow every change of schedule.",
+      "q4": "Do you work as a white label?",
+      "r4": "Yes, for event agencies who wish to.",
+      "fin": "Your next event",
+      "finTexte": "Date, venue, number of guests: send us the essentials, we get back to you within two hours.",
+      "action": "Plan my event"
+    }
+  },
+  "devis": {
+    "tete": {
+      "titre": "Your quote within two hours, day or night.",
+      "texte": "Call, write on WhatsApp or fill in the form: someone answers you, at any hour.",
+      "info": "24/7 · answer within 2 hours",
+      "formulaire": "Fill in the form",
+      "alt": "White chauffeur gloves and a car key on grey leather"
+    },
+    "formulaire": {
+      "titre": "Your request, in three steps.",
+      "simule": "Demonstration form: nothing is sent.",
+      "etapes": "Three steps: your request, the journey, your details.",
+      "e1": "Your request",
+      "e2": "The journey",
+      "e3": "Your details",
+      "service": "Service",
+      "sChauffeur": "Private chauffeur",
+      "sAeroport": "Airport and Fast Track",
+      "sEvenement": "Event",
+      "sCitytour": "City tour or excursion",
+      "sConciergerie": "Concierge",
+      "sSecurite": "Private security",
+      "date": "Date",
+      "heure": "Time",
+      "passagers": "Number of passengers",
+      "vehicule": "Preferred vehicle",
+      "vehiculeIndifferent": "No preference, advise me",
+      "evenement": "Event (optional)",
+      "depart": "Pick-up",
+      "arrivee": "Destination",
+      "vol": "Flight or train number (optional)",
+      "message": "Message and special requests",
+      "prenom": "First name",
+      "nom": "Last name",
+      "tel": "Phone",
+      "email": "Email",
+      "suivant": "Continue",
+      "precedent": "Back",
+      "envoyer": "Send the request",
+      "donnees": "Your details are only used to answer your request. Privacy policy: to be completed.",
+      "recap": "Summary",
+      "recapVide": "Your request appears here step by step.",
+      "envoye": "Request ready. This is a mock-up: nothing was sent. On the real site, you would receive your quote within two hours."
+    },
+    "adresse": {
+      "titre": "Where to find us",
+      "texte": "Our offices are in Boulogne-Billancourt, on the edge of Paris.",
+      "telephone": "Phone",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "adresse": "Address",
+      "plaque": "Boulogne-Billancourt"
+    }
+  },
+  "introuvable": {
+    "titre": "This journey is not on the schedule.",
+    "texte": "The address you asked for does not exist, or no longer does. Let's go back home, or tell us where you want to go.",
+    "retour": "Back to home",
+    "alt": "Empty rear seat, door open, a forgotten white glove"
+  }
+}

@@ -1,0 +1,14 @@
+… fichiers
+  fait en 0 s
+… mesures
+  22/78
+  48/78
+  74/78
+  fait en 99 s
+… mesures:balayage
+  fait en 18 s
+… films
+  fait en 57 s
+
+Échecs : 0 · À regarder : 8 · Non lancé : 0
+Rapport : /home/claude/work/platinum-paris-maquette/_audit/rapport/rapport.md (passe 20261211-180955-complet-cible-partiel)

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Demander un devis : Platinum Paris</title>
+<meta name="description" content="Votre devis en moins de deux heures, 24 h/24. Par téléphone, WhatsApp, e-mail ou formulaire.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://platinum-paris-maquette.vercel.app/devis">
+<link rel="alternate" hreflang="fr" href="https://platinum-paris-maquette.vercel.app/devis">
+<link rel="alternate" hreflang="en" href="https://platinum-paris-maquette.vercel.app/en/devis">
+<link rel="alternate" hreflang="x-default" href="https://platinum-paris-maquette.vercel.app/devis">
+<style>:root{--fond:#E9EAEC;--texte:#14171C;--voile-fond:#17191D;--ouverture-fond:#17191D;--menu-fond:#17191D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gilda-display-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mulish-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mulish-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gilda Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gilda secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#E9EAEC">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Platinum Paris">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Demander un devis : Platinum Paris">
+<meta property="og:description" content="Votre devis en moins de deux heures, 24 h/24. Par téléphone, WhatsApp, e-mail ou formulaire.">
+<meta property="og:url" content="https://platinum-paris-maquette.vercel.app/devis">
+<meta property="og:image" content="https://platinum-paris-maquette.vercel.app/assets/partage/devis-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gants blancs de chauffeur et clé de voiture">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Platinum Paris","url":"https://platinum-paris-maquette.vercel.app/","telephone":"+33180913158","email":"contact@platinum-paris.com","address":{"@type":"PostalAddress","streetAddress":"83 avenue André Morizet","postalCode":"92100","addressLocality":"Boulogne-Billancourt","addressCountry":"FR"},"areaServed":["Paris","Île-de-France","Côte d'Azur","Alpes"],"openingHours":"Mo-Su 00:00-23:59","award":["European Travel Awards 2026 · Best Luxury Private Chauffeur Service – France","European Travel Awards 2026 · Event Logistics Excellence Award – France","European Travel Awards 2025 · Best Luxury Chauffeur & Concierge Service – France"],"description":"Chauffeur privé, conciergerie et coordination de sécurité à Paris, sur la Côte d'Azur et dans les Alpes, 24 h/24."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="154" height="56"><span data-voile-libelle>Devis</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="264" height="96" data-ouverture-objet>
+  <p class="ouverture-nom">Platinum Paris</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Chauffeur · Conciergerie · 24 h/24</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Platinum Paris" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="132" height="48">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/chauffeur" data-libelle="Chauffeur">Chauffeur</a></li><li><a href="/flotte" data-libelle="Flotte">Flotte</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/devis" data-libelle="Devis" aria-current="page">Devis</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en/devis" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/devis" data-libelle="Devis">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/chauffeur" class="menu-lien" data-libelle="Chauffeur">Chauffeur</a></li><li style="--i:2"><a href="/flotte" class="menu-lien" data-libelle="Flotte">Flotte</a></li><li style="--i:3"><a href="/evenements" class="menu-lien" data-libelle="Événements">Événements</a></li><li style="--i:4"><a href="/devis" class="menu-lien" data-libelle="Devis" aria-current="page">Devis</a></li></ul>
+  <p><a class="bouton" href="tel:+33180913158">Appeler +33 1 80 91 31 58</a></p>
+  <p><a class="entete-langue" href="/en/devis" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-numero" id="debut">
+  <div class="conteneur tete-numero-grille">
+    <div>
+      <p class="surtitre masque-ecran-tres-bas" data-anime>Devis en moins de 2 heures</p>
+      <h1 data-anime="lignes">Votre devis en moins de deux heures, de jour comme de nuit.</h1>
+      <p class="masque-ecran-bas" data-anime>Appelez, écrivez sur WhatsApp ou remplissez le formulaire : un interlocuteur vous répond, à toute heure.</p>
+      <p class="numero-geant" data-anime><a href="tel:+33180913158">+33 1 80 91 31 58</a></p>
+      <p class="tete-actions" data-anime><a class="bouton" href="#formulaire" data-action-principale data-sans-transition>Remplir le formulaire</a> <a class="bouton bouton--contour" href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp +33 7 56 88 60 97</a></p>
+      <p class="une-info" data-info-cle data-anime><span class="pastille"></span>24 h/24 · réponse sous 2 heures</p>
+    </div>
+    <figure class="media tete-numero-media" data-grok data-prioritaire data-fx="zoom" data-fx-force="8" data-iris-centre style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/devis-gants-1168.webp" srcset="/assets/images/grok/devis-gants-480.webp 480w, /assets/images/grok/devis-gants-640.webp 640w, /assets/images/grok/devis-gants-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Gants blancs de chauffeur et clé de voiture sur un cuir gris" width="1168" height="779" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="formulaire-devis conteneur" id="formulaire">
+  <header class="tete-section">
+    <h2 data-anime="lignes">Votre demande, en trois étapes.</h2>
+    <p data-anime>Trois étapes : votre demande, le trajet, vos coordonnées. Formulaire de démonstration : rien n&#39;est envoyé.</p>
+  </header>
+  <div class="devis-grille">
+    <form data-formulaire data-etapes class="formulaire" action="#" novalidate>
+      <ol class="etapes-nav" aria-hidden="true"><li data-etape-nav="1" class="actif">Votre demande</li><li data-etape-nav="2">Le trajet</li><li data-etape-nav="3">Vos coordonnées</li></ol>
+      <fieldset data-etape="1">
+        <legend>Votre demande</legend>
+        <div class="champ"><label for="d-service">Service</label>
+          <select id="d-service" name="service"><option value="chauffeur">Chauffeur privé</option><option value="aeroport">Aéroport et Fast Track</option><option value="evenement">Événement</option><option value="city-tour">City tour ou excursion</option><option value="conciergerie">Conciergerie</option><option value="securite">Sécurité privée</option></select></div>
+        <div class="champs-2">
+          <div class="champ"><label for="d-date">Date</label><input id="d-date" name="date" type="date" required></div>
+          <div class="champ"><label for="d-heure">Heure</label><input id="d-heure" name="heure" type="time"></div>
+        </div>
+        <div class="champs-2">
+          <div class="champ"><label for="d-passagers">Nombre de passagers</label><input id="d-passagers" name="passagers" type="number" min="1" max="200" value="2" inputmode="numeric"></div>
+          <div class="champ"><label for="d-vehicule">Véhicule souhaité</label>
+            <select id="d-vehicule" name="vehicule"><option value="">Peu importe, conseillez-moi</option><option value="goldwing">Honda Goldwing 1800</option><option value="classe-e">Mercedes-Benz Classe E</option><option value="eqe">Mercedes-Benz EQE</option><option value="bmw-i7">BMW i7</option><option value="classe-s">Mercedes-Benz Classe S</option><option value="maybach">Mercedes-Maybach Classe S</option><option value="cullinan">Rolls-Royce Cullinan</option><option value="range-vogue">Range Rover Vogue</option><option value="range-sport">Range Rover Sport</option><option value="escalade">Cadillac Escalade</option><option value="classe-v">Mercedes-Benz Classe V</option><option value="eqv">Mercedes-Benz EQV</option><option value="sprinter">Mercedes-Benz Sprinter</option><option value="autocar">Autocar grand tourisme</option></select></div>
+        </div>
+        <div class="champ"><label for="d-evenement">Événement (facultatif)</label><input id="d-evenement" name="evenement" autocomplete="off"></div>
+        <p class="etape-actions"><button type="button" class="bouton" data-suivant>Continuer</button></p>
+      </fieldset>
+      <fieldset data-etape="2" hidden>
+        <legend>Le trajet</legend>
+        <div class="champ"><label for="d-depart">Lieu de départ</label><input id="d-depart" name="depart" required></div>
+        <div class="champ"><label for="d-arrivee">Destination</label><input id="d-arrivee" name="arrivee" required></div>
+        <div class="champ"><label for="d-vol">Numéro de vol ou de train (facultatif)</label><input id="d-vol" name="vol"></div>
+        <div class="champ"><label for="d-message">Message et demandes particulières</label><textarea id="d-message" name="message" rows="4"></textarea></div>
+        <p class="etape-actions"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button> <button type="button" class="bouton" data-suivant>Continuer</button></p>
+      </fieldset>
+      <fieldset data-etape="3" hidden>
+        <legend>Vos coordonnées</legend>
+        <div class="champs-2">
+          <div class="champ"><label for="d-prenom">Prénom</label><input id="d-prenom" name="prenom" autocomplete="given-name" required></div>
+          <div class="champ"><label for="d-nom">Nom</label><input id="d-nom" name="nom" autocomplete="family-name" required></div>
+        </div>
+        <div class="champs-2">
+          <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel" required></div>
+          <div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+        <p class="etape-actions"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button> <button type="submit" class="bouton">Envoyer la demande</button></p>
+      </fieldset>
+      <p class="message-envoi" data-message-envoi data-texte="Demande prête. C&#39;est une maquette : rien n&#39;a été envoyé. Sur le vrai site, vous recevriez votre devis en moins de deux heures." role="status" tabindex="-1" hidden></p>
+    </form>
+    <aside class="recap" data-recap data-effet="envoi-devis" aria-label="Récapitulatif">
+      <p class="recap-titre">Récapitulatif</p>
+      <dl class="recap-liste" data-recap-liste><dt hidden></dt></dl>
+      <p class="recap-vide" data-recap-vide>Votre demande s&#39;affiche ici au fil des étapes.</p>
+      <img class="recap-logo" src="/assets/images/logo.svg" alt="" width="110" height="40">
+    </aside>
+  </div>
+</section>
+<section class="adresse conteneur" id="adresse">
+  <div class="plaque" data-visuel aria-hidden="true"><span class="plaque-logo"><img src="/assets/images/logo.svg" alt="" width="200" height="72"></span><span class="plaque-ligne">83 · Boulogne-Billancourt</span></div>
+  <div>
+    <h2 data-anime="lignes">Où nous trouver</h2>
+    <p data-anime>Nos bureaux sont à Boulogne-Billancourt, aux portes de Paris.</p>
+    <dl class="coordonnees" data-anime="cascade">
+      <div><dt>Téléphone</dt><dd><a href="tel:+33180913158">+33 1 80 91 31 58</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/33756886097" target="_blank" rel="noopener">+33 7 56 88 60 97</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:contact@platinum-paris.com">contact@platinum-paris.com</a></dd></div>
+      <div><dt>Adresse</dt><dd>83 avenue André Morizet, 92100 Boulogne-Billancourt</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="pied fond-graphite" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="Platinum Paris" width="176" height="64"></p>
+      <p>83 avenue André Morizet, 92100 Boulogne-Billancourt<br><a href="tel:+33180913158">+33 1 80 91 31 58</a><br><a href="mailto:contact@platinum-paris.com">contact@platinum-paris.com</a></p>
+      <p class="pied-dispo">Joignables 24 h/24, 7 j/7</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/chauffeur" data-libelle="Chauffeur">Chauffeur</a></li><li><a href="/flotte" data-libelle="Flotte">Flotte</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/devis" data-libelle="Devis" aria-current="page">Devis</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Nous suivre</strong></p>
+      <ul>
+        <li><a href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp +33 7 56 88 60 97</a></li>
+        <li><a href="https://www.linkedin.com/company/platinum-paris" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.tiktok.com/@platinumparis" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.youtube.com/@PlatinumParis" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Platinum Paris 2020–2026</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="bouton" href="/devis" data-libelle="Devis">Demander un devis</a>
+</div>
+</body>
+</html>

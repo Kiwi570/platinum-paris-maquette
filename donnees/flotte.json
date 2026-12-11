@@ -1,0 +1,142 @@
+[
+ {
+  "id": "goldwing",
+  "nom": "Honda Goldwing 1800",
+  "categorie": {
+   "fr": "Moto avec pilote",
+   "en": "Motorbike with rider"
+  },
+  "places": 1,
+  "famille": "moto"
+ },
+ {
+  "id": "classe-e",
+  "nom": "Mercedes-Benz Classe E",
+  "categorie": {
+   "fr": "Business",
+   "en": "Business"
+  },
+  "places": 3,
+  "famille": "berline"
+ },
+ {
+  "id": "eqe",
+  "nom": "Mercedes-Benz EQE",
+  "categorie": {
+   "fr": "Électrique",
+   "en": "Electric"
+  },
+  "places": 3,
+  "famille": "electrique"
+ },
+ {
+  "id": "bmw-i7",
+  "nom": "BMW i7",
+  "categorie": {
+   "fr": "Limousine électrique",
+   "en": "Electric limousine"
+  },
+  "places": 3,
+  "famille": "electrique"
+ },
+ {
+  "id": "classe-s",
+  "nom": "Mercedes-Benz Classe S",
+  "categorie": {
+   "fr": "Premium",
+   "en": "Premium"
+  },
+  "places": 2,
+  "famille": "berline"
+ },
+ {
+  "id": "maybach",
+  "nom": "Mercedes-Maybach Classe S",
+  "categorie": {
+   "fr": "Limousine",
+   "en": "Limousine"
+  },
+  "places": 2,
+  "famille": "berline"
+ },
+ {
+  "id": "cullinan",
+  "nom": "Rolls-Royce Cullinan",
+  "categorie": {
+   "fr": "VIP",
+   "en": "VIP"
+  },
+  "places": 2,
+  "famille": "suv"
+ },
+ {
+  "id": "range-vogue",
+  "nom": "Range Rover Vogue",
+  "categorie": {
+   "fr": "SUV",
+   "en": "SUV"
+  },
+  "places": 3,
+  "famille": "suv"
+ },
+ {
+  "id": "range-sport",
+  "nom": "Range Rover Sport",
+  "categorie": {
+   "fr": "Sport",
+   "en": "Sport"
+  },
+  "places": 3,
+  "famille": "suv"
+ },
+ {
+  "id": "escalade",
+  "nom": "Cadillac Escalade",
+  "categorie": {
+   "fr": "SUV américain",
+   "en": "American SUV"
+  },
+  "places": 6,
+  "famille": "suv"
+ },
+ {
+  "id": "classe-v",
+  "nom": "Mercedes-Benz Classe V",
+  "categorie": {
+   "fr": "Van",
+   "en": "Van"
+  },
+  "places": 6,
+  "famille": "van"
+ },
+ {
+  "id": "eqv",
+  "nom": "Mercedes-Benz EQV",
+  "categorie": {
+   "fr": "Van électrique",
+   "en": "Electric van"
+  },
+  "places": 6,
+  "famille": "electrique"
+ },
+ {
+  "id": "sprinter",
+  "nom": "Mercedes-Benz Sprinter",
+  "categorie": {
+   "fr": "Minibus",
+   "en": "Minibus"
+  },
+  "places": 15,
+  "famille": "groupe"
+ },
+ {
+  "id": "autocar",
+  "nom": "Autocar grand tourisme",
+  "categorie": {
+   "fr": "Car",
+   "en": "Coach"
+  },
+  "places": 59,
+  "famille": "groupe"
+ }
+]

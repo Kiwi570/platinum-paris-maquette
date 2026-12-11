@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Platinum Paris",
+  "url": "https://platinum-paris-maquette.vercel.app/",
+  "telephone": "+33180913158",
+  "email": "contact@platinum-paris.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "83 avenue André Morizet", "postalCode": "92100", "addressLocality": "Boulogne-Billancourt", "addressCountry": "FR" },
+  "areaServed": ["Paris", "Île-de-France", "Côte d'Azur", "Alpes"],
+  "openingHours": "Mo-Su 00:00-23:59",
+  "award": ["European Travel Awards 2026 · Best Luxury Private Chauffeur Service – France", "European Travel Awards 2026 · Event Logistics Excellence Award – France", "European Travel Awards 2025 · Best Luxury Chauffeur & Concierge Service – France"],
+  "description": { "fr": "Chauffeur privé, conciergerie et coordination de sécurité à Paris, sur la Côte d'Azur et dans les Alpes, 24 h/24.", "en": "Private chauffeur, concierge and security coordination in Paris, on the French Riviera and in the Alps, 24/7." }
+}

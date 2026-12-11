@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.platinum-paris.com",
+  "pagesTypes": ["/", "/chauffeur", "/flotte", "/evenements", "/devis"],
+  "effets": ["horloge-de-bord", "reflet-chrome", "places", "onde-boulogne", "filet", "trajet-fast-track", "routes-roadshow", "selecteur-passagers", "rendez-vous-qui-s-allument", "envoi-devis"],
+  "lieuxReels": ["Versailles", "Place Vendôme", "Giverny", "Mont-Saint-Michel", "Nice", "Cannes", "Saint-Tropez", "Monaco", "Courchevel", "Megève", "Val d'Isère", "Londres", "London", "Milan", "Dubaï", "Dubai", "New York", "Roissy", "Charles-de-Gaulle", "Orly", "Le Bourget", "Boulogne-Billancourt"],
+  "momentGestes": ["[data-mois-pas=\"1\"]", "[data-choisir-mois=\"6\"]", "[data-choisir-mois=\"10\"]"]
+}

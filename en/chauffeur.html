@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Private chauffeur and airports: Platinum Paris</title>
+<meta name="description" content="Chauffeur by the hour or by the day, CDG, Orly and Le Bourget transfers, Fast Track, railway stations, roadshows and long distance.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://platinum-paris-maquette.vercel.app/en/chauffeur">
+<link rel="alternate" hreflang="fr" href="https://platinum-paris-maquette.vercel.app/chauffeur">
+<link rel="alternate" hreflang="en" href="https://platinum-paris-maquette.vercel.app/en/chauffeur">
+<link rel="alternate" hreflang="x-default" href="https://platinum-paris-maquette.vercel.app/chauffeur">
+<style>:root{--fond:#E9EAEC;--texte:#14171C;--voile-fond:#17191D;--ouverture-fond:#17191D;--menu-fond:#17191D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gilda-display-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mulish-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mulish-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gilda Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gilda secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#E9EAEC">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Platinum Paris">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Private chauffeur and airports: Platinum Paris">
+<meta property="og:description" content="Chauffeur by the hour or by the day, CDG, Orly and Le Bourget transfers, Fast Track, railway stations, roadshows and long distance.">
+<meta property="og:url" content="https://platinum-paris-maquette.vercel.app/en/chauffeur">
+<meta property="og:image" content="https://platinum-paris-maquette.vercel.app/assets/partage/chauffeur-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A chauffeur holds an umbrella over the car door">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Platinum Paris","url":"https://platinum-paris-maquette.vercel.app/","telephone":"+33180913158","email":"contact@platinum-paris.com","address":{"@type":"PostalAddress","streetAddress":"83 avenue André Morizet","postalCode":"92100","addressLocality":"Boulogne-Billancourt","addressCountry":"FR"},"areaServed":["Paris","Île-de-France","Côte d'Azur","Alpes"],"openingHours":"Mo-Su 00:00-23:59","award":["European Travel Awards 2026 · Best Luxury Private Chauffeur Service – France","European Travel Awards 2026 · Event Logistics Excellence Award – France","European Travel Awards 2025 · Best Luxury Chauffeur & Concierge Service – France"],"description":"Private chauffeur, concierge and security coordination in Paris, on the French Riviera and in the Alps, 24/7."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="154" height="56"><span data-voile-libelle>Chauffeur</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="264" height="96" data-ouverture-objet>
+  <p class="ouverture-nom">Platinum Paris</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Chauffeur · Concierge · 24/7</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/en" aria-label="Platinum Paris" data-libelle="Home">
+      <img src="/assets/images/logo.svg" alt="" width="132" height="48">
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/en/chauffeur" data-libelle="Chauffeur" aria-current="page">Chauffeur</a></li><li><a href="/en/flotte" data-libelle="Fleet">Fleet</a></li><li><a href="/en/evenements" data-libelle="Events">Events</a></li><li><a href="/en/devis" data-libelle="Quote">Quote</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/chauffeur" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">fr</a>
+      <a class="bouton" href="/en/devis" data-libelle="Quote">Request a quote</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/en/chauffeur" class="menu-lien" data-libelle="Chauffeur" aria-current="page">Chauffeur</a></li><li style="--i:2"><a href="/en/flotte" class="menu-lien" data-libelle="Fleet">Fleet</a></li><li style="--i:3"><a href="/en/evenements" class="menu-lien" data-libelle="Events">Events</a></li><li style="--i:4"><a href="/en/devis" class="menu-lien" data-libelle="Quote">Quote</a></li></ul>
+  <p><a class="bouton" href="tel:+33180913158">Call +33 1 80 91 31 58</a></p>
+  <p><a class="entete-langue" href="/chauffeur" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-scindee" id="debut">
+  <div class="tete-scindee-texte">
+    <p class="surtitre masque-ecran-tres-bas" data-anime>Chauffeur and airports</p>
+    <h1 data-anime="lignes">Your chauffeur, by the hour, by the day or from one airport to another.</h1>
+    <p class="masque-ecran-bas" data-anime>Selected, discreet and punctual chauffeurs for your transfers, business meetings, evenings and tours, in France and abroad.</p>
+    <p class="tete-actions" data-anime><a href="/en/devis?[object Object]" class="bouton" data-libelle="Quote" data-action-principale>Request a quote</a> <a class="bouton bouton--contour" href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="tete-bandeau" data-info-cle data-anime><span class="pastille"></span>CDG · Orly · Le Bourget · 7 stations</p>
+  </div>
+  <figure class="media tete-scindee-media" data-prioritaire data-fx="zoom" data-fx-force="10" data-iris-centre style="--cadrage:45% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/chauffeur-maybach-mobile-640.webp 640w, /assets/images/chauffeur-maybach-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/chauffeur-maybach-1280.webp" srcset="/assets/images/chauffeur-maybach-640.webp 640w, /assets/images/chauffeur-maybach-1280.webp 1280w, /assets/images/chauffeur-maybach-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="A chauffeur holds a black umbrella over the car door in light evening rain" width="1280" height="800" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+</section>
+<section class="formules conteneur" id="formules">
+  <header class="tete-section">
+    <h2 data-anime="lignes">Six ways to hand us the road.</h2>
+    <figure class="media formules-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/chauffeur-parapluie-reel-1168.webp" srcset="/assets/images/chauffeur-parapluie-reel-480.webp 480w, /assets/images/chauffeur-parapluie-reel-640.webp 640w, /assets/images/chauffeur-parapluie-reel-1168.webp 1168w" sizes="(max-width: 760px) 60vw, 22vw" alt="A Platinum Paris chauffeur holds an umbrella over the open car door" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </header>
+  <ul class="formules-grille" data-anime="cascade">
+    <li class="formule"><svg class="formule-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><h3>By the hour or by the day</h3><p>In Paris, Île-de-France and on the Riviera: dinners, galas, private events, shopping days.</p></li><li class="formule"><svg class="formule-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M6 30l36-12-3-4-14 4-9-9-4 1 6 11-8 3-4-3-3 1 3 6z"/></svg><h3>Airports</h3><p>Charles-de-Gaulle, Orly and Le Bourget: welcome with a name board, priority access to certain areas.</p></li><li class="formule"><svg class="formule-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><rect x="12" y="6" width="24" height="28" rx="5"/><path d="M12 22h24M18 34l-5 8M30 34l5 8"/><circle cx="18" cy="28" r="1.5"/><circle cx="30" cy="28" r="1.5"/></svg><h3>Railway stations</h3><p>Gare du Nord, Gare de Lyon, Montparnasse, Gare de l&#39;Est, Austerlitz, Saint-Lazare and Bercy.</p></li><li class="formule"><svg class="formule-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><circle cx="8" cy="36" r="3"/><circle cx="24" cy="14" r="3"/><circle cx="40" cy="30" r="3"/><path d="M10 34l12-18M26 16l12 12"/></svg><h3>Roadshows</h3><p>A tour of investors, clients or partners: the same chauffeur from city to city.</p></li><li class="formule"><svg class="formule-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M4 38h40M10 38l8-24h12l8 24M24 16v6M24 26v6"/></svg><h3>Long distance</h3><p>From Paris: Brussels, Geneva, Luxembourg, Milan, Frankfurt, Lyon, Marseille, Bordeaux.</p></li><li class="formule"><svg class="formule-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c-6 6-6 28 0 34M24 7c6 6 6 28 0 34"/></svg><h3>International</h3><p>Geneva, London, New York, Miami, Dubai, Riyadh, Doha and Abu Dhabi, with a network of chosen partners.</p></li>
+  </ul>
+</section>
+<section class="fast-track fond-graphite" id="fast-track">
+  <div class="conteneur fast-track-grille">
+    <div class="fast-track-tete">
+      <h2 data-anime="lignes">Fast Track and airport welcome.</h2>
+      <p data-anime>At Charles-de-Gaulle and Orly, an agent welcomes you, accompanies you and opens the priority lanes offered by the airport and your service.</p>
+      <figure class="media fast-track-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/accueil-tablette-1168.webp" srcset="/assets/images/accueil-tablette-480.webp 480w, /assets/images/accueil-tablette-640.webp 640w, /assets/images/accueil-tablette-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="An agent holds a Platinum Paris tablet in an arrivals hall" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <div class="fast-track-etapes">
+      <div class="voie" aria-hidden="true"><span class="voie-ligne"></span><span class="voie-point" data-effet="trajet-fast-track"></span></div>
+      <ol class="etapes">
+        <li class="etape" style="--i:0"><span class="etape-num">01</span><h3>On arrival</h3><p>The agent waits with a board bearing your name, guides you to the baggage belt, then to your chauffeur.</p></li><li class="etape" style="--i:1"><span class="etape-num">02</span><h3>On departure</h3><p>Help with luggage, easier security checks, escort to the lounge or the gate. For a VAT refund, a stop at the desk before check-in.</p></li><li class="etape" style="--i:2"><span class="etape-num">03</span><h3>In transit</h3><p>Formalities, luggage and the next flight: a representative guides you from one plane to the other. Just give us both flight numbers.</p></li>
+      </ol>
+      <div class="bon-a-savoir">
+        <h3>Good to know</h3>
+        <ul><li>Fast Track does not give your luggage priority.</li><li>Priority lanes depend on the airport, the terminal and the destination.</li><li>The chauffeur transfer is an option, including between CDG and Orly.</li><li>Economy, business or first class: on request, subject to availability.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="routes conteneur" id="routes">
+  <div class="routes-texte">
+    <h2 data-anime="lignes">From roadshows to long distance.</h2>
+    <p data-anime>A day in Lyon, an eight-city tour, a return trip to Geneva: your chauffeur leaves from Paris and follows you, with no change of car or contact.</p>
+    <dl class="routes-liste" data-anime="cascade">
+      <div><dt>In France</dt><dd>Lyon · Marseille · Nice · Lille · Bordeaux · Strasbourg · Nantes · Toulouse</dd></div>
+      <div><dt>Next door</dt><dd>Brussels · Geneva · Luxembourg · Milan · Frankfurt</dd></div>
+    </dl>
+  </div>
+  <div class="routes-carte" data-visuel><svg class="carte carte-routes-fr" viewBox="0 0 640 640" role="img" aria-labelledby="carte-routes-titre">
+  <title id="carte-routes-titre">Map: routes from Paris to eight French cities and five neighbouring cities (Brussels, Geneva, Luxembourg, Milan, Frankfurt)</title>
+  <path class="carte-voisins" d="M235.4,0L235.5,0.1L237.2,4L238.7,5.2L246.6,7.1L251.4,7.2L260.9,6.5L265.4,6.7L267,7.3L267,10.6L266.1,18.7L264.8,20.3L252.2,26.7L249.4,31.3L248.6,34.1L241.3,33.5L237.8,36.3L231.7,38.2L227.1,40.2L222.5,42.7L218.6,43.3L202.8,39.5L193.1,39.4L179.8,41.6L176.4,40.9L171.6,38.1L166.5,36L160.6,34.9L155.5,32.1L158.5,37.1L151.1,41.2L147.8,41.9L144.4,41.5L137.2,42.4L130.8,41.4L131.6,44.6L133.1,47.6L131.7,48.7L130.2,48.9L118,45.9L116.1,46.2L114.6,48.1L110.1,46.8L106,43.1L101.5,40.5L96.7,39.1L92.8,39.2L76.5,43.1L72.8,48.1L70.7,55.4L67.9,61.8L63.6,66.5L59.1,66.9L55.1,63L47.5,58.4L44.9,55.5L44.1,55.3L43.2,56.2L39.9,57.1L36.7,56.8L31.6,57.4L22.5,59.6L18.7,61.4L10.6,66.5L8.8,68L5.5,73.6L1.1,74.2L0,72.9L0,58.3L0,58.3L6.7,52.8L11.1,48.4L12.8,45.9L15,44.4L17.4,44L19,41.1L31.1,30.1L32.3,27.5L33.3,22.7L34.6,18L43.8,15.7L48.9,6.1L50.1,5.5L62.5,4.7L71.6,5.6L80.5,8.3L85.1,8.9L89.8,8.5L93.6,6.1L98.2,0L235.4,0ZM168.7,45.7L165.2,47.7L164,50.1L163.1,51L161,51.6L158.9,51.5L150.9,46L148.9,46.1L150.9,43.9L156.2,42.3L159.2,40L165.7,42.7ZM640,291.7L637.7,291.3L634.2,288.1L631.7,288.8L629.6,289.8L628.8,293.3L628.3,297.2L628.8,299.4L630.5,300.9L632,304.4L633.2,309L634.2,311L633.5,312L631.5,312.8L629.8,312.4L626.2,307.1L624.7,305.1L622.3,305L618.3,306.6L612.3,310.2L609.7,310.5L607.5,310L605.2,307.6L603.2,302.7L602.3,299.5L601.1,299.7L597,299.1L595.3,300.5L595.7,305.7L595.7,312.2L594.1,316.5L588.9,324.2L587.2,327.5L586.4,329.8L586.4,331.7L587.6,335.1L588.9,338.2L588.1,340.2L585.3,341.4L582.9,339.5L581.9,336.2L576.9,331.7L578.6,327.6L578.3,326.5L570.5,325L567.1,322.3L562.1,317.2L561,315L560.8,307.6L560.4,305.8L559.7,305L557.6,305.1L554.7,307.9L552,312L546.5,316.8L545.9,317.7L548.2,321.8L548.1,323.4L543.9,330.5L543.2,332.8L537.4,337.4L534.7,339.2L526.2,336.5L523.8,336.2L520.1,338.6L514.9,340.8L506.5,343.3L503.2,342L501.7,340.7L500.8,338.7L498.5,335.2L495.9,333.2L494.1,330.9L491.8,328.5L490.3,326.5L491.8,319.5L490.3,317.2L489.4,313.8L489.7,311.4L488.9,310.9L481.2,310L474.8,310.7L470.4,313.2L466.7,317.1L466.3,318L466.6,318.6L468.6,322L465.7,325.9L460.9,328.8L457.5,329.3L455.9,328.8L455.8,324.8L458.5,323.3L461,320.7L461.6,317L461.9,314.5L459.1,311.5L459.4,309.6L460.9,305.9L461.7,302.8L463,300L468,295.3L473.1,290.7L473.7,285.8L473.9,280L474.6,278.6L481.6,274.8L483.2,273.3L484,271.3L489.3,264.6L494.6,257.9L495.5,255.7L496.4,254.4L496.3,253.3L495.7,252.6L492.9,252.2L491.9,250.2L494.6,246.4L498.1,244L501.6,243.8L503,244.7L502.9,245.9L504.5,247.1L507.2,247.4L510.4,246.8L513.6,245.2L515.4,241.8L516.3,239.3L521.2,236.2L524.8,237.4L534.2,237.3L541.3,236.1L545.5,233.9L550.9,233.5L554.6,234.3L555.1,234.2L556.2,233.8L557,232.7L560.4,231.8L560.8,230.9L560.6,230L560,229.6L555.8,230.4L554.1,229.8L553.7,228.2L554.8,225.5L557.7,223.1L560.3,222.4L562.2,222.8L567.1,226.5L568.2,226.7L568.9,225.9L569.7,225.4L571.4,226L573.3,228.5L573.6,228.9L583.9,227.1L586.1,226.9L593.5,230.9L601.1,234.9L601.1,234.9L602.3,235.5L605.6,238.1L605.4,242.7L602.5,250.5L601.2,256.7L601.5,261.4L601.9,263.5L602.5,263.5L605.9,263.5L607.6,263.4L612.8,264.1L617.2,265.6L618.3,267.5L618.9,269.9L624.2,272.6L630.2,274.1L632.1,273.3L638.5,265.1L640,265.6L640,291.7ZM0,485.5L13.1,483.7L18.9,482L24,483.8L31.8,481.9L35.4,482.6L39.8,486.8L56.2,493L60.9,489.2L64.2,488.4L76,491.9L87.8,498L94.1,498.7L103.4,497.9L111.1,495L112.6,494.6L112.6,494.6L112.6,496.8L114,499.9L115.9,501.1L119.7,502.8L122.6,503.2L126.7,504.2L129.3,506.1L129.3,508.7L128.4,511.6L126.6,514.2L125.5,516.3L126.4,517.6L127.8,518.6L129.3,518.9L130.4,518.6L131.3,517.1L132.9,515.1L133.7,514.9L133.7,516L134.2,517.5L139.2,520.2L149.9,525.2L154.1,525.5L157.7,526.2L158.6,528.1L165.3,535.3L166.9,535.1L170,535.4L173.8,535L176.5,533.8L178.3,534.1L180.2,535.6L182.5,536.8L185.5,539.2L188,542.1L189.8,543.1L200.8,541.6L203.2,543.4L205.9,543.5L208.8,543.1L215.2,544.2L220.5,544.2L221,543.4L221.6,537.3L222.5,535.1L223.7,534.6L226.8,535.1L237.8,539L242.4,541.4L246.8,543.3L250.7,543.7L253.1,544.9L256.6,550.9L256.1,553.8L256.2,554.9L256.7,556.9L256.5,559.2L257.4,560.7L259.1,561L261.4,560.5L263.7,559.6L268,557.2L269.2,556.8L276.2,559.8L279.4,561.7L280.5,563.9L281.9,566L284.1,566.3L287.1,564.3L291.9,562.2L299.8,564.2L308.7,567.1L312.5,567.4L312.7,566L313.3,564.1L314.8,563.2L317,562.9L320.1,561.9L323.6,560.2L327,559.6L330.8,560.8L335.5,561.8L338.3,561.8L339.4,565.7L341.7,567.2L342.6,570.5L338.6,572.4L336.1,572.6L335.5,578.4L336.5,580.2L338.8,581.7L339.5,583.4L340,592L335.4,597.2L328.7,603L296.3,621.6L288.5,630.6L285.6,632.6L261.5,637.9L255.4,640L0,640ZM395.8,0L391.9,3.7L390.1,3.7L387.8,2.1L386.7,0.5L384.3,1.5L382.1,3.5L383,7.3L381.8,7.9L379.1,7.7L376,6.2L372.6,5.3L367.4,2.7L360.3,5L355.3,2.4L351.3,2.3L348.6,0.2L348.4,0L370.1,0L370.1,0L372.7,1.9L375.2,1.8L377.9,0.9L377.3,0L395.8,0ZM452.3,0L452.3,0.1L452.3,2.5L451.3,6L448.2,14.3L448.2,15.9L448.5,17.1L449.8,17.3L450.7,17.9L450.4,19L444.1,24.9L443.3,25.9L440.6,25.7L440.2,26.7L440.5,28.2L441.7,29.5L444.1,30.1L446.1,31.4L447.9,34.1L446.1,43.8L446.1,43.8L442.1,43.9L438.4,43.9L436.4,43.6L434.3,42.7L433.2,40.8L432,38.6L432.2,37.1L435.6,33L436.1,31.8L435.7,31.2L436.1,29.4L438.5,23.3L438.7,20.8L437.5,19.1L435.7,18.2L430,16.5L427.3,14.1L426.1,11.9L424.8,11.3L423,12.1L418.4,13.1L414.6,12L410,8L408.9,4.2L408.3,1.4L407.1,0.4L405.7,1.9L403.9,4.3L400.1,4.6L399.1,4.1L398.8,2.8L398.7,1.7L397.5,0.2L397.3,0L452.3,0ZM376,6.2L375.5,8.6L374.1,11.2L369,14.9L363.6,17.5L360.9,17.2L358.9,15.9L357.9,14.6L355,13.4L351.1,12.7L348.5,14.2L346.9,15.5L345.3,15.3L344.2,14.2L343.2,12.5L342.1,7.1L345,6.1L351.4,5.6L356.3,7.5L362.8,8.3L367.8,5.7L371.7,7.9ZM527.2,474.4L524.6,475.6L524.7,474.3L525.3,473.5L526,473.2L527,473.6ZM452.5,82.7L452.2,84.3L452.5,88.1L453.8,91.7L456.5,95.3L458.6,97.9L461.4,99.9L466.3,101.8L468.2,102.1L468.4,104.8L468.3,107.7L466.8,109.4L465.3,111.7L464.2,114.6L463.3,120L463.3,123.8L460.5,122.4L459,121.4L456.5,121.1L454.1,122.1L452.4,124.1L449.8,124.7L447.8,124.3L446.4,122.9L445.4,122.1L442.2,121.4L440.8,119.4L441.8,118.4L442.6,116.7L443.2,114.6L444.2,112.6L440.9,107.3L440.2,105.6L437.6,102.7L437.6,101.2L438.1,99.6L437.9,98.5L438.1,95.8L439.7,93.1L440.8,89.8L442.6,85.5L446.9,80L449.9,80.8L451.3,80.7L452.2,82.5ZM640,448.6L627.7,445.5L607.1,433.6L603,433.7L590.8,429.3L583.4,429L574.4,434.3L563.8,448.1L555.2,462.1L552,465L540.2,470.4L529.6,473.2L529.2,469.8L528.8,467.2L530.4,464.2L533.2,460.7L535.7,456.2L536.6,453.1L536,451.1L534.6,448.2L532.8,448.1L522.9,451.1L520.4,450.6L512.7,447.2L504.5,442.6L501.3,439.3L500,436L500.7,433.7L499.9,431.5L498.2,428.7L499.5,425.3L501.8,421L502.9,418.1L505,417.3L505.8,415.5L503.9,408.7L502.9,407.7L501.4,406.9L499.2,406.9L495.4,405.7L492.4,403.5L491.6,400.3L490.1,397.3L487.4,394.6L487.1,391.6L489.7,389.8L493.6,389.5L496.3,390L502.2,384.8L504.4,384.3L506.4,383.1L507.6,376.2L508.9,374.1L509.1,372.9L507.8,371.6L502.7,367L500.1,362.2L496.4,356.9L493,354.6L492.3,352.7L492.1,350.2L492.7,348.1L498.3,344.5L501.7,340.7L501.7,340.7L503.2,342L506.5,343.3L514.9,340.8L520.1,338.6L523.8,336.2L526.2,336.5L534.7,339.2L537.4,337.4L543.2,332.8L543.9,330.5L548.1,323.4L548.2,321.8L545.9,317.7L546.5,316.8L552,312L554.7,307.9L557.6,305.1L559.7,305L560.4,305.8L560.8,307.6L561,315L562.1,317.2L567.1,322.3L570.5,325L578.3,326.5L578.6,327.6L576.9,331.7L581.9,336.2L582.9,339.5L585.3,341.4L588.1,340.2L588.9,338.2L587.6,335.1L586.4,331.7L586.4,329.8L587.2,327.5L588.9,324.2L594.1,316.5L595.7,312.2L595.7,305.7L595.3,300.5L597,299.1L601.1,299.7L602.3,299.5L603.2,302.7L605.2,307.6L607.5,310L609.7,310.5L612.3,310.2L618.3,306.6L622.3,305L624.7,305.1L626.2,307.1L629.8,312.4L631.5,312.8L633.5,312L634.2,311L633.2,309L632,304.4L630.5,300.9L628.8,299.4L628.3,297.2L628.8,293.3L629.6,289.8L631.7,288.8L634.2,288.1L637.7,291.3L640,291.7L640,448.6ZM604.5,640L609.3,633.2L614.2,630.8L616.7,627.9L617.3,624.3L619.4,623.3L622.2,626.5L625.4,626.6L630.5,629L632.8,631.6L634.9,634.7L636.7,636L638.6,636.7L639,637.4L637.5,638.3L636.9,640L604.5,640ZM573.8,640L575.2,636.4L577.7,634.8L578.8,635.9L577.7,638.5L576.3,640L576.3,640L576.3,640L573.8,640ZM640,230.1L639,229.8L638.8,230.5L638.3,238.2L637.2,241.5L635.1,245L632.3,247.1L629.9,247.6L629.9,245.2L630.2,242.3L628.3,241.8L625.7,241.7L624.5,241L624.6,238.8L623.9,237.6L622.7,236.2L619.8,234.5L614.1,232.1L610.3,230.9L608.9,232.5L606.3,234.3L602.1,234.2L601.1,234.9L601.1,234.9L593.5,230.9L586.1,226.9L583.9,227.1L573.6,228.9L573.3,228.5L571.4,226L569.7,225.4L568.9,225.9L568.2,226.7L567.1,226.5L562.2,222.8L560.3,222.4L557.7,223.1L554.8,225.5L553.7,228.2L554.1,229.8L555.8,230.4L560,229.6L560.6,230L560.8,230.9L560.4,231.8L557,232.7L556.2,233.8L555.1,234.2L554.6,234.3L550.9,233.5L545.5,233.9L541.3,236.1L534.2,237.3L524.8,237.4L521.2,236.2L519.1,235.5L517.3,231.5L517.4,225.2L519.2,217L519.4,210.9L518.2,207.2L519.2,201.3L522.4,193.5L524.3,185.3L525.1,176.8L526.6,171.1L529.7,167.1L537.2,155.8L537.9,154.9L537.3,149.5L535,148.9L531.7,147.5L523.4,146.1L515.8,145.4L512.2,144.1L508.9,140.2L507,140.2L503.4,141.9L498.8,143.1L495.5,142.4L493.4,142.7L492.2,143.5L491.6,142.9L490.6,139.4L488.8,138.5L486.1,137.9L484.4,138.3L483.3,140.1L481.6,141.5L479.8,141.1L474.4,133.3L473,131.5L472.5,129.9L471.2,127L467.8,124.2L464.8,123.4L463.3,123.8L463.3,120L464.2,114.6L465.3,111.7L466.8,109.4L468.3,107.7L468.4,104.8L468.2,102.1L466.3,101.8L461.4,99.9L458.6,97.9L456.5,95.3L453.8,91.7L452.5,88.1L452.2,84.3L452.5,82.7L452.6,81.5L454.6,75.7L461.8,70.1L460.8,65L460.5,61.8L458.6,59.8L455,59.1L454,57.7L453.5,56.3L456.1,53L452.7,50.6L451.2,48L446.7,45L446.1,43.8L447.9,34.1L446.1,31.4L444.1,30.1L441.7,29.5L440.5,28.2L440.2,26.7L440.6,25.7L443.3,25.9L444.1,24.9L450.4,19L450.7,17.9L449.8,17.3L448.5,17.1L448.2,15.9L448.2,14.3L451.3,6L452.3,2.5L452.3,0.1L452.3,0L640,0ZM397.3,0L397.5,0.2L398.7,1.7L398.8,2.8L399.1,4.1L400.1,4.6L403.9,4.3L405.7,1.9L407.1,0.4L408.3,1.4L408.9,4.2L410,8L414.6,12L418.4,13.1L423,12.1L424.8,11.3L426.1,11.9L427.3,14.1L430,16.5L435.7,18.2L437.5,19.1L438.7,20.8L438.5,23.3L436.1,29.4L435.7,31.2L436.1,31.8L435.6,33L432.2,37.1L432,38.6L433.2,40.8L434.3,42.7L436.4,43.6L438.4,43.9L442.1,43.9L446.1,43.8L446.7,45L451.2,48L452.7,50.6L456.1,53L453.5,56.3L454,57.7L455,59.1L458.6,59.8L460.5,61.8L460.8,65L461.8,70.1L454.6,75.7L452.6,81.5L452.5,82.7L452.2,82.5L451.3,80.7L449.9,80.8L446.9,80L442.6,85.5L440.8,89.8L439.7,93.1L438.1,95.8L437.9,98.5L438.1,99.6L437.6,101.2L437.6,102.7L440.2,105.6L440.9,107.3L444.2,112.6L443.2,114.6L442.6,116.7L441.8,118.4L440.8,119.4L437.6,119.4L433.6,120.2L430.9,121.3L429.4,121.4L426.4,118.8L423.1,114.9L420.9,113L420,111.3L417.4,110.7L413.7,108.8L411,106.7L408.8,105.4L405.8,104.8L403.3,105L402.4,101.3L402,97.1L399.9,94.4L402.6,83.3L400.8,82.3L399,83.2L396.4,85.9L395.2,89.1L394.6,91.8L390.2,94.5L383.1,95.6L375.5,94.7L374.3,94.1L373.9,93.3L373.9,92.4L374.3,90.9L375.7,89L376,86.4L374.5,84.3L373.6,83.4L374,81.3L375,78.6L375.1,77.1L369.9,72.4L366.2,71.6L362.5,71.5L359.8,71L358.2,71.2L357.1,72.5L355.8,73.5L354.9,72.3L353.3,64.2L352,63L347.3,61.6L341,61.1L339.3,59.6L338.3,55.9L337.7,51.5L335.6,47.2L334.6,46.1L332.8,44.3L329.4,45.1L325.4,47.5L323.1,48.2L322.1,48.5L319,46L315.5,42.2L312.7,38.2L312,36L312.9,33.3L311.9,31.2L310.4,27.4L310,24.5L327,14.1L337.2,8.7L342.1,7.1L343.2,12.5L344.2,14.2L345.3,15.3L346.9,15.5L348.5,14.2L351.1,12.7L355,13.4L357.9,14.6L358.9,15.9L360.9,17.2L363.6,17.5L369,14.9L374.1,11.2L375.5,8.6L376,6.2L376,6.2L379.1,7.7L381.8,7.9L383,7.3L382.1,3.5L384.3,1.5L386.7,0.5L387.8,2.1L390.1,3.7L391.9,3.7L395.8,0L397.3,0ZM269.2,556.8L268,557.2L263.7,559.6L261.4,560.5L259.1,561L257.4,560.7L256.5,559.2L256.7,556.9L256.2,554.9L256.1,553.8L256.6,550.9L258.1,549.3L260.1,548L263.1,548.5L269.5,550.6L270.9,552.3L270.9,553.5L269.7,555.4Z"/>
+  <path class="carte-pays" d="M623.3,526.5L622.8,535.6L623.9,538.2L625.7,540L626.7,542L630,566L629.8,568L625,578.2L624.1,581.1L624.7,593.3L624,596.6L622.3,600L619.6,610.6L616.8,615.5L607.8,610.4L602.6,608.4L600.1,605.9L598.2,604.2L599.1,601.7L601.2,599L601.4,597L595.9,595.1L593.3,593.8L593.1,591.2L594.6,587L593.6,583.6L590.6,584L588.1,583.7L587.8,581.8L589.3,579.5L591.4,576.4L591,573.2L588.2,572L585.5,569.5L584.3,566L586.1,563.4L589,561.5L586.6,558L584.9,558L583.7,557.4L584.6,555.6L586.7,552.8L589.6,545L593.9,541.1L601.9,538.1L604.2,537L605.9,534.1L608.1,532.2L610.7,532.2L613.4,533L615,534.1L616.2,532.8L616.9,529.4L616,526.5L615.7,518.4L616.8,513.8L619.2,513.3L621.5,515.7L621.6,517.8L622.8,523ZM521.2,236.2L516.3,239.3L515.4,241.8L513.6,245.2L510.4,246.8L507.2,247.4L504.5,247.1L502.9,245.9L503,244.7L501.6,243.8L498.1,244L494.6,246.4L491.9,250.2L492.9,252.2L495.7,252.6L496.3,253.3L496.4,254.4L495.5,255.7L494.6,257.9L489.3,264.6L484,271.3L483.2,273.3L481.6,274.8L474.6,278.6L473.9,280L473.7,285.8L473.1,290.7L468,295.3L463,300L461.7,302.8L460.9,305.9L459.4,309.6L459.1,311.5L461.9,314.5L461.6,317L461,320.7L458.5,323.3L455.8,324.8L455.9,328.8L457.5,329.3L460.9,328.8L465.7,325.9L468.6,322L466.6,318.6L466.3,318L466.7,317.1L470.4,313.2L474.8,310.7L481.2,310L488.9,310.9L489.7,311.4L489.4,313.8L490.3,317.2L491.8,319.5L490.3,326.5L491.8,328.5L494.1,330.9L495.9,333.2L498.5,335.2L500.8,338.7L501.7,340.7L498.3,344.5L492.7,348.1L492.1,350.2L492.3,352.7L493,354.6L496.4,356.9L500.1,362.2L502.7,367L507.8,371.6L509.1,372.9L508.9,374.1L507.6,376.2L506.4,383.1L504.4,384.3L502.2,384.8L496.3,390L493.6,389.5L489.7,389.8L487.1,391.6L487.4,394.6L490.1,397.3L491.6,400.3L492.4,403.5L495.4,405.7L499.2,406.9L501.4,406.9L502.9,407.7L503.9,408.7L505.8,415.5L505,417.3L502.9,418.1L501.8,421L499.5,425.3L498.2,428.7L499.9,431.5L500.7,433.7L500,436L501.3,439.3L504.5,442.6L512.7,447.2L520.4,450.6L522.9,451.1L532.8,448.1L534.6,448.2L536,451.1L536.6,453.1L535.7,456.2L533.2,460.7L530.4,464.2L528.8,467.2L529.2,469.8L529.6,473.2L527.2,474.4L527,473.6L526,473.2L525.3,473.5L524.7,474.3L524.6,475.6L519.5,478.2L515.9,480.6L502.4,495L496,499.4L494.8,501.8L493.7,506.4L490,510.5L486.5,512.4L478.1,514.8L469.6,519.2L465.8,517.6L455.7,518.1L449.3,513.4L437.2,510.6L433.1,503.5L427.7,503.3L424.2,503.6L422,502.5L421.3,500.1L421.2,497.7L417.5,498.9L414.6,499L412.9,500L411.6,501.1L410,500.4L409,500.7L409.2,502.1L405.6,502.5L401.9,501.7L391.9,498.1L390.4,497.6L383.6,496.3L380.8,494.9L378.5,491.1L376.7,490.1L375.7,489.4L369.5,491.3L367.2,494.2L363.9,497.7L340.2,514.5L335.9,521.4L330.8,531.8L330.5,536.5L332.6,551.8L337.6,559.9L338.3,561.8L335.5,561.8L330.8,560.8L327,559.6L323.6,560.2L320.1,561.9L317,562.9L314.8,563.2L313.3,564.1L312.7,566L312.5,567.4L308.7,567.1L299.8,564.2L291.9,562.2L287.1,564.3L284.1,566.3L281.9,566L280.5,563.9L279.4,561.7L276.2,559.8L269.2,556.8L269.7,555.4L270.9,553.5L270.9,552.3L269.5,550.6L263.1,548.5L260.1,548L258.1,549.3L256.6,550.9L253.1,544.9L250.7,543.7L246.8,543.3L242.4,541.4L237.8,539L226.8,535.1L223.7,534.6L222.5,535.1L221.6,537.3L221,543.4L220.5,544.2L215.2,544.2L208.8,543.1L205.9,543.5L203.2,543.4L200.8,541.6L189.8,543.1L188,542.1L185.5,539.2L182.5,536.8L180.2,535.6L178.3,534.1L176.5,533.8L173.8,535L170,535.4L166.9,535.1L165.3,535.3L158.6,528.1L157.7,526.2L154.1,525.5L149.9,525.2L139.2,520.2L134.2,517.5L133.7,516L133.7,514.9L132.9,515.1L131.3,517.1L130.4,518.6L129.3,518.9L127.8,518.6L126.4,517.6L125.5,516.3L126.6,514.2L128.4,511.6L129.3,508.7L129.3,506.1L126.7,504.2L122.6,503.2L119.7,502.8L115.9,501.1L114,499.9L112.6,496.8L112.6,494.6L120,493.2L127.1,485.8L134.9,457.9L141.2,424.7L144.7,418.6L148.9,417L145.8,412.3L143.6,414.5L142.7,416.9L141.5,418.1L145.6,387.7L147.9,376.5L151.5,364.9L157.3,369.8L162.1,374.8L164.5,379.1L167.2,392.9L169.4,395.9L173.1,398.9L171.8,395.7L169.2,393.2L166.2,374.8L163.9,369.5L160.2,365L148.2,355.3L147.1,353.4L146.6,349.9L150.8,350.2L154.3,352.1L153.9,350.2L152.9,348.1L151.8,340.6L151.3,323.2L151.6,320.2L151.2,316.6L147.2,315.6L144.2,315.2L140.9,313.6L124.6,302.5L119.6,291.6L114.1,283.5L113,280L113.3,276.5L116.8,269.5L114.4,264.8L111.9,263.7L109.7,261.3L112.1,257.7L113.9,255.3L117.3,254.9L121.8,256.1L125.9,258.5L129,259.2L119.7,252.8L103.7,253.7L100.3,252.7L97.5,251.2L96.8,246.9L99.2,245.1L101.4,241.6L99.3,239L96.4,237.8L91.7,237.6L87.3,238L86.3,236.4L89.2,232.6L87,231L84,231.5L79.6,231.9L75.5,230.4L71.9,225.6L69.4,225.4L67.6,225.8L65,223.9L62.2,223.2L60.2,223.6L57.7,220.8L41.9,214.2L34.9,212.9L28.3,214.7L24.8,213.6L22.5,209.9L20.9,204.2L10.9,198.8L13.3,196.1L18.1,195.9L23.8,194.4L26.1,192.1L22,188.7L18.9,187.6L17.6,186.4L16.6,183.8L18.6,182.7L19.9,183.4L23.7,184.2L30.4,184.2L28.3,181.3L25.7,180.4L24.5,179.6L19.3,178.8L16.7,179.5L11.2,178.6L10.2,175.6L10,173.1L12.2,167.8L20.4,163.6L40.2,159.9L48.3,161.4L54.3,160.9L61.4,158.2L64.6,155.4L74.6,154.5L83.5,158.3L91.3,170.7L95.2,174.9L105.7,168.8L120.6,170L123.5,174.1L124.9,170.9L127.9,167.2L130,169.1L131,171.5L146.8,171.8L149.4,171.3L145.3,168.2L142.3,161.4L143,136.7L139,129.6L134.7,118.4L132.8,111.8L132.8,109.5L133.7,106.3L139.8,106.8L144.3,107.9L153.4,106L157.7,107.9L157.1,113L158.1,119.5L159.5,122.6L161.5,126.2L168.7,126.3L176.5,128.7L186.3,129.5L200.6,133.8L206.8,131.8L212.9,127.7L224.3,125.1L225.4,123.7L218.8,124.1L212.8,121.1L212.2,117.9L213.1,115.3L215.6,109.1L233.2,99.8L245.5,97.1L258.4,92L265,86.6L269.5,79.3L270.9,77.8L272.7,76.5L271,73.9L272.6,46.3L274,41.4L276.5,37.3L280.3,34.2L286,30.9L306.9,26.3L310,24.5L310.4,27.4L311.9,31.2L312.9,33.3L312,36L312.7,38.2L315.5,42.2L319,46L322.1,48.5L323.1,48.2L325.4,47.5L329.4,45.1L332.8,44.3L334.6,46.1L335.6,47.2L337.7,51.5L338.3,55.9L339.3,59.6L341,61.1L347.3,61.6L352,63L353.3,64.2L354.9,72.3L355.8,73.5L357.1,72.5L358.2,71.2L359.8,71L362.5,71.5L366.2,71.6L369.9,72.4L375.1,77.1L375,78.6L374,81.3L373.6,83.4L374.5,84.3L376,86.4L375.7,89L374.3,90.9L373.9,92.4L373.9,93.3L374.3,94.1L375.5,94.7L383.1,95.6L390.2,94.5L394.6,91.8L395.2,89.1L396.4,85.9L399,83.2L400.8,82.3L402.6,83.3L399.9,94.4L402,97.1L402.4,101.3L403.3,105L405.8,104.8L408.8,105.4L411,106.7L413.7,108.8L417.4,110.7L420,111.3L420.9,113L423.1,114.9L426.4,118.8L429.4,121.4L430.9,121.3L433.6,120.2L437.6,119.4L440.8,119.4L442.2,121.4L445.4,122.1L446.4,122.9L447.8,124.3L449.8,124.7L452.4,124.1L454.1,122.1L456.5,121.1L459,121.4L460.5,122.4L463.3,123.8L464.8,123.4L467.8,124.2L471.2,127L472.5,129.9L473,131.5L474.4,133.3L479.8,141.1L481.6,141.5L483.3,140.1L484.4,138.3L486.1,137.9L488.8,138.5L490.6,139.4L491.6,142.9L492.2,143.5L493.4,142.7L495.5,142.4L498.8,143.1L503.4,141.9L507,140.2L508.9,140.2L512.2,144.1L515.8,145.4L523.4,146.1L531.7,147.5L535,148.9L537.3,149.5L537.9,154.9L537.2,155.8L529.7,167.1L526.6,171.1L525.1,176.8L524.3,185.3L522.4,193.5L519.2,201.3L518.2,207.2L519.4,210.9L519.2,217L517.4,225.2L517.3,231.5L519.1,235.5ZM148.5,341.7L146.6,347L144.1,341.9L140.5,337.3L139.9,333.3L140,332.2L144.3,335.4Z"/>
+  <g class="routes" data-fx="trace" data-effet="routes-roadshow">
+    <path data-fx-trait class="route route-fr" style="--i:0" d="M302.1 163.5 Q335.9 269.4 407.8 354.2"/><path data-fx-trait class="route route-fr" style="--i:1" d="M302.1 163.5 Q334.5 348.3 435.5 506.5"/><path data-fx-trait class="route route-fr" style="--i:2" d="M302.1 163.5 Q379.4 342.1 519.4 477.3"/><path data-fx-trait class="route route-fr" style="--i:3" d="M302.1 163.5 Q327.4 111.4 330.7 53.6"/><path data-fx-trait class="route route-fr" style="--i:4" d="M302.1 163.5 Q212.2 273.2 171.3 409"/><path data-fx-trait class="route route-fr" style="--i:5" d="M302.1 163.5 Q411.5 191.5 523.2 175.3"/><path data-fx-trait class="route route-fr" style="--i:6" d="M302.1 163.5 Q209.9 195.0 137 259.6"/><path data-fx-trait class="route route-fr" style="--i:7" d="M302.1 163.5 Q247.9 321.5 258.6 488.3"/>
+    <path data-fx-trait class="route route-loin" style="--i:8" d="M302.1 163.5 Q329.4 93.5 381.5 39.4"/><path data-fx-trait class="route route-loin" style="--i:9" d="M302.1 163.5 Q398.8 228.2 463.2 325.2"/><path data-fx-trait class="route route-loin" style="--i:10" d="M302.1 163.5 Q371.7 117.4 453.7 101.6"/><path data-fx-trait class="route route-loin" style="--i:11" d="M302.1 163.5 Q469.6 233.8 597.2 363.2"/><path data-fx-trait class="route route-loin" style="--i:12" d="M302.1 163.5 Q419.7 95.3 554.4 77.6"/>
+  </g>
+  <g class="carte-points">
+    <circle class="point-base" cx="302.1" cy="163.5" r="6"/>
+    <g class=""><circle data-repere cx="407.8" cy="354.2" r="3.5"/><text x="416.8" y="358.2" text-anchor="start">Lyon</text></g><g class=""><circle data-repere cx="435.5" cy="506.5" r="3.5"/><text x="444.5" y="510.5" text-anchor="start">Marseille</text></g><g class=""><circle data-repere cx="519.4" cy="477.3" r="3.5"/><text x="528.4" y="481.3" text-anchor="start">Nice</text></g><g class=""><circle data-repere cx="330.7" cy="53.6" r="3.5"/><text x="321.7" y="57.6" text-anchor="end">Lille</text></g><g class=""><circle data-repere cx="171.3" cy="409" r="3.5"/><text x="162.3" y="413" text-anchor="end">Bordeaux</text></g><g class=""><circle data-repere cx="523.2" cy="175.3" r="3.5"/><text x="532.2" y="179.3" text-anchor="start">Strasbourg</text></g><g class=""><circle data-repere cx="137" cy="259.6" r="3.5"/><text x="128" y="263.6" text-anchor="end">Nantes</text></g><g class=""><circle data-repere cx="258.6" cy="488.3" r="3.5"/><text x="249.60000000000002" y="492.3" text-anchor="end">Toulouse</text></g><g class="carte-loin"><circle data-repere cx="381.5" cy="39.4" r="3.5"/><text x="390.5" y="43.4" text-anchor="start">Brussels</text></g><g class="carte-loin"><circle data-repere cx="463.2" cy="325.2" r="3.5"/><text x="472.2" y="329.2" text-anchor="start">Geneva</text></g><g class="carte-loin"><circle data-repere cx="453.7" cy="101.6" r="3.5"/><text x="462.7" y="105.6" text-anchor="start">Luxembourg</text></g><g class="carte-loin"><circle data-repere cx="597.2" cy="363.2" r="3.5"/><text x="606.2" y="367.2" text-anchor="start">Milan</text></g><g class="carte-loin"><circle data-repere cx="554.4" cy="77.6" r="3.5"/><text x="563.4" y="81.6" text-anchor="start">Frankfurt</text></g>
+    <text class="carte-paris" x="312.1" y="151.5">Paris</text>
+  </g>
+</svg></div>
+</section>
+<section class="securite-chauffeur conteneur" id="securite">
+  <figure class="media securite-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cortege-maybach-1168.webp" srcset="/assets/images/cortege-maybach-480.webp 480w, /assets/images/cortege-maybach-640.webp 640w, /assets/images/cortege-maybach-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="A Maybach escorted by police motorcyclists" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div>
+    <h2 data-anime="lignes">Chauffeurs used to delegations.</h2>
+    <p data-anime>Our chauffeurs have driven presidential motorcades, foreign delegations and political figures, in coordination with the French State security forces. The vehicles meet embassy requirements.</p>
+    <ul class="volets" data-anime="cascade"><li>Discipline and organisation</li><li>Diplomatic transport</li><li>Official trips</li><li>Mobility for dignitaries</li></ul>
+    <p class="note-cnaps" data-anime>Close protection is entrusted to CNAPS-approved partners; Platinum Paris coordinates it.</p>
+  </div>
+</section>
+<section class="fin-courte conteneur" id="fin">
+  <figure class="media fin-courte-media" data-fx="parallaxe" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/chauffeur-jet-1168.webp" srcset="/assets/images/chauffeur-jet-480.webp 480w, /assets/images/chauffeur-jet-640.webp 640w, /assets/images/chauffeur-jet-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="A saloon and its chauffeur at the foot of a private jet" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="fin-courte-texte">
+    <h2 data-anime="lignes">A flight to prepare?</h2>
+    <p data-anime>Give us the date, the number of passengers and the flight number: we take care of the rest.</p>
+    <p data-anime><a href="/en/devis?[object Object]" class="bouton" data-libelle="Quote">Request an airport quote</a></p>
+    <p class="fin-contact"><span class="contact-rapide"><a href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp</a> · <a href="tel:+33180913158">+33 1 80 91 31 58</a></span></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-graphite" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="Platinum Paris" width="176" height="64"></p>
+      <p>83 avenue André Morizet, 92100 Boulogne-Billancourt<br><a href="tel:+33180913158">+33 1 80 91 31 58</a><br><a href="mailto:contact@platinum-paris.com">contact@platinum-paris.com</a></p>
+      <p class="pied-dispo">Available 24/7</p>
+    </div>
+    <nav aria-label="Site map">
+      <p><strong>Site map</strong></p>
+      <ul><li><a href="/en" data-libelle="Home">Home</a></li><li><a href="/en/chauffeur" data-libelle="Chauffeur" aria-current="page">Chauffeur</a></li><li><a href="/en/flotte" data-libelle="Fleet">Fleet</a></li><li><a href="/en/evenements" data-libelle="Events">Events</a></li><li><a href="/en/devis" data-libelle="Quote">Quote</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Follow us</strong></p>
+      <ul>
+        <li><a href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp +33 7 56 88 60 97</a></li>
+        <li><a href="https://www.linkedin.com/company/platinum-paris" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.tiktok.com/@platinumparis" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.youtube.com/@PlatinumParis" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Legal notice and privacy policy: to be completed</p><p>Demonstration mock-up: forms are simulated, nothing is sent.</p><p>© Platinum Paris 2020–2026</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="bouton" href="/en/devis" data-libelle="Quote">Request a quote</a>
+</div>
+</body>
+</html>

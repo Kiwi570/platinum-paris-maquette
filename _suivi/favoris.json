@@ -1,0 +1,488 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "tourisme"
+ ],
+ "metier": "chauffeur privé conciergerie luxe",
+ "besoin": [],
+ "ton": [
+  "luxueux"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "platinum-paris-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "ice-attitude-maquette",
+   "client": "association de team building survie douce, stages de survie, anniversaires et EVG en forêt, à Marly-le-Roi et partout en France",
+   "metier": "stages de survie en forêt",
+   "pourquoi": "Survie en forêt : nuit de forêt et braise orange, feu WebGL qu'on attise, journée où le soleil tourne, équipe autour du feu.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 87,
+   "en_ligne": "https://ice-attitude-maquette.vercel.app",
+   "moment": {
+    "nom": "Le feu à attiser",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur maintient le clic pour attiser un feu de camp dans la forêt de nuit ; des braises suivent son pointeur.",
+    "comprend": "Il comprend que le stage commence par là : faire du feu, revenir à l'essentiel.",
+    "ensuite": "Il peut ensuite descendre vers les formules ; le titre se consume en quittant l'écran.",
+    "mecanique": "feu WebGL dans la photo, braises au pointeur, titre qui se consume au défilement",
+    "images": [
+     "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "moments/ice-attitude-maquette/ouverture-2.jpg"
+    ],
+    "fiche": "sections/ice-attitude-maquette/ouverture.json",
+    "video": "medias/ice-attitude-maquette/ouverture-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/ouverture",
+     "note_section": 5,
+     "titre": "ICE Attitude, ICE Attitude",
+     "capture": "medias/ice-attitude-maquette/ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "coolcanyoning-maquette",
+   "client": "guide de canyoning, via ferrata et escalade diplômé d'État (Yann) dans le Verdon, l'arrière-pays de Nice et le Haut-Var",
+   "metier": "guide de canyoning",
+   "pourquoi": "Canyoning : illustration plate, titres géants en capitales, altimètre discret dans la marge, outils pour choisir son canyon.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 92,
+   "en_ligne": "https://coolcanyoning-maquette.vercel.app",
+   "moment": {
+    "nom": "La descente en cinq obstacles",
+    "famille": "trajet",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur fait descendre le personnage le long de la coupe du canyon, une étape par écran.",
+    "comprend": "Il comprend les cinq obstacles d'une descente et leur hauteur réelle (saut de 6 m, toboggan, rappel de 45 m, vasque).",
+    "ensuite": "Il peut ensuite choisir son canyon.",
+    "mecanique": "coupe SVG dans une section collante, position du personnage calculée sur le tracé de l'eau (une quarantaine de lignes, sans bibliothèque), altimètre dans la marge",
+    "images": [
+     "moments/coolcanyoning-maquette/coupe-1.jpg",
+     "moments/coolcanyoning-maquette/coupe-2.jpg"
+    ],
+    "fiche": "sections/coolcanyoning-maquette/coupe.json",
+    "video": "medias/coolcanyoning-maquette/coupe-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/heros",
+     "note_section": 4,
+     "titre": "Sauter.Glisser.Descendre.",
+     "capture": "medias/coolcanyoning-maquette/heros-p1440.jpg",
+     "video": "medias/coolcanyoning-maquette/heros-p720.mp4",
+     "fiche": "sections/coolcanyoning-maquette/heros.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "coolcanyoning-maquette/le-principe",
+     "note_section": 4,
+     "titre": "La descente · −12 m",
+     "capture": "medias/coolcanyoning-maquette/le-principe-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/le-principe.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "page": "blog-canyon-cramassouri-tempete-alex",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph",
+     "note_section": 3,
+     "titre": "Ouverture d'article",
+     "capture": "medias/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog-canyon-cramassouri-tempete-alex"
+    },
+    {
+     "page": "blog",
+     "role": "articles",
+     "id": "coolcanyoning-maquette/blog-les-articles",
+     "note_section": 4,
+     "titre": "Les articles",
+     "capture": "medias/coolcanyoning-maquette/blog-les-articles-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-les-articles.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/heros",
+     "note_section": 4,
+     "titre": "Sauter.Glisser.Descendre.",
+     "capture": "medias/coolcanyoning-maquette/heros-p1440.jpg",
+     "video": "medias/coolcanyoning-maquette/heros-p720.mp4",
+     "fiche": "sections/coolcanyoning-maquette/heros.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/coolcanyoning-maquette/coupe-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/coolcanyoning-maquette/coupe-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "blog-canyon-cramassouri-tempete-alex",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph",
+     "note_section": 3,
+     "titre": "Ouverture d'article",
+     "capture": "medias/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog-canyon-cramassouri-tempete-alex"
+    },
+    {
+     "page": "blog",
+     "role": "articles",
+     "id": "coolcanyoning-maquette/blog-les-articles",
+     "note_section": 4,
+     "titre": "Les articles",
+     "capture": "medias/coolcanyoning-maquette/blog-les-articles-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-les-articles.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "skapelys-maquette",
+   "client": "agence web indépendante à Bourg-en-Bresse : création, refonte, référencement, maintenance et dépannage de sites WordPress pour artisans et commerçants",
+   "metier": "agence web",
+   "pourquoi": "Agence web : bleu nuit et jaune, net et efficace.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 80,
+   "en_ligne": "https://skapelys-maquette.vercel.app",
+   "moment": {
+    "nom": "Le site qui se construit",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit le site d'un client se construire dans une fenêtre de navigateur, sur un plan de chantier dont la grille se déforme.",
+    "comprend": "Il comprend ce que fait l'agence : un site monté pièce par pièce, comme un chantier.",
+    "ensuite": "Il peut ensuite voir les offres et leurs prix (One Page 690 €, Sur mesure 990 €).",
+    "mecanique": "grille de plan en WebGL, fenêtre de navigateur dont les blocs se posent, réticule de chantier au pointeur",
+    "images": [
+     "moments/skapelys-maquette/ouverture-1.jpg"
+    ],
+    "fiche": "sections/skapelys-maquette/ouverture.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "skapelys-maquette/ouverture",
+     "note_section": 3,
+     "titre": "Agence web à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/skapelys-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "observatoire-des-cse-maquette",
+   "client": "observatoire indépendant des relations sociales qui mène des enquêtes auprès des élus de CSE",
+   "metier": "observatoire social et études",
+   "pourquoi": "Observatoire social : crème et bleu marine, ligne de pouls qui traverse la page, graphiques de vraies données.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 90,
+   "en_ligne": "https://observatoire-des-cse-maquette.vercel.app",
+   "moment": {
+    "nom": "L'anonymiseur",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur voit la fiche d'un répondant se défaire en petits carrés, qui deviennent des points parmi des milliers d'autres.",
+    "comprend": "Il comprend la promesse d'anonymat, une garantie après l'autre (quatre).",
+    "ensuite": "Il peut ensuite participer à l'enquête.",
+    "mecanique": "section épinglée, fiche découpée en particules sur canvas 2D ; module dissolution-en-particules",
+    "images": [
+     "moments/observatoire-des-cse-maquette/garanties-1.jpg",
+     "moments/observatoire-des-cse-maquette/garanties-2.jpg"
+    ],
+    "fiche": "sections/observatoire-des-cse-maquette/garanties.json",
+    "video": "medias/observatoire-des-cse-maquette/garanties-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/haut",
+     "note_section": 4,
+     "titre": "Héros prise de pouls",
+     "capture": "medias/observatoire-des-cse-maquette/haut-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/haut-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/haut.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "observatoire-des-cse-maquette/participer",
+     "note_section": 5,
+     "titre": "Téléphone épinglé du parcours",
+     "capture": "medias/observatoire-des-cse-maquette/participer-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/participer-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/participer.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "page": "enquete-rps-2026",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/enquete-rps-2026-phero",
+     "note_section": 3,
+     "titre": "Tête de la page enquête",
+     "capture": "medias/observatoire-des-cse-maquette/enquete-rps-2026-phero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/observatoire-des-cse-maquette/enquete-rps-2026-phero.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/enquete-rps-2026"
+    },
+    {
+     "page": "resultats",
+     "role": "chiffres",
+     "id": "observatoire-des-cse-maquette/resultats-etude-1",
+     "note_section": 4,
+     "titre": "Bascule avec ou sans syndicat",
+     "capture": "medias/observatoire-des-cse-maquette/resultats-etude-1-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/resultats-etude-1-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/resultats-etude-1.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/resultats"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/haut",
+     "note_section": 4,
+     "titre": "Héros prise de pouls",
+     "capture": "medias/observatoire-des-cse-maquette/haut-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/haut-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/haut.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/observatoire-des-cse-maquette/garanties-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/observatoire-des-cse-maquette/garanties-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "enquete-rps-2026",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/enquete-rps-2026-phero",
+     "note_section": 3,
+     "titre": "Tête de la page enquête",
+     "capture": "medias/observatoire-des-cse-maquette/enquete-rps-2026-phero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/observatoire-des-cse-maquette/enquete-rps-2026-phero.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/enquete-rps-2026"
+    },
+    {
+     "page": "resultats",
+     "role": "chiffres",
+     "id": "observatoire-des-cse-maquette/resultats-etude-1",
+     "note_section": 4,
+     "titre": "Bascule avec ou sans syndicat",
+     "capture": "medias/observatoire-des-cse-maquette/resultats-etude-1-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/resultats-etude-1-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/resultats-etude-1.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/resultats"
+    }
+   ]
+  }
+ ]
+}

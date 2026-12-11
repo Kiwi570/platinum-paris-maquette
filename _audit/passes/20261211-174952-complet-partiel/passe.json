@@ -1,0 +1,18 @@
+{
+ "id": "20261211-174952-complet-partiel",
+ "date": "2026-12-11T17:00:36.820Z",
+ "date_locale": "2026-12-11T18:00:36+01:00",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "ecran"
+ ],
+ "version": "1",
+ "echecs": 2,
+ "aRegarder": 28,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

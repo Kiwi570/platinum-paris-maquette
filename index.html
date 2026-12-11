@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Platinum Paris : chauffeur privé et conciergerie à Paris, 24 h/24</title>
+<meta name="description" content="Chauffeur privé, Fast Track, événements, conciergerie et coordination de sécurité à Paris, sur la Côte d&#39;Azur et dans les Alpes. Devis en moins de 2 heures.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://platinum-paris-maquette.vercel.app/">
+<link rel="alternate" hreflang="fr" href="https://platinum-paris-maquette.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://platinum-paris-maquette.vercel.app/en">
+<link rel="alternate" hreflang="x-default" href="https://platinum-paris-maquette.vercel.app/">
+<style>:root{--fond:#E9EAEC;--texte:#14171C;--voile-fond:#17191D;--ouverture-fond:#17191D;--menu-fond:#17191D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gilda-display-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mulish-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mulish-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gilda Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gilda secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#E9EAEC">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Platinum Paris">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Platinum Paris : chauffeur privé et conciergerie à Paris, 24 h/24">
+<meta property="og:description" content="Chauffeur privé, Fast Track, événements, conciergerie et coordination de sécurité à Paris, sur la Côte d&#39;Azur et dans les Alpes. Devis en moins de 2 heures.">
+<meta property="og:url" content="https://platinum-paris-maquette.vercel.app/">
+<meta property="og:image" content="https://platinum-paris-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Platinum Paris : un chauffeur aux gants blancs ouvre la portière d&#39;une berline noire">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Platinum Paris","url":"https://platinum-paris-maquette.vercel.app/","telephone":"+33180913158","email":"contact@platinum-paris.com","address":{"@type":"PostalAddress","streetAddress":"83 avenue André Morizet","postalCode":"92100","addressLocality":"Boulogne-Billancourt","addressCountry":"FR"},"areaServed":["Paris","Île-de-France","Côte d'Azur","Alpes"],"openingHours":"Mo-Su 00:00-23:59","award":["European Travel Awards 2026 · Best Luxury Private Chauffeur Service – France","European Travel Awards 2026 · Event Logistics Excellence Award – France","European Travel Awards 2025 · Best Luxury Chauffeur & Concierge Service – France"],"description":"Chauffeur privé, conciergerie et coordination de sécurité à Paris, sur la Côte d'Azur et dans les Alpes, 24 h/24."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="154" height="56"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="264" height="96" data-ouverture-objet>
+  <p class="ouverture-nom">Platinum Paris</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Chauffeur · Conciergerie · 24 h/24</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Platinum Paris" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="132" height="48">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/chauffeur" data-libelle="Chauffeur">Chauffeur</a></li><li><a href="/flotte" data-libelle="Flotte">Flotte</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/devis" data-libelle="Devis">Devis</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/devis" data-libelle="Devis">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/chauffeur" class="menu-lien" data-libelle="Chauffeur">Chauffeur</a></li><li style="--i:2"><a href="/flotte" class="menu-lien" data-libelle="Flotte">Flotte</a></li><li style="--i:3"><a href="/evenements" class="menu-lien" data-libelle="Événements">Événements</a></li><li style="--i:4"><a href="/devis" class="menu-lien" data-libelle="Devis">Devis</a></li></ul>
+  <p><a class="bouton" href="tel:+33180913158">Appeler +33 1 80 91 31 58</a></p>
+  <p><a class="entete-langue" href="/en" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="une ecran" id="debut">
+  <div class="une-texte">
+    <p class="surtitre masque-ecran-tres-bas" data-anime="gsap">The House of Platinum Paris</p>
+    <h1 class="une-titre" data-anime="gsap"><span class="une-ligne">Chauffeur privé</span> <span class="une-ligne">et conciergerie,</span> <span class="une-ligne">à Paris.</span></h1>
+    <p class="une-intro masque-ecran-bas" data-anime="gsap">Depuis plus de dix ans, clients privés, dirigeants et délégations nous confient leurs trajets, leurs événements et leurs demandes les plus particulières. Un seul interlocuteur, à toute heure.</p>
+    <div class="une-actions" data-anime="gsap">
+      <a href="/devis" class="bouton" data-libelle="Devis" data-action-principale data-survol="magnetique">Demander un devis</a>
+      <a class="bouton bouton--contour" href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="une-info" data-info-cle data-anime="gsap"><span class="pastille"></span>24 h/24 · devis en moins de 2 heures</p>
+    <p class="une-prix masque-ecran-bas" data-anime="gsap">European Travel Awards 2026 · Meilleur service de chauffeur privé de luxe, France</p>
+  </div>
+  <div class="une-photo" data-iris-centre>
+    <figure class="media une-media" data-grok data-prioritaire data-fx="zoom" data-fx-force="8" style="--cadrage:55% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/une-portiere-mobile-640.webp 640w, /assets/images/grok/une-portiere-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/grok/une-portiere-1280.webp" srcset="/assets/images/grok/une-portiere-640.webp 640w, /assets/images/grok/une-portiere-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 46vw" alt="Un chauffeur aux gants blancs tient ouverte la portière arrière d&#39;une berline noire" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <span class="reflet" data-effet="reflet-chrome" aria-hidden="true"></span>
+  </div>
+</section>
+<section class="metiers conteneur" id="metiers">
+  <header class="tete-section">
+    <h2 data-anime="lignes">Six métiers, un seul interlocuteur.</h2>
+    <p data-anime>Le chauffeur d&#39;abord, puis tout ce qui l&#39;entoure : l&#39;accueil à l&#39;aéroport, les événements, les excursions, les demandes de conciergerie et la sécurité.</p>
+  </header>
+  <div class="metiers-grille">
+    <article class="metier-vedette">
+      <figure class="media metier-vedette-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/chauffeur-berline-1168.webp" srcset="/assets/images/chauffeur-berline-480.webp 480w, /assets/images/chauffeur-berline-640.webp 640w, /assets/images/chauffeur-berline-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 44vw" alt="Un chauffeur attend à côté d&#39;une berline noire devant un immeuble en pierre" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/chauffeur" data-libelle="Chauffeur">Chauffeur privé</a></h3>
+      <p>À l&#39;heure, à la journée, depuis un aéroport, une gare ou d&#39;une ville à l&#39;autre : roadshows, longue distance et réseau de partenaires à l&#39;étranger.</p>
+    </article>
+    <ul class="metiers-liste" data-anime="cascade">
+      <li class="metier">
+        <div class="metier-texte"><h3><a href="/chauffeur#fast-track" class="metier-lien" data-libelle="Chauffeur">Fast Track et accueil</a></h3><p>Un agent vous attend à l&#39;arrivée à CDG ou à Orly, s&#39;occupe des bagages et vous mène jusqu&#39;à la voiture.</p></div>
+        <figure class="media metier-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/accueil-tablette-1168.webp" srcset="/assets/images/accueil-tablette-480.webp 480w, /assets/images/accueil-tablette-640.webp 640w, /assets/images/accueil-tablette-1168.webp 1168w" sizes="200px" alt="Un agent tient une tablette au nom de Platinum Paris dans un hall d&#39;arrivée" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li><li class="metier">
+        <div class="metier-texte"><h3><a href="/evenements" class="metier-lien" data-libelle="Événements">Événements</a></h3><p>Salons, galas, festivals et grands rendez-vous sportifs : tous les véhicules coordonnés par une seule équipe.</p></div>
+        <figure class="media metier-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/evenement-photographes-1168.webp" srcset="/assets/images/evenement-photographes-480.webp 480w, /assets/images/evenement-photographes-640.webp 640w, /assets/images/evenement-photographes-1168.webp 1168w" sizes="200px" alt="Une invitée face aux photographes sur un tapis rouge" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li><li class="metier">
+        <div class="metier-texte"><h3><a href="/devis?[object Object]" class="metier-lien" data-libelle="Devis">City tours et excursions</a></h3><p>Paris, Versailles, Giverny, la Champagne, la Loire ou le Mont-Saint-Michel : neuf excursions avec chauffeur, et guide sur demande.</p></div>
+        <figure class="media metier-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/excursion-versailles-1168.webp" srcset="/assets/images/excursion-versailles-480.webp 480w, /assets/images/excursion-versailles-640.webp 640w, /assets/images/excursion-versailles-1168.webp 1168w" sizes="200px" alt="La galerie des Glaces du château de Versailles" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li><li class="metier">
+        <div class="metier-texte"><h3><a href="/devis?[object Object]" class="metier-lien" data-libelle="Devis">Conciergerie</a></h3><p>Une table, une place de concert, un hélicoptère, un yacht sur la Côte d&#39;Azur, une œuvre à livrer : douze services, 24 h/24.</p></div>
+        <figure class="media metier-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/conciergerie-plateau-1168.webp" srcset="/assets/images/grok/conciergerie-plateau-480.webp 480w, /assets/images/grok/conciergerie-plateau-640.webp 640w, /assets/images/grok/conciergerie-plateau-1168.webp 1168w" sizes="200px" alt="Plateau d&#39;argent, enveloppe et flûte de champagne" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      </li><li class="metier">
+        <div class="metier-texte"><h3><a href="/devis?[object Object]" class="metier-lien" data-libelle="Devis">Sécurité privée</a></h3><p>Protection rapprochée, sécurité d&#39;événements et surveillance, assurées par des partenaires agréés par le CNAPS et coordonnées par nos soins.</p></div>
+        <figure class="media metier-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/securite-agent-1168.webp" srcset="/assets/images/securite-agent-480.webp 480w, /assets/images/securite-agent-640.webp 640w, /assets/images/securite-agent-1168.webp 1168w" sizes="200px" alt="Un agent de protection rapprochée à côté d&#39;une voiture" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="horloge fond-graphite" id="rendez-vous" data-moment data-effet="horloge-de-bord" aria-labelledby="horloge-titre">
+  <div class="horloge-grille conteneur">
+    <div class="horloge-cadran" data-cadran>
+      <svg class="cadran" viewBox="0 0 400 400" aria-hidden="true">
+        <circle class="cadran-fond" cx="200" cy="200" r="196"/>
+        <circle class="cadran-anneau" cx="200" cy="200" r="182"/>
+        <g class="cadran-graduations"><line x1="200" y1="22" x2="200" y2="40" transform="rotate(0 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(6 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(12 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(18 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(24 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(30 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(36 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(42 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(48 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(54 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(60 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(66 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(72 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(78 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(84 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(90 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(96 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(102 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(108 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(114 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(120 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(126 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(132 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(138 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(144 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(150 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(156 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(162 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(168 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(174 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(180 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(186 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(192 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(198 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(204 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(210 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(216 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(222 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(228 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(234 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(240 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(246 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(252 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(258 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(264 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(270 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(276 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(282 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(288 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(294 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(300 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(306 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(312 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(318 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(324 200 200)"/><line x1="200" y1="22" x2="200" y2="40" transform="rotate(330 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(336 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(342 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(348 200 200)"/><line x1="200" y1="26" x2="200" y2="32" transform="rotate(354 200 200)"/></g>
+        <g class="cadran-points"><g transform="rotate(30 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="1"/><circle cx="200" cy="81" r="3.2" data-mois="1"/></g><g transform="rotate(60 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="2"/></g><g transform="rotate(90 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="3"/><circle cx="200" cy="81" r="3.2" data-mois="3"/></g><g transform="rotate(120 200 200)"></g><g transform="rotate(150 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="5"/><circle cx="200" cy="81" r="3.2" data-mois="5"/></g><g transform="rotate(180 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="6"/><circle cx="200" cy="81" r="3.2" data-mois="6"/><circle cx="200" cy="92" r="3.2" data-mois="6"/><circle cx="200" cy="103" r="3.2" data-mois="6"/><circle cx="200" cy="114" r="3.2" data-mois="6"/></g><g transform="rotate(210 200 200)"></g><g transform="rotate(240 200 200)"></g><g transform="rotate(270 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="9"/><circle cx="200" cy="81" r="3.2" data-mois="9"/><circle cx="200" cy="92" r="3.2" data-mois="9"/></g><g transform="rotate(300 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="10"/><circle cx="200" cy="81" r="3.2" data-mois="10"/><circle cx="200" cy="92" r="3.2" data-mois="10"/><circle cx="200" cy="103" r="3.2" data-mois="10"/></g><g transform="rotate(330 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="11"/><circle cx="200" cy="81" r="3.2" data-mois="11"/><circle cx="200" cy="92" r="3.2" data-mois="11"/><circle cx="200" cy="103" r="3.2" data-mois="11"/></g><g transform="rotate(360 200 200)"><circle cx="200" cy="70" r="3.2" data-mois="12"/><circle cx="200" cy="81" r="3.2" data-mois="12"/></g></g>
+        <line class="aiguille-sec" x1="200" y1="228" x2="200" y2="40" data-seconde/>
+        <g class="aiguille" data-aiguille><path d="M196 214 L200 52 L204 214 Z"/><circle cx="200" cy="60" r="7"/></g>
+        <circle class="cadran-axe" cx="200" cy="200" r="9"/>
+      </svg>
+      <div class="cadran-mois" role="group" aria-label="Choisir un mois">
+        <button type="button" class="cadran-mois-bouton" style="--a:30deg" data-choisir-mois="1" aria-pressed="false" aria-label="janvier">janv.</button><button type="button" class="cadran-mois-bouton" style="--a:60deg" data-choisir-mois="2" aria-pressed="false" aria-label="février">févr.</button><button type="button" class="cadran-mois-bouton" style="--a:90deg" data-choisir-mois="3" aria-pressed="false" aria-label="mars">mars</button><button type="button" class="cadran-mois-bouton" style="--a:120deg" data-choisir-mois="4" aria-pressed="false" aria-label="avril">avr.</button><button type="button" class="cadran-mois-bouton" style="--a:150deg" data-choisir-mois="5" aria-pressed="false" aria-label="mai">mai</button><button type="button" class="cadran-mois-bouton" style="--a:180deg" data-choisir-mois="6" aria-pressed="false" aria-label="juin">juin</button><button type="button" class="cadran-mois-bouton" style="--a:210deg" data-choisir-mois="7" aria-pressed="false" aria-label="juillet">juil.</button><button type="button" class="cadran-mois-bouton" style="--a:240deg" data-choisir-mois="8" aria-pressed="false" aria-label="août">août</button><button type="button" class="cadran-mois-bouton" style="--a:270deg" data-choisir-mois="9" aria-pressed="false" aria-label="septembre">sept.</button><button type="button" class="cadran-mois-bouton" style="--a:300deg" data-choisir-mois="10" aria-pressed="false" aria-label="octobre">oct.</button><button type="button" class="cadran-mois-bouton" style="--a:330deg" data-choisir-mois="11" aria-pressed="false" aria-label="novembre">nov.</button><button type="button" class="cadran-mois-bouton" style="--a:360deg" data-choisir-mois="12" aria-pressed="false" aria-label="décembre">déc.</button>
+      </div>
+      <button type="button" class="cadran-poignee" data-poignee role="slider" aria-label="Aiguille des mois" aria-valuemin="1" aria-valuemax="12" aria-valuenow="12" aria-valuetext="décembre"><span></span></button>
+      <p class="cadran-heure" data-heure-paris aria-hidden="true" data-audit-ignorer>Paris</p>
+    </div>
+    <div class="horloge-panneau">
+      <h2 id="horloge-titre" data-anime="lignes">Un grand rendez-vous presque chaque mois.</h2>
+      <p class="horloge-consigne masque-ecran-bas" data-anime>Faites tourner l&#39;aiguille : voici, mois par mois, ceux que nous desservons.</p>
+      <div class="horloge-mois" data-panneau-mois aria-live="polite">
+        <article class="mois" data-mois-panneau="1" hidden>
+          <p class="mois-nom">janvier</p>
+          <ul class="mois-liste"><li><span>Paris Fashion Week Homme</span><small>mode</small></li><li><span>Maison&amp;Objet</span><small>salon</small></li></ul>
+          <p class="mois-souvenir"><small>Nous y étions :</small> NBA Paris Game 2024 et 2025</p>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Paris Fashion Week Homme</a>
+        </article><article class="mois" data-mois-panneau="2" hidden>
+          <p class="mois-nom">février</p>
+          <ul class="mois-liste"><li><span>Wine Paris</span><small>salon</small></li></ul>
+          <p class="mois-souvenir"><small>Nous y étions :</small> Sommet pour l&#39;action sur l&#39;IA, Paris 2025</p>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Wine Paris</a>
+        </article><article class="mois" data-mois-panneau="3" hidden>
+          <p class="mois-nom">mars</p>
+          <ul class="mois-liste"><li><span>Paris Fashion Week Femme</span><small>mode</small></li><li><span>MIPIM, Cannes</span><small>salon</small></li></ul>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Paris Fashion Week Femme</a>
+        </article><article class="mois" data-mois-panneau="4" hidden>
+          <p class="mois-nom">avril</p>
+          <p class="mois-vide">Pas de grand rendez-vous dans notre liste ce mois-là. Le reste du service ne s&#39;arrête pas : 24 h/24.</p>
+          <a href="/devis" class="bouton bouton--clair" data-libelle="Devis">Demander un devis</a>
+        </article><article class="mois" data-mois-panneau="5" hidden>
+          <p class="mois-nom">mai</p>
+          <ul class="mois-liste"><li><span>Festival de Cannes</span><small>cinéma</small></li><li><span>Roland-Garros</span><small>tennis</small></li></ul>
+          <p class="mois-souvenir"><small>Nous y étions :</small> Finale de la Ligue des champions, Paris 2022</p>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Festival de Cannes</a>
+        </article><article class="mois" data-mois-panneau="6" hidden>
+          <p class="mois-nom">juin</p>
+          <ul class="mois-liste"><li><span>Grand Prix de Monaco</span><small>Formule 1</small></li><li><span>24 Heures du Mans</span><small>endurance</small></li><li><span>Salon du Bourget</span><small>années impaires</small></li><li><span>VivaTech</span><small>salon</small></li><li><span>Cannes Lions</span><small>festival</small></li></ul>
+          <p class="mois-souvenir"><small>Nous y étions :</small> Conférence des Nations unies sur l&#39;océan, 2025</p>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Grand Prix de Monaco</a>
+        </article><article class="mois" data-mois-panneau="7" hidden>
+          <p class="mois-nom">juillet</p>
+          <p class="mois-vide">Pas de grand rendez-vous dans notre liste ce mois-là. Le reste du service ne s&#39;arrête pas : 24 h/24.</p>
+          <p class="mois-souvenir"><small>Nous y étions :</small> Jeux olympiques de Paris 2024 : transport d&#39;athlètes</p>
+          <a href="/devis" class="bouton bouton--clair" data-libelle="Devis">Demander un devis</a>
+        </article><article class="mois" data-mois-panneau="8" hidden>
+          <p class="mois-nom">août</p>
+          <p class="mois-vide">Pas de grand rendez-vous dans notre liste ce mois-là. Le reste du service ne s&#39;arrête pas : 24 h/24.</p>
+          <p class="mois-souvenir"><small>Nous y étions :</small> Sommet du G7, Biarritz 2019</p>
+          <a href="/devis" class="bouton bouton--clair" data-libelle="Devis">Demander un devis</a>
+        </article><article class="mois" data-mois-panneau="9" hidden>
+          <p class="mois-nom">septembre</p>
+          <ul class="mois-liste"><li><span>Maison&amp;Objet</span><small>salon</small></li><li><span>Monaco Yacht Show</span><small>nautisme</small></li><li><span>Paris Fashion Week Femme</span><small>mode</small></li></ul>
+          <p class="mois-souvenir"><small>Nous y étions :</small> Coupe du monde de rugby 2023</p>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Maison&amp;Objet</a>
+        </article><article class="mois" data-mois-panneau="10" hidden>
+          <p class="mois-nom">octobre</p>
+          <ul class="mois-liste"><li><span>Prix de l&#39;Arc de Triomphe</span><small>courses</small></li><li><span>Art Basel Paris</span><small>art</small></li><li><span>Mondial de l&#39;Auto</span><small>années paires</small></li><li><span>SIAL Paris</span><small>années paires</small></li></ul>
+          <p class="mois-souvenir"><small>Nous y étions :</small> XIXe Sommet de la Francophonie, 2024</p>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Prix de l&#39;Arc de Triomphe</a>
+        </article><article class="mois" data-mois-panneau="11" hidden>
+          <p class="mois-nom">novembre</p>
+          <ul class="mois-liste"><li><span>Rolex Paris Masters</span><small>tennis</small></li><li><span>Paris Photo</span><small>art</small></li><li><span>Euronaval</span><small>années paires</small></li><li><span>Milipol Paris</span><small>années impaires</small></li></ul>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Rolex Paris Masters</a>
+        </article><article class="mois" data-mois-panneau="12">
+          <p class="mois-nom">décembre</p>
+          <ul class="mois-liste"><li><span>Salon nautique de Paris</span><small>nautisme</small></li><li><span>SIMI</span><small>immobilier</small></li></ul>
+          <a href="/devis?[object Object]" class="bouton bouton--clair" data-libelle="Devis">Réserver un chauffeur : Salon nautique de Paris</a>
+        </article>
+      </div>
+      <div class="horloge-nav">
+        <button type="button" class="bouton-rond" data-mois-pas="-1" aria-label="Mois précédent">‹</button>
+        <button type="button" class="bouton-rond" data-mois-pas="1" aria-label="Mois suivant">›</button>
+        <p class="horloge-note">Mois habituels : les dates changent à chaque édition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="flotte-une" id="flotte">
+  <div class="conteneur flotte-une-tete">
+    <h2 data-anime="lignes">De la moto au car de 59 places.</h2>
+    <p data-anime>Quatorze modèles avec chauffeur, berlines, SUV, vans, électriques, minibus et autocar : pour un passager pressé comme pour une délégation.</p>
+    <p data-anime><a href="/flotte" class="lien-fleche" data-libelle="Flotte">Voir toute la flotte</a></p>
+  </div>
+  <div class="flotte-piste" data-galerie role="region" tabindex="0" aria-label="De la moto au car de 59 places."><ul class="flotte-rangee" data-effet="flotte-glisse">
+    <li class="vehicule">
+      <figure class="media vehicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/vehicule-classe-s-800.webp" srcset="/assets/images/vehicule-classe-s-480.webp 480w, /assets/images/vehicule-classe-s-640.webp 640w, /assets/images/vehicule-classe-s-800.webp 800w" sizes="(max-width: 760px) 72vw, 340px" alt="Mercedes-Benz Classe S" width="800" height="500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Mercedes-Benz Classe S</h3>
+      <p>Premium · jusqu&#39;à 2 passagers</p>
+      <span class="places" data-effet="places" role="img" aria-label="2 passagers"><i style="--i:0"></i><i style="--i:1"></i></span>
+    </li><li class="vehicule">
+      <figure class="media vehicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/vehicule-maybach-800.webp" srcset="/assets/images/vehicule-maybach-480.webp 480w, /assets/images/vehicule-maybach-640.webp 640w, /assets/images/vehicule-maybach-800.webp 800w" sizes="(max-width: 760px) 72vw, 340px" alt="Mercedes-Maybach Classe S" width="800" height="500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Mercedes-Maybach Classe S</h3>
+      <p>Limousine · jusqu&#39;à 2 passagers</p>
+      <span class="places" data-effet="places" role="img" aria-label="2 passagers"><i style="--i:0"></i><i style="--i:1"></i></span>
+    </li><li class="vehicule">
+      <figure class="media vehicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/vehicule-cullinan-800.webp" srcset="/assets/images/vehicule-cullinan-480.webp 480w, /assets/images/vehicule-cullinan-640.webp 640w, /assets/images/vehicule-cullinan-800.webp 800w" sizes="(max-width: 760px) 72vw, 340px" alt="Rolls-Royce Cullinan" width="800" height="500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Rolls-Royce Cullinan</h3>
+      <p>VIP · jusqu&#39;à 2 passagers</p>
+      <span class="places" data-effet="places" role="img" aria-label="2 passagers"><i style="--i:0"></i><i style="--i:1"></i></span>
+    </li><li class="vehicule">
+      <figure class="media vehicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/vehicule-classe-v-800.webp" srcset="/assets/images/vehicule-classe-v-480.webp 480w, /assets/images/vehicule-classe-v-640.webp 640w, /assets/images/vehicule-classe-v-800.webp 800w" sizes="(max-width: 760px) 72vw, 340px" alt="Mercedes-Benz Classe V" width="800" height="500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Mercedes-Benz Classe V</h3>
+      <p>Van · jusqu&#39;à 6 passagers</p>
+      <span class="places" data-effet="places" role="img" aria-label="6 passagers"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i></span>
+    </li><li class="vehicule">
+      <figure class="media vehicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/vehicule-sprinter-800.webp" srcset="/assets/images/vehicule-sprinter-480.webp 480w, /assets/images/vehicule-sprinter-640.webp 640w, /assets/images/vehicule-sprinter-800.webp 800w" sizes="(max-width: 760px) 72vw, 340px" alt="Mercedes-Benz Sprinter" width="800" height="500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Mercedes-Benz Sprinter</h3>
+      <p>Minibus · jusqu&#39;à 15 passagers</p>
+      <span class="places" data-effet="places" role="img" aria-label="15 passagers"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i></span>
+    </li>
+  </ul></div>
+</section>
+<section class="engagements fond-clair" id="engagements">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce que nous promettons.</h2>
+    <dl class="chiffres-grands" data-anime="cascade">
+      <div><dt>Disponibles</dt><dd>24/7</dd></div>
+      <div><dt>Pour recevoir votre devis, au plus</dt><dd><span data-compteur="2">2</span> <small>h</small></dd></div>
+      <div><dt>D&#39;expérience, au moins</dt><dd><span data-compteur="10">10</span> <small>ans</small></dd></div>
+      <div><dt>Modèles dans la flotte</dt><dd><span data-compteur="14">14</span></dd></div>
+    </dl>
+    <ul class="engagements-liste" data-anime="cascade">
+      <li><h3>Une exigence à chaque étape</h3><p>De la réservation à la dépose, le même soin, et vos préférences gardées en mémoire.</p></li>
+      <li><h3>Sur mesure</h3><p>L&#39;itinéraire se prépare avec vous, et nous coordonnons tous les intervenants.</p></li>
+      <li><h3>Sécurité et confidentialité</h3><p>Un transport discret, du personnel choisi avec soin, et votre vie privée respectée.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="zones conteneur" id="zones">
+  <div class="zones-carte" data-visuel><svg class="carte carte-zones" viewBox="0 0 600 600" role="img" aria-labelledby="carte-zones-titre">
+  <title id="carte-zones-titre">Carte de France : depuis Boulogne-Billancourt, routes vers la Côte d&#39;Azur et les Alpes, et départs vers Londres, New York, Milan et Dubaï</title>
+  <path class="carte-pays" d="M564.1,479.8L563.8,487.8L564.7,490L566.2,491.6L567.1,493.3L570,514.3L569.9,516L565.7,524.9L564.8,527.4L565.4,538L564.8,540.9L563.3,543.9L560.9,553.1L558.5,557.4L550.7,553L546.1,551.2L543.9,549L542.3,547.5L543.1,545.3L544.9,543L545.1,541.2L540.3,539.6L538,538.4L537.9,536.2L539.2,532.5L538.3,529.6L535.7,529.9L533.5,529.6L533.2,528.1L534.5,526L536.4,523.3L536,520.5L533.6,519.5L531.3,517.3L530.2,514.2L531.8,512L534.3,510.4L532.2,507.3L530.7,507.3L529.7,506.7L530.4,505.2L532.3,502.8L534.8,495.9L538.6,492.5L545.6,490L547.5,489L549,486.5L550.9,484.8L553.2,484.8L555.6,485.5L556.9,486.4L558,485.3L558.6,482.3L557.8,479.9L557.5,472.8L558.5,468.8L560.6,468.3L562.6,470.4L562.6,472.3L563.7,476.8ZM475.3,227L470.9,229.7L470.2,231.9L468.6,234.8L465.8,236.2L463.1,236.7L460.7,236.5L459.3,235.4L459.4,234.4L458.2,233.6L455.1,233.8L452.1,235.9L449.8,239.2L450.6,240.9L453,241.3L453.6,241.9L453.6,242.8L452.9,244L452.1,245.9L447.5,251.8L442.9,257.6L442.1,259.3L440.7,260.6L434.7,263.9L434,265.1L433.9,270.2L433.4,274.5L428.9,278.5L424.5,282.6L423.4,285L422.7,287.7L421.4,291L421.2,292.6L423.6,295.2L423.4,297.4L422.8,300.6L420.6,302.9L418.3,304.2L418.4,307.7L419.8,308.1L422.7,307.7L426.9,305.1L429.5,301.7L427.7,298.8L427.4,298.2L427.8,297.5L431,294.1L434.8,291.9L440.4,291.3L447.1,292.1L447.8,292.5L447.5,294.6L448.3,297.6L449.7,299.6L448.3,305.6L449.6,307.4L451.6,309.5L453.2,311.5L455.4,313.3L457.5,316.3L458.3,318L455.3,321.3L450.4,324.5L449.9,326.3L450.1,328.4L450.7,330.1L453.7,332.1L456.9,336.7L459.1,340.9L463.6,344.9L464.7,346.1L464.5,347.1L463.4,349L462.3,354.9L460.6,356L458.7,356.4L453.6,361L451.2,360.6L447.8,360.8L445.5,362.3L445.8,364.9L448.1,367.4L449.5,369.9L450.2,372.7L452.7,374.6L456.1,375.7L458,375.7L459.3,376.4L460.2,377.3L461.9,383.2L461.1,384.7L459.3,385.5L458.4,388L456.3,391.7L455.2,394.7L456.7,397.1L457.4,399L456.8,401L457.9,403.9L460.7,406.8L467.9,410.8L474.6,413.8L476.7,414.2L485.4,411.6L486.9,411.7L488.2,414.2L488.7,416L487.9,418.6L485.7,422.5L483.2,425.6L481.8,428.2L482.2,430.4L482.6,433.4L480.5,434.5L480.3,433.8L479.5,433.4L478.8,433.7L478.2,434.4L478.2,435.5L473.8,437.8L470.7,439.9L458.9,452.4L453.3,456.3L452.2,458.4L451.3,462.4L448,465.9L445,467.6L437.7,469.6L430.3,473.5L427,472.1L418.2,472.5L412.7,468.4L402.1,466L398.5,459.8L393.8,459.6L390.7,459.9L388.9,459L388.2,456.9L388.2,454.8L385,455.8L382.4,455.9L380.9,456.8L379.8,457.7L378.3,457.1L377.5,457.4L377.7,458.6L374.6,459L371.3,458.3L362.6,455.2L361.3,454.7L355.4,453.6L353,452.3L351,449.1L349.4,448.1L348.5,447.5L343.1,449.2L341.1,451.7L338.2,454.8L317.6,469.4L313.8,475.4L309.4,484.5L309.1,488.6L311,501.9L315.3,508.9L315.9,510.6L313.5,510.6L309.4,509.7L306.1,508.7L303.1,509.2L300.1,510.7L297.4,511.6L295.5,511.8L294.2,512.6L293.6,514.3L293.5,515.5L290.2,515.2L282.4,512.7L275.5,510.9L271.3,512.8L268.7,514.5L266.9,514.2L265.6,512.4L264.6,510.5L261.9,508.9L255.8,506.3L256.2,505.1L257.2,503.4L257.3,502.4L256,500.8L250.4,499L247.9,498.6L246.1,499.7L244.8,501.1L241.8,495.9L239.6,494.8L236.2,494.5L232.4,492.8L228.4,490.8L218.8,487.3L216.1,486.9L215.1,487.3L214.3,489.3L213.8,494.6L213.3,495.2L208.7,495.3L203.2,494.4L200.6,494.6L198.3,494.6L196.2,493L186.6,494.3L185,493.4L182.8,490.9L180.2,488.8L178.2,487.8L176.6,486.5L175,486.2L172.7,487.3L169.4,487.6L166.7,487.4L165.3,487.5L159.4,481.2L158.6,479.6L155.5,479L151.8,478.7L142.5,474.4L138.2,472L137.7,470.7L137.8,469.8L137,469.9L135.7,471.6L134.9,473L133.9,473.2L132.6,473L131.4,472.1L130.6,471L131.5,469.2L133.1,466.9L133.9,464.3L133.9,462.1L131.6,460.4L128.1,459.6L125.6,459.2L122.3,457.7L120.6,456.7L119.4,454L119.3,452.1L125.8,450.9L132,444.4L138.8,420.1L144.3,391.2L147.3,385.9L151,384.5L148.3,380.4L146.4,382.3L145.6,384.4L144.6,385.5L148.1,358.9L150.1,349.2L153.2,339.1L158.3,343.4L162.5,347.7L164.6,351.5L166.9,363.5L168.8,366.1L172,368.7L170.9,366L168.7,363.8L166,347.7L164,343.1L160.8,339.2L150.4,330.7L149.4,329.1L149,326.1L152.6,326.3L155.7,328L155.4,326.3L154.5,324.5L153.5,317.9L153.1,302.8L153.3,300.2L153,297L149.5,296.2L146.8,295.8L144,294.5L129.8,284.7L125.4,275.3L120.7,268.2L119.7,265.1L120,262.1L123,256.1L120.9,251.9L118.7,251L116.9,248.9L118.9,245.7L120.5,243.7L123.5,243.3L127.4,244.3L130.9,246.4L133.7,247L125.5,241.5L111.6,242.3L108.7,241.4L106.2,240.1L105.6,236.3L107.7,234.8L109.6,231.7L107.8,229.4L105.2,228.4L101.2,228.2L97.3,228.6L96.5,227.2L99,223.9L97.1,222.5L94.4,222.9L90.6,223.3L87,222L83.9,217.8L81.7,217.6L80.1,218L77.9,216.3L75.5,215.7L73.7,216L71.6,213.6L57.8,207.8L51.7,206.7L46,208.3L42.9,207.3L40.8,204.1L39.5,199.1L30.8,194.4L32.8,192.1L37,191.9L42,190.6L44,188.6L40.5,185.6L37.7,184.7L36.7,183.7L35.7,181.3L37.5,180.4L38.6,181L41.9,181.7L47.7,181.7L45.9,179.2L43.6,178.4L42.7,177.8L38.1,177L35.8,177.7L31.1,176.8L30.2,174.2L30,172L31.9,167.4L39.1,163.8L56.3,160.6L63.4,161.8L68.5,161.4L74.8,159.1L77.6,156.7L86.2,155.8L94,159.2L100.8,169.9L104.2,173.7L113.3,168.3L126.4,169.3L128.8,172.9L130.1,170.1L132.7,166.9L134.5,168.5L135.4,170.7L149.2,170.9L151.4,170.5L147.8,167.8L145.2,161.9L145.8,140.4L142.4,134.2L138.6,124.4L137,118.6L137,116.7L137.8,113.9L143,114.3L147,115.3L154.9,113.6L158.6,115.3L158.1,119.7L158.9,125.3L160.2,128L161.9,131.2L168.3,131.3L175,133.4L183.6,134.1L196,137.8L201.4,136.1L206.7,132.5L216.7,130.3L217.6,129L211.9,129.4L206.7,126.7L206.1,124L206.9,121.7L209.1,116.3L224.4,108.2L235.1,105.9L246.4,101.4L252.1,96.7L256,90.4L257.2,89.1L258.8,87.9L257.3,85.6L258.7,61.6L259.9,57.3L262.1,53.8L265.4,51.1L270.4,48.2L288.6,44.2L291.3,42.6L291.6,45.2L292.9,48.5L293.8,50.3L293,52.6L293.7,54.6L296.1,58.1L299.2,61.4L301.9,63.5L302.7,63.3L304.7,62.7L308.2,60.5L311.1,59.9L312.7,61.5L313.6,62.4L315.4,66.2L315.9,70L316.8,73.2L318.3,74.5L323.8,75L327.9,76.1L329,77.2L330.4,84.3L331.2,85.3L332.3,84.5L333.3,83.3L334.6,83.1L337,83.6L340.2,83.6L343.5,84.3L348,88.4L347.9,89.7L347,92.1L346.7,94L347.5,94.7L348.7,96.6L348.5,98.8L347.3,100.4L346.9,101.7L347,102.6L347.3,103.2L348.3,103.8L355,104.5L361.1,103.6L364.9,101.2L365.5,98.9L366.6,96.1L368.8,93.7L370.4,93L371.9,93.9L369.6,103.5L371.4,105.9L371.8,109.5L372.6,112.7L374.7,112.6L377.4,113.1L379.3,114.2L381.6,116L384.8,117.7L387.1,118.2L387.9,119.7L389.8,121.3L392.7,124.7L395.3,127L396.6,127L398.9,125.9L402.4,125.3L405.2,125.3L406.4,127L409.2,127.6L410.1,128.4L411.3,129.5L413.1,129.9L415.3,129.4L416.8,127.6L418.9,126.8L421.1,127L422.4,127.9L424.8,129.1L426.1,128.8L428.8,129.5L431.7,131.9L432.8,134.5L433.2,135.9L434.4,137.4L439.2,144.2L440.7,144.5L442.2,143.3L443.2,141.8L444.7,141.4L447,142L448.6,142.7L449.5,145.8L450,146.3L451,145.6L452.9,145.3L455.7,145.9L459.7,144.9L462.8,143.4L464.5,143.4L467.4,146.8L470.5,147.9L477.2,148.5L484.4,149.8L487.3,151L489.2,151.5L489.8,156.2L489.2,157L482.7,166.8L479.9,170.3L478.7,175.3L478,182.7L476.3,189.8L473.5,196.6L472.6,201.8L473.7,205L473.5,210.2L471.9,217.5L471.9,222.9L473.4,226.4ZM150.6,318.9L149,323.5L146.8,319.1L143.6,315.1L143.1,311.6L143.2,310.6L147,313.4Z"/>
+  <g class="carte-routes" data-fx="trace">
+    <path data-fx-trait d="M280.4 164.8 Q328.1 335.7 473.7 437"/>
+    <path data-fx-trait d="M280.4 164.8 Q380.8 224.1 443.3 322.5"/>
+    <path data-fx-trait class="route-loin" d="M280.4 164.8 Q232.8 75.8 150 18"/><path data-fx-trait class="route-loin" d="M280.4 164.8 Q141.0 176.4 22 250"/><path data-fx-trait class="route-loin" d="M280.4 164.8 Q417.0 269.1 586 300"/><path data-fx-trait class="route-loin" d="M280.4 164.8 Q385.8 399.1 586 560"/>
+  </g>
+  <g class="carte-onde" data-effet="onde-boulogne"><circle cx="280.4" cy="164.8" r="10"/><circle cx="280.4" cy="164.8" r="10"/></g>
+  <g class="carte-points">
+    <circle class="point-base" cx="280.4" cy="164.8" r="6" data-repere/>
+    <g><circle data-repere cx="473.7" cy="437" r="3.5"/><text x="482.7" y="441" text-anchor="start">Nice</text></g><g><circle data-repere cx="464.6" cy="446" r="3.5"/><text x="455.6" y="450" text-anchor="end">Cannes</text></g><g><circle data-repere cx="450.6" cy="461.8" r="3.5"/><text x="441.6" y="465.8" text-anchor="end">Saint-Tropez</text></g><g><circle data-repere cx="445" cy="346.3" r="3.5"/><text x="436" y="350.3" text-anchor="end">Courchevel</text></g><g><circle data-repere cx="443.3" cy="322.5" r="3.5"/><text x="434.3" y="326.5" text-anchor="end">Megève</text></g><g><circle data-repere cx="458" cy="343.8" r="3.5"/><text x="467" y="347.8" text-anchor="start">Val d&#39;Isère</text></g>
+    <text class="carte-paris" x="292.4" y="154.8">Paris</text>
+    <g class="carte-loin"><circle data-repere cx="150" cy="18" r="3.5"/><text x="159" y="34" text-anchor="start">Londres</text></g><g class="carte-loin"><circle data-repere cx="22" cy="250" r="3.5"/><text x="31" y="240" text-anchor="start">New York</text></g><g class="carte-loin"><circle data-repere cx="586" cy="300" r="3.5"/><text x="577" y="290" text-anchor="end">Milan</text></g><g class="carte-loin"><circle data-repere cx="586" cy="560" r="3.5"/><text x="577" y="550" text-anchor="end">Dubaï</text></g>
+  </g>
+</svg></div>
+  <div class="zones-texte">
+    <h2 data-anime="lignes">Paris, la Côte d&#39;Azur, les Alpes. Et le monde.</h2>
+    <dl class="zones-liste" data-anime="cascade">
+      <div><dt>Paris et Île-de-France</dt><dd>Aéroports CDG, Orly et Le Bourget, et les sept grandes gares.</dd></div>
+      <div><dt>Côte d&#39;Azur</dt><dd>Nice, Cannes, Saint-Tropez, et Monaco pour ses grands rendez-vous.</dd></div>
+      <div><dt>Alpes françaises</dt><dd>Courchevel, Megève, Val d&#39;Isère.</dd></div>
+      <div><dt>À l&#39;étranger</dt><dd>Londres, Milan, Dubaï et New York, puis Genève, Miami, Riyad, Doha et Abou Dhabi avec notre réseau de partenaires.</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="distinctions conteneur" id="distinctions">
+  <h2 data-anime="lignes">Récompensés en 2025 et en 2026.</h2>
+  <ol class="distinctions-liste" data-anime="cascade">
+    <li><span class="d-annee">2026</span><span class="d-nom">Meilleur service de chauffeur privé de luxe, France</span><span class="d-par">European Travel Awards</span><span class="d-filet" data-effet="filet" aria-hidden="true"></span></li><li><span class="d-annee">2026</span><span class="d-nom">Excellence en logistique d&#39;événements, France</span><span class="d-par">European Travel Awards</span><span class="d-filet" data-effet="filet" aria-hidden="true"></span></li><li><span class="d-annee">2025</span><span class="d-nom">Meilleur service de chauffeur et de conciergerie de luxe, France</span><span class="d-par">European Travel Awards</span><span class="d-filet" data-effet="filet" aria-hidden="true"></span></li><li><span class="d-annee">2026</span><span class="d-nom">Parmi les entreprises les plus admirées à suivre</span><span class="d-par">BizTech Outlook</span><span class="d-filet" data-effet="filet" aria-hidden="true"></span></li>
+  </ol>
+</section>
+<section class="appel fond-graphite" id="appel">
+  <figure class="media appel-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-nuit-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/appel-nuit-1280.webp" srcset="/assets/images/grok/appel-nuit-640.webp 640w, /assets/images/grok/appel-nuit-1280.webp 1280w, /assets/images/grok/appel-nuit-1920.webp 1920w" sizes="100vw" alt="Banquette arrière en cuir gris clair, la nuit, lumières de la ville derrière la vitre" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="appel-texte conteneur">
+    <h2 data-anime="lignes">Dites-nous où, quand et combien.</h2>
+    <p data-anime>Votre devis arrive en moins de deux heures, de jour comme de nuit.</p>
+    <div class="appel-actions" data-anime>
+      <a href="/devis" class="bouton" data-libelle="Devis">Demander un devis</a>
+      <a class="bouton bouton--contour" href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="bouton bouton--contour" href="tel:+33180913158">+33 1 80 91 31 58</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied fond-graphite" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="Platinum Paris" width="176" height="64"></p>
+      <p>83 avenue André Morizet, 92100 Boulogne-Billancourt<br><a href="tel:+33180913158">+33 1 80 91 31 58</a><br><a href="mailto:contact@platinum-paris.com">contact@platinum-paris.com</a></p>
+      <p class="pied-dispo">Joignables 24 h/24, 7 j/7</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/chauffeur" data-libelle="Chauffeur">Chauffeur</a></li><li><a href="/flotte" data-libelle="Flotte">Flotte</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/devis" data-libelle="Devis">Devis</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Nous suivre</strong></p>
+      <ul>
+        <li><a href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp +33 7 56 88 60 97</a></li>
+        <li><a href="https://www.linkedin.com/company/platinum-paris" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.tiktok.com/@platinumparis" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.youtube.com/@PlatinumParis" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Platinum Paris 2020–2026</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="https://wa.me/33756886097" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="bouton" href="/devis" data-libelle="Devis">Demander un devis</a>
+</div>
+</body>
+</html>

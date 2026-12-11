@@ -1,0 +1,483 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander un devis",
+    "appeler": "Appeler",
+    "whatsapp": "WhatsApp",
+    "sommaire": "Sommaire",
+    "confort": "Nous suivre",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Chauffeur · Conciergerie · 24 h/24",
+    "jusqua": "jusqu'à",
+    "passagers": "passagers",
+    "passager": "passager",
+    "mentions": "Mentions légales et politique de confidentialité : à compléter",
+    "disponible": "Joignables 24 h/24, 7 j/7",
+    "reseaux": "LinkedIn, TikTok et YouTube"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Platinum Paris : chauffeur privé et conciergerie à Paris, 24 h/24",
+      "description": "Chauffeur privé, Fast Track, événements, conciergerie et coordination de sécurité à Paris, sur la Côte d'Azur et dans les Alpes. Devis en moins de 2 heures.",
+      "nav": "Accueil",
+      "partageAlt": "Platinum Paris : un chauffeur aux gants blancs ouvre la portière d'une berline noire",
+      "accroche": "Chauffeur privé et conciergerie, à Paris"
+    },
+    "chauffeur": {
+      "titre": "Chauffeur privé et aéroports : Platinum Paris",
+      "description": "Chauffeur à l'heure ou à la journée, transferts CDG, Orly et Le Bourget, Fast Track, gares, roadshows et longue distance.",
+      "nav": "Chauffeur",
+      "partageAlt": "Un chauffeur tient un parapluie au-dessus de la portière",
+      "accroche": "Chauffeur et aéroports"
+    },
+    "flotte": {
+      "titre": "La flotte : quatorze modèles avec chauffeur, Platinum Paris",
+      "description": "Berlines, SUV, vans, électriques, minibus et autocar : de 1 à 59 passagers. Choisissez selon le nombre de voyageurs.",
+      "nav": "Flotte",
+      "partageAlt": "Reflet sur la carrosserie noire d'une voiture",
+      "accroche": "De 1 à 59 passagers"
+    },
+    "evenements": {
+      "titre": "Événements et références : Platinum Paris",
+      "description": "Transport avec chauffeur pour salons, galas, festivals et grands événements sportifs, coordonné par un seul interlocuteur.",
+      "nav": "Événements",
+      "partageAlt": "Un tapis rouge mène à la portière ouverte d'une voiture noire",
+      "accroche": "Les grands rendez-vous"
+    },
+    "devis": {
+      "titre": "Demander un devis : Platinum Paris",
+      "description": "Votre devis en moins de deux heures, 24 h/24. Par téléphone, WhatsApp, e-mail ou formulaire.",
+      "nav": "Devis",
+      "partageAlt": "Gants blancs de chauffeur et clé de voiture",
+      "accroche": "Devis en moins de 2 heures"
+    },
+    "404": {
+      "titre": "Page introuvable : Platinum Paris",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "une": {
+      "surtitre": "The House of Platinum Paris",
+      "titre1": "Chauffeur privé",
+      "titre2": "et conciergerie,",
+      "titre3": "à Paris.",
+      "texte": "Depuis plus de dix ans, clients privés, dirigeants et délégations nous confient leurs trajets, leurs événements et leurs demandes les plus particulières. Un seul interlocuteur, à toute heure.",
+      "info": "24 h/24 · devis en moins de 2 heures",
+      "prix": "European Travel Awards 2026 · Meilleur service de chauffeur privé de luxe, France",
+      "alt": "Un chauffeur aux gants blancs tient ouverte la portière arrière d'une berline noire"
+    },
+    "metiers": {
+      "titre": "Six métiers, un seul interlocuteur.",
+      "texte": "Le chauffeur d'abord, puis tout ce qui l'entoure : l'accueil à l'aéroport, les événements, les excursions, les demandes de conciergerie et la sécurité.",
+      "chauffeur": {
+        "titre": "Chauffeur privé",
+        "texte": "À l'heure, à la journée, depuis un aéroport, une gare ou d'une ville à l'autre : roadshows, longue distance et réseau de partenaires à l'étranger.",
+        "alt": "Un chauffeur attend à côté d'une berline noire devant un immeuble en pierre"
+      },
+      "fasttrack": {
+        "titre": "Fast Track et accueil",
+        "texte": "Un agent vous attend à l'arrivée à CDG ou à Orly, s'occupe des bagages et vous mène jusqu'à la voiture.",
+        "alt": "Un agent tient une tablette au nom de Platinum Paris dans un hall d'arrivée"
+      },
+      "evenements": {
+        "titre": "Événements",
+        "texte": "Salons, galas, festivals et grands rendez-vous sportifs : tous les véhicules coordonnés par une seule équipe.",
+        "alt": "Une invitée face aux photographes sur un tapis rouge"
+      },
+      "citytours": {
+        "titre": "City tours et excursions",
+        "texte": "Paris, Versailles, Giverny, la Champagne, la Loire ou le Mont-Saint-Michel : neuf excursions avec chauffeur, et guide sur demande.",
+        "alt": "La galerie des Glaces du château de Versailles"
+      },
+      "conciergerie": {
+        "titre": "Conciergerie",
+        "texte": "Une table, une place de concert, un hélicoptère, un yacht sur la Côte d'Azur, une œuvre à livrer : douze services, 24 h/24.",
+        "alt": "Plateau d'argent, enveloppe et flûte de champagne"
+      },
+      "securite": {
+        "titre": "Sécurité privée",
+        "texte": "Protection rapprochée, sécurité d'événements et surveillance, assurées par des partenaires agréés par le CNAPS et coordonnées par nos soins.",
+        "alt": "Un agent de protection rapprochée à côté d'une voiture"
+      }
+    },
+    "horloge": {
+      "titre": "Un grand rendez-vous presque chaque mois.",
+      "consigne": "Faites tourner l'aiguille : voici, mois par mois, ceux que nous desservons.",
+      "groupe": "Choisir un mois",
+      "poignee": "Aiguille des mois",
+      "paris": "Paris",
+      "souvenir": "Nous y étions :",
+      "vide": "Pas de grand rendez-vous dans notre liste ce mois-là. Le reste du service ne s'arrête pas : 24 h/24.",
+      "action": "Réserver un chauffeur",
+      "actionVide": "Demander un devis",
+      "precedent": "Mois précédent",
+      "suivant": "Mois suivant",
+      "note": "Mois habituels : les dates changent à chaque édition."
+    },
+    "flotte": {
+      "titre": "De la moto au car de 59 places.",
+      "texte": "Quatorze modèles avec chauffeur, berlines, SUV, vans, électriques, minibus et autocar : pour un passager pressé comme pour une délégation.",
+      "lien": "Voir toute la flotte"
+    },
+    "engagements": {
+      "titre": "Ce que nous promettons.",
+      "c1": "Disponibles",
+      "c2": "Pour recevoir votre devis, au plus",
+      "c3": "D'expérience, au moins",
+      "c4": "Modèles dans la flotte",
+      "ans": "ans",
+      "e1": {
+        "titre": "Une exigence à chaque étape",
+        "texte": "De la réservation à la dépose, le même soin, et vos préférences gardées en mémoire."
+      },
+      "e2": {
+        "titre": "Sur mesure",
+        "texte": "L'itinéraire se prépare avec vous, et nous coordonnons tous les intervenants."
+      },
+      "e3": {
+        "titre": "Sécurité et confidentialité",
+        "texte": "Un transport discret, du personnel choisi avec soin, et votre vie privée respectée."
+      }
+    },
+    "zones": {
+      "titre": "Paris, la Côte d'Azur, les Alpes. Et le monde.",
+      "paris": {
+        "titre": "Paris et Île-de-France",
+        "texte": "Aéroports CDG, Orly et Le Bourget, et les sept grandes gares."
+      },
+      "riviera": {
+        "titre": "Côte d'Azur",
+        "texte": "Nice, Cannes, Saint-Tropez, et Monaco pour ses grands rendez-vous."
+      },
+      "alpes": {
+        "titre": "Alpes françaises",
+        "texte": "Courchevel, Megève, Val d'Isère."
+      },
+      "monde": {
+        "titre": "À l'étranger",
+        "texte": "Londres, Milan, Dubaï et New York, puis Genève, Miami, Riyad, Doha et Abou Dhabi avec notre réseau de partenaires."
+      }
+    },
+    "distinctions": {
+      "titre": "Récompensés en 2025 et en 2026.",
+      "d1": {
+        "annee": "2026",
+        "nom": "Meilleur service de chauffeur privé de luxe, France",
+        "par": "European Travel Awards"
+      },
+      "d2": {
+        "annee": "2026",
+        "nom": "Excellence en logistique d'événements, France",
+        "par": "European Travel Awards"
+      },
+      "d3": {
+        "annee": "2025",
+        "nom": "Meilleur service de chauffeur et de conciergerie de luxe, France",
+        "par": "European Travel Awards"
+      },
+      "d4": {
+        "annee": "2026",
+        "nom": "Parmi les entreprises les plus admirées à suivre",
+        "par": "BizTech Outlook"
+      }
+    },
+    "appel": {
+      "titre": "Dites-nous où, quand et combien.",
+      "texte": "Votre devis arrive en moins de deux heures, de jour comme de nuit.",
+      "alt": "Banquette arrière en cuir gris clair, la nuit, lumières de la ville derrière la vitre"
+    }
+  },
+  "zones": {
+    "carteAlt": "Carte de France : depuis Boulogne-Billancourt, routes vers la Côte d'Azur et les Alpes, et départs vers Londres, New York, Milan et Dubaï",
+    "paris": "Paris",
+    "nice": "Nice",
+    "cannes": "Cannes",
+    "sttropez": "Saint-Tropez",
+    "courchevel": "Courchevel",
+    "megeve": "Megève",
+    "valdisere": "Val d'Isère",
+    "londres": "Londres",
+    "newyork": "New York",
+    "milan": "Milan",
+    "dubai": "Dubaï"
+  },
+  "villes": {
+    "lyon": "Lyon",
+    "marseille": "Marseille",
+    "nice": "Nice",
+    "lille": "Lille",
+    "bordeaux": "Bordeaux",
+    "strasbourg": "Strasbourg",
+    "nantes": "Nantes",
+    "toulouse": "Toulouse",
+    "bruxelles": "Bruxelles",
+    "geneve": "Genève",
+    "luxembourg": "Luxembourg",
+    "milan": "Milan",
+    "francfort": "Francfort"
+  },
+  "chauffeur": {
+    "tete": {
+      "titre": "Votre chauffeur, à l'heure, à la journée ou d'un aéroport à l'autre.",
+      "texte": "Des chauffeurs sélectionnés, discrets et ponctuels, pour vos transferts, vos rendez-vous d'affaires, vos soirées et vos tournées, en France comme à l'étranger.",
+      "info": "CDG · Orly · Le Bourget · 7 gares",
+      "alt": "Un chauffeur tient un parapluie noir au-dessus de la portière, sous une pluie fine du soir",
+      "altReel": "Un chauffeur de Platinum Paris tient un parapluie au-dessus de la portière ouverte"
+    },
+    "formules": {
+      "titre": "Six façons de nous confier la route.",
+      "f1": {
+        "titre": "À l'heure ou à la journée",
+        "texte": "À Paris, en Île-de-France et sur la Côte d'Azur : dîners, galas, événements privés, journées de shopping."
+      },
+      "f2": {
+        "titre": "Aéroports",
+        "texte": "Charles-de-Gaulle, Orly et Le Bourget : accueil avec pancarte à votre nom, accès prioritaire à certaines zones."
+      },
+      "f3": {
+        "titre": "Gares",
+        "texte": "Gare du Nord, gare de Lyon, Montparnasse, gare de l'Est, Austerlitz, Saint-Lazare et Bercy."
+      },
+      "f4": {
+        "titre": "Roadshows",
+        "texte": "Une tournée auprès d'investisseurs, de clients ou de partenaires : le même chauffeur de ville en ville."
+      },
+      "f5": {
+        "titre": "Longue distance",
+        "texte": "Au départ de Paris : Bruxelles, Genève, Luxembourg, Milan, Francfort, Lyon, Marseille, Bordeaux."
+      },
+      "f6": {
+        "titre": "International",
+        "texte": "Genève, Londres, New York, Miami, Dubaï, Riyad, Doha et Abou Dhabi, avec un réseau de partenaires choisis."
+      }
+    },
+    "fasttrack": {
+      "titre": "Fast Track et accueil à l'aéroport.",
+      "texte": "À Charles-de-Gaulle et à Orly, un agent vous accueille, vous accompagne et vous ouvre les accès prioritaires prévus par l'aéroport et votre prestation.",
+      "alt": "Une valise en cuir posée sur un chariot à bagages",
+      "e1": {
+        "titre": "À l'arrivée",
+        "texte": "L'agent vous attend avec une pancarte à votre nom, vous guide jusqu'au tapis à bagages, puis jusqu'à votre chauffeur."
+      },
+      "e2": {
+        "titre": "Au départ",
+        "texte": "Aide pour les bagages, contrôles facilités, accompagnement jusqu'au salon ou à la porte. Pour une détaxe, passage au guichet avant l'enregistrement."
+      },
+      "e3": {
+        "titre": "En correspondance",
+        "texte": "Formalités, bagages et vol suivant : un représentant vous guide d'un avion à l'autre. Il suffit de nous donner les deux numéros de vol."
+      },
+      "bon": "Bon à savoir",
+      "n1": "Le Fast Track ne rend pas vos bagages prioritaires.",
+      "n2": "Les voies prioritaires dépendent de l'aéroport, du terminal et de la destination.",
+      "n3": "Le transfert avec chauffeur est une option, y compris entre CDG et Orly.",
+      "n4": "Classe économique, affaires ou première : sur demande, selon les disponibilités.",
+      "altTablette": "Un agent tient une tablette au nom de Platinum Paris dans un hall d'arrivée"
+    },
+    "routes": {
+      "titre": "Des roadshows aux longues distances.",
+      "texte": "Une journée à Lyon, une tournée de huit villes, un aller-retour à Genève : votre chauffeur part de Paris et vous suit, sans changer de voiture ni d'interlocuteur.",
+      "carteAlt": "Carte : routes au départ de Paris vers huit villes de France et cinq villes voisines (Bruxelles, Genève, Luxembourg, Milan, Francfort)",
+      "france": "En France",
+      "voisins": "Chez nos voisins"
+    },
+    "securite": {
+      "titre": "Des chauffeurs rodés aux délégations.",
+      "texte": "Nos chauffeurs ont accompagné des cortèges présidentiels, des délégations étrangères et des personnalités politiques, en coordination avec les forces de sécurité de l'État. Les véhicules répondent aux exigences des ambassades.",
+      "v1": "Discipline et organisation",
+      "v2": "Transport diplomatique",
+      "v3": "Déplacements officiels",
+      "v4": "Mobilité des dignitaires",
+      "cnaps": "La protection rapprochée est confiée à des partenaires agréés par le CNAPS ; Platinum Paris en assure la coordination.",
+      "alt": "Col d'un costume sombre et oreillette discrète",
+      "altCortege": "Une Maybach escortée par des motards de la police"
+    },
+    "fin": {
+      "titre": "Un vol à préparer ?",
+      "texte": "Donnez-nous la date, le nombre de passagers et le numéro de vol : on s'occupe du reste.",
+      "action": "Demander un devis aéroport",
+      "alt": "Une berline et son chauffeur au pied d'un jet privé"
+    }
+  },
+  "flotte": {
+    "tete": {
+      "titre": "Quatorze modèles, d'un passager à une délégation.",
+      "texte": "Chaque véhicule vient avec son chauffeur. Dites-nous combien vous êtes : nous vous proposons celui qui convient, ou plusieurs.",
+      "info": "Berlines, SUV, vans, électriques, minibus et autocar",
+      "choisir": "Combien êtes-vous ?",
+      "alt": "Le flanc d'une carrosserie noire laquée et un long reflet froid"
+    },
+    "choix": {
+      "titre": "Combien êtes-vous ?",
+      "texte": "Faites glisser : les véhicules qui vous conviennent s'allument.",
+      "curseur": "Nombre de passagers",
+      "conviennent": "véhicules conviennent",
+      "convient": "véhicule convient",
+      "tous": "Tous",
+      "berline": "Berlines",
+      "suv": "SUV",
+      "van": "Vans",
+      "electrique": "Électriques",
+      "groupe": "Groupes",
+      "moto": "Moto",
+      "filtres": "Filtrer par type",
+      "demander": "Demander ce véhicule",
+      "note": "Nombre de places indiqué par Platinum Paris pour chaque modèle."
+    },
+    "electriques": {
+      "titre": "Trois modèles électriques.",
+      "texte": "Une limousine, une berline et un van : le même confort, sans émission à l'échappement, pour les transferts en ville comme pour les groupes."
+    },
+    "groupes": {
+      "titre": "Pour les groupes et les délégations.",
+      "texte": "Un minibus Sprinter de 15 places, un autocar grand tourisme de 59 places, et autant de berlines et de vans qu'il en faut, coordonnés par une seule équipe.",
+      "lien": "Voir les événements",
+      "alt": "Plusieurs berlines et vans noirs alignés à l'heure bleue"
+    },
+    "fin": {
+      "titre": "Vous hésitez entre deux modèles ?",
+      "texte": "Dites-nous combien vous êtes et ce que vous prévoyez : nous vous conseillons dans le devis.",
+      "action": "Demander conseil"
+    }
+  },
+  "evenements": {
+    "tete": {
+      "titre": "Les grands rendez-vous, sans jamais attendre une voiture.",
+      "texte": "Conférences, galas, mariages, salons, festivals et compétitions : nous organisons le transport de vos invités, de l'aéroport à la dernière navette.",
+      "info": "Un seul interlocuteur pour tous les véhicules",
+      "alt": "Un tapis rouge la nuit mène à la portière ouverte d'une voiture noire"
+    },
+    "coordination": {
+      "titre": "Un interlocuteur, toute la logistique.",
+      "texte": "Nous établissons le programme avec vous, puis nous l'adaptons en direct.",
+      "l1": {
+        "titre": "Un point de contact unique",
+        "texte": "Une seule personne suit votre événement, du devis à la dernière dépose."
+      },
+      "l2": {
+        "titre": "Les bons véhicules",
+        "texte": "Berlines, vans, minibus ou autocar, selon le nombre de passagers."
+      },
+      "l3": {
+        "titre": "Chauffeurs à disposition",
+        "texte": "Ils attendent sur place et suivent les changements de programme."
+      },
+      "l4": {
+        "titre": "Accueil et navettes",
+        "texte": "Transferts aéroport et gare, navettes entre hôtel et lieu, accueil VIP."
+      },
+      "l5": {
+        "titre": "Marque blanche",
+        "texte": "Pour les agences : nos chauffeurs aux couleurs de votre événement."
+      },
+      "l6": {
+        "titre": "Hôtesses et sécurité",
+        "texte": "Coordonnées avec des partenaires agréés, sur le lieu de l'événement."
+      },
+      "alt": "Plusieurs berlines et vans noirs alignés à l'heure bleue, portières ouvertes",
+      "altBerlines": "Des berlines noires alignées devant les façades de la place Vendôme"
+    },
+    "rendezvous": {
+      "titre": "Vingt grands rendez-vous où nous avons nos habitudes.",
+      "mode": "Mode et art",
+      "sport": "Sport",
+      "salons": "Salons",
+      "riviera": "Côte d'Azur"
+    },
+    "references": {
+      "titre": "Ils nous ont confié leurs invités.",
+      "texte": "Des Jeux olympiques de Paris 2024 au G7 de Biarritz : trente-cinq références, du sport aux sommets internationaux.",
+      "nombre": "références",
+      "sport": "Sport",
+      "institutions": "Sommets et institutions",
+      "salons": "Salons et industrie",
+      "culture": "Culture, mode et spectacles"
+    },
+    "faq": {
+      "titre": "Questions fréquentes",
+      "q1": "Quels types d'événements prenez-vous en charge ?",
+      "r1": "Conférences, mariages, festivals, salons, galas et compétitions sportives, à Paris, en France et en Europe.",
+      "q2": "Pouvez-vous organiser des navettes ?",
+      "r2": "Oui : entre l'aéroport, la gare, l'hôtel et le lieu, avec des véhicules adaptés au nombre d'invités.",
+      "q3": "Le chauffeur peut-il attendre sur place ?",
+      "r3": "Oui, il reste à disposition et suit les changements de programme.",
+      "q4": "Travaillez-vous en marque blanche ?",
+      "r4": "Oui, pour les agences d'événementiel qui le souhaitent.",
+      "fin": "Votre prochain événement",
+      "finTexte": "Date, lieu, nombre d'invités : envoyez-nous l'essentiel, nous revenons vers vous en moins de deux heures.",
+      "action": "Préparer mon événement"
+    }
+  },
+  "devis": {
+    "tete": {
+      "titre": "Votre devis en moins de deux heures, de jour comme de nuit.",
+      "texte": "Appelez, écrivez sur WhatsApp ou remplissez le formulaire : un interlocuteur vous répond, à toute heure.",
+      "info": "24 h/24 · réponse sous 2 heures",
+      "formulaire": "Remplir le formulaire",
+      "alt": "Gants blancs de chauffeur et clé de voiture sur un cuir gris"
+    },
+    "formulaire": {
+      "titre": "Votre demande, en trois étapes.",
+      "simule": "Formulaire de démonstration : rien n'est envoyé.",
+      "etapes": "Trois étapes : votre demande, le trajet, vos coordonnées.",
+      "e1": "Votre demande",
+      "e2": "Le trajet",
+      "e3": "Vos coordonnées",
+      "service": "Service",
+      "sChauffeur": "Chauffeur privé",
+      "sAeroport": "Aéroport et Fast Track",
+      "sEvenement": "Événement",
+      "sCitytour": "City tour ou excursion",
+      "sConciergerie": "Conciergerie",
+      "sSecurite": "Sécurité privée",
+      "date": "Date",
+      "heure": "Heure",
+      "passagers": "Nombre de passagers",
+      "vehicule": "Véhicule souhaité",
+      "vehiculeIndifferent": "Peu importe, conseillez-moi",
+      "evenement": "Événement (facultatif)",
+      "depart": "Lieu de départ",
+      "arrivee": "Destination",
+      "vol": "Numéro de vol ou de train (facultatif)",
+      "message": "Message et demandes particulières",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "suivant": "Continuer",
+      "precedent": "Retour",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "recap": "Récapitulatif",
+      "recapVide": "Votre demande s'affiche ici au fil des étapes.",
+      "envoye": "Demande prête. C'est une maquette : rien n'a été envoyé. Sur le vrai site, vous recevriez votre devis en moins de deux heures."
+    },
+    "adresse": {
+      "titre": "Où nous trouver",
+      "texte": "Nos bureaux sont à Boulogne-Billancourt, aux portes de Paris.",
+      "telephone": "Téléphone",
+      "whatsapp": "WhatsApp",
+      "email": "E-mail",
+      "adresse": "Adresse",
+      "plaque": "Boulogne-Billancourt"
+    }
+  },
+  "introuvable": {
+    "titre": "Ce trajet n'est pas au programme.",
+    "texte": "L'adresse demandée n'existe pas, ou plus. Revenons à l'accueil, ou dites-nous où vous voulez aller.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Banquette arrière vide, portière ouverte, un gant blanc oublié"
+  }
+}

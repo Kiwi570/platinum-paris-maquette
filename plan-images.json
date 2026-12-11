@@ -1,0 +1,345 @@
+[
+ {
+  "nom": "grok/une-portiere",
+  "page": "accueil",
+  "emplacement": "Ouverture de l'accueil, grande photo à droite du titre",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "priorite": "indispensable",
+  "consigne_scene": "A chauffeur in a charcoal suit and white cotton gloves holding open the rear door of a glossy black luxury saloon, seen from the side at waist height, his face out of frame above the shoulders, cool pale morning light sliding along the lacquer, soft blurred reflections of pale stone façades in the paintwork, quiet and composed, the left third of the image calm and uncluttered.",
+  "source": "recu/grok/une-portiere.jpg",
+  "alt": "Un chauffeur aux gants blancs tient ouverte la portière arrière d'une berline noire",
+  "alt_en": "A chauffeur in white gloves holds open the rear door of a black saloon",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/appel-nuit",
+  "page": "accueil",
+  "emplacement": "Grand appel final de l'accueil, fond plein cadre",
+  "role": "section-fond",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "priorite": "indispensable",
+  "consigne_scene": "Rear passenger seat of a luxury car at night seen from the open door: pale grey quilted leather, a folded cashmere blanket, one soft warm reading light, blurred bokeh of city lights through the tinted far window, nobody inside, no screens, the left half dark and calm for text.",
+  "source": "recu/grok/appel-nuit.jpg",
+  "alt": "Banquette arrière en cuir gris clair, la nuit, lumières de la ville floues derrière la vitre",
+  "alt_en": "Pale grey leather rear seat at night, blurred city lights behind the window",
+  "beaute": 5
+ },
+ {
+  "nom": "grok/conciergerie-plateau",
+  "page": "accueil",
+  "emplacement": "Sommaire des métiers, carte Conciergerie",
+  "role": "carte-service",
+  "priorite": "conseillée",
+  "consigne_scene": "On a pale grey leather desk, a polished silver tray holding a sealed ivory envelope with a blank wax seal, a fountain pen and a single champagne flute, soft daylight from a tall window on the left, minimal and refined, nothing written anywhere.",
+  "source": "recu/grok/conciergerie-plateau.jpg",
+  "alt": "Plateau d'argent, enveloppe ivoire et flûte de champagne sur un bureau de cuir gris",
+  "alt_en": "Silver tray, ivory envelope and champagne flute on a grey leather desk",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/evenements-convoi",
+  "page": "evenements",
+  "emplacement": "Page Événements, coordination de plusieurs véhicules",
+  "role": "section-fond",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "priorite": "conseillée",
+  "consigne_scene": "Four glossy black luxury cars and two black passenger vans lined up along a wide kerb at blue hour, their rear doors open, a coordinator holding a tablet seen from behind in the foreground on the right, soft wet reflections, calm and orderly, the left third calm for text.",
+  "source": "recu/grok/evenements-convoi.jpg",
+  "alt": "Plusieurs berlines et vans noirs alignés à l'heure bleue, portières ouvertes",
+  "alt_en": "Several black saloons and vans lined up at blue hour, doors open",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/flotte-laque",
+  "page": "flotte",
+  "emplacement": "Ouverture de la page Flotte, bandeau de matière",
+  "role": "section-fond",
+  "mobile": true,
+  "zone_texte": "haut",
+  "priorite": "conseillée",
+  "consigne_scene": "Extreme close-up of the curved flank of a glossy black car body with one long cool white reflection line and a thin brushed chrome trim, abstract and minimal, platinum-grey reflections, nothing else.",
+  "source": "recu/grok/flotte-laque.jpg",
+  "alt": "Flanc d'une carrosserie noire laquée et un long reflet froid",
+  "alt_en": "The flank of a black lacquered body with one long cool reflection",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/devis-gants",
+  "page": "contact",
+  "emplacement": "Page Devis et contact, à côté des coordonnées",
+  "role": "carte-service",
+  "priorite": "facultative",
+  "consigne_scene": "A pair of white cotton chauffeur gloves neatly folded and a plain black car key fob resting on pale grey leather, soft daylight from the left, minimal still life.",
+  "source": "recu/grok/devis-gants.jpg",
+  "alt": "Gants blancs de chauffeur et clé de voiture sur un cuir gris",
+  "alt_en": "White chauffeur gloves and a car key on grey leather",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/404-gant",
+  "page": "404",
+  "emplacement": "Page 404, en tête",
+  "role": "404",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "priorite": "indispensable",
+  "consigne_scene": "The empty rear seat of a luxury car with the door wide open onto a pale foggy morning, nobody waiting, a single white cotton glove forgotten on the pale grey leather, a gentle touch of humour.",
+  "source": "recu/grok/404-gant.jpg",
+  "alt": "Banquette arrière vide, portière ouverte, un gant blanc oublié",
+  "alt_en": "Empty rear seat, door open, a forgotten white glove",
+  "beaute": 4
+ },
+ {
+  "source": "recu/platinum-paris-professional-chauffeur.jpg",
+  "nom": "chauffeur-parapluie-reel",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Un chauffeur de Platinum Paris tient un parapluie au-dessus de la portière ouverte d'une Classe S",
+  "alt_en": "A Platinum Paris chauffeur holds an umbrella over the open door of an S-Class",
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/tailored-transport.jpg",
+  "nom": "chauffeur-berline",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Un chauffeur attend à côté d'une berline noire devant un immeuble en pierre",
+  "alt_en": "A chauffeur waits beside a black saloon in front of a stone building",
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/meet-greet.jpg",
+  "nom": "accueil-tablette",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Un agent tient une tablette au nom de Platinum Paris dans un hall d'arrivée",
+  "alt_en": "An agent holds a Platinum Paris tablet in an arrivals hall",
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/evenementiel.jpg",
+  "nom": "evenement-photographes",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Une invitée face aux photographes sur un tapis rouge",
+  "alt_en": "A guest facing photographers on a red carpet",
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/explore-royal-castles-around.jpg",
+  "nom": "excursion-versailles",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "La galerie des Glaces du château de Versailles",
+  "alt_en": "The Hall of Mirrors at the Palace of Versailles",
+  "ratio": "3:2",
+  "lieu_reel": "Versailles"
+ },
+ {
+  "source": "recu/book-private-helicopter-flight.jpg",
+  "nom": "conciergerie-helicoptere",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Un hélicoptère posé sur la neige en montagne",
+  "alt_en": "A helicopter landed on snow in the mountains",
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/securite-rapprochee.jpg",
+  "nom": "securite-agent",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Un agent de protection rapprochée à côté d'une voiture",
+  "alt_en": "A close-protection officer beside a car",
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/mercedes-maybach-s-680.png",
+  "nom": "chauffeur-maybach",
+  "role": "ouverture",
+  "beaute": 4,
+  "alt": "Une Mercedes-Maybach de Platinum Paris, portières ouvertes sur l'intérieur crème",
+  "alt_en": "A Platinum Paris Mercedes-Maybach with doors open onto the cream interior",
+  "ratio": "16:10",
+  "mobile": "4:3",
+  "zone_texte": "gauche",
+  "page": "chauffeur"
+ },
+ {
+  "source": "recu/tailored-transport-2.jpg",
+  "nom": "chauffeur-jet",
+  "role": "carte-service",
+  "beaute": 3,
+  "alt": "Une berline et son chauffeur au pied d'un jet privé",
+  "alt_en": "A saloon and its chauffeur at the foot of a private jet",
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/diplomatic-vehicle-motorcycle-escort.jpg",
+  "nom": "cortege-maybach",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Une Maybach escortée par des motards de la police",
+  "alt_en": "A Maybach escorted by police motorcyclists",
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/shuttles-between-venues-platinum.jpg",
+  "nom": "evenements-berlines",
+  "role": "carte-service",
+  "beaute": 4,
+  "alt": "Des berlines noires alignées devant les façades de la place Vendôme",
+  "alt_en": "Black saloons lined up in front of the façades of Place Vendôme",
+  "ratio": "4:5",
+  "lieu_reel": "Place Vendôme"
+ },
+ {
+  "source": "recu/logo-sombre.jpg",
+  "nom": "logo-platinum",
+  "role": "logo",
+  "alt": "Platinum Paris",
+  "alt_en": "Platinum Paris"
+ },
+ {
+  "source": "recu/honda-goldwing-pilote-prive.jpg",
+  "nom": "vehicule-goldwing",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Honda Goldwing 1800",
+  "alt_en": "Honda Goldwing 1800",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/book-mercedes-e-class.png",
+  "nom": "vehicule-classe-e",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Mercedes-Benz Classe E",
+  "alt_en": "Mercedes-Benz Classe E",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/voyagez-mercedes-eqe-100.jpg",
+  "nom": "vehicule-eqe",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Mercedes-Benz EQE",
+  "alt_en": "Mercedes-Benz EQE",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/reservez-bmw-i7-chauffeur.jpg",
+  "nom": "vehicule-bmw-i7",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "BMW i7",
+  "alt_en": "BMW i7",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/mercedes-benz-s-class.png",
+  "nom": "vehicule-classe-s",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Mercedes-Benz Classe S",
+  "alt_en": "Mercedes-Benz Classe S",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/mercedes-benz-maybach-s.jpg",
+  "nom": "vehicule-maybach",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Mercedes-Maybach Classe S",
+  "alt_en": "Mercedes-Maybach Classe S",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/rolls-royce-cullinan-chauffeur.png",
+  "nom": "vehicule-cullinan",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Rolls-Royce Cullinan",
+  "alt_en": "Rolls-Royce Cullinan",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/reservez-range-rover-vogue.jpg",
+  "nom": "vehicule-range-vogue",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Range Rover Vogue",
+  "alt_en": "Range Rover Vogue",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/reservez-range-rover-sport.jpg",
+  "nom": "vehicule-range-sport",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Range Rover Sport",
+  "alt_en": "Range Rover Sport",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/cadillac-escalade-private-chauffeur.jpg",
+  "nom": "vehicule-escalade",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Cadillac Escalade",
+  "alt_en": "Cadillac Escalade",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/mercedes-benz-v-class.png",
+  "nom": "vehicule-classe-v",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Mercedes-Benz Classe V",
+  "alt_en": "Mercedes-Benz Classe V",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/mercedes-eqv-electrique-100.png",
+  "nom": "vehicule-eqv",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Mercedes-Benz EQV",
+  "alt_en": "Mercedes-Benz EQV",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/mercedes-sprinter-grand-tourer.png",
+  "nom": "vehicule-sprinter",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Mercedes-Benz Sprinter",
+  "alt_en": "Mercedes-Benz Sprinter",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/minibus-coach-private-chauffeur.png",
+  "nom": "vehicule-autocar",
+  "role": "produit",
+  "beaute": 4,
+  "alt": "Autocar grand tourisme",
+  "alt_en": "Autocar grand tourisme",
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/grok/evenements-tapis.jpg",
+  "nom": "grok/evenements-tapis",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "evenements",
+  "beaute": 5,
+  "alt": "Un tapis bordeaux la nuit, une invitée descend d'une voiture noire",
+  "alt_en": "A burgundy carpet at night, a guest steps out of a black car"
+ }
+]

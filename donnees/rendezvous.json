@@ -1,0 +1,441 @@
+[
+ {
+  "m": 1,
+  "court": {
+   "fr": "janv.",
+   "en": "Jan"
+  },
+  "nom": {
+   "fr": "janvier",
+   "en": "January"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Paris Fashion Week Homme",
+     "en": "Paris Fashion Week Men's"
+    },
+    "genre": {
+     "fr": "mode",
+     "en": "fashion"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Maison&Objet",
+     "en": "Maison&Objet"
+    },
+    "genre": {
+     "fr": "salon",
+     "en": "trade fair"
+    }
+   }
+  ],
+  "souvenir": {
+   "fr": "NBA Paris Game 2024 et 2025",
+   "en": "NBA Paris Game 2024 and 2025"
+  }
+ },
+ {
+  "m": 2,
+  "court": {
+   "fr": "févr.",
+   "en": "Feb"
+  },
+  "nom": {
+   "fr": "février",
+   "en": "February"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Wine Paris",
+     "en": "Wine Paris"
+    },
+    "genre": {
+     "fr": "salon",
+     "en": "trade fair"
+    }
+   }
+  ],
+  "souvenir": {
+   "fr": "Sommet pour l'action sur l'IA, Paris 2025",
+   "en": "AI Action Summit, Paris 2025"
+  }
+ },
+ {
+  "m": 3,
+  "court": {
+   "fr": "mars",
+   "en": "Mar"
+  },
+  "nom": {
+   "fr": "mars",
+   "en": "March"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Paris Fashion Week Femme",
+     "en": "Paris Fashion Week Women's"
+    },
+    "genre": {
+     "fr": "mode",
+     "en": "fashion"
+    }
+   },
+   {
+    "nom": {
+     "fr": "MIPIM, Cannes",
+     "en": "MIPIM, Cannes"
+    },
+    "genre": {
+     "fr": "salon",
+     "en": "trade fair"
+    }
+   }
+  ],
+  "souvenir": null
+ },
+ {
+  "m": 4,
+  "court": {
+   "fr": "avr.",
+   "en": "Apr"
+  },
+  "nom": {
+   "fr": "avril",
+   "en": "April"
+  },
+  "evenements": [],
+  "souvenir": null
+ },
+ {
+  "m": 5,
+  "court": {
+   "fr": "mai",
+   "en": "May"
+  },
+  "nom": {
+   "fr": "mai",
+   "en": "May"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Festival de Cannes",
+     "en": "Cannes Film Festival"
+    },
+    "genre": {
+     "fr": "cinéma",
+     "en": "film"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Roland-Garros",
+     "en": "Roland-Garros"
+    },
+    "genre": {
+     "fr": "tennis",
+     "en": "tennis"
+    }
+   }
+  ],
+  "souvenir": {
+   "fr": "Finale de la Ligue des champions, Paris 2022",
+   "en": "Champions League final, Paris 2022"
+  }
+ },
+ {
+  "m": 6,
+  "court": {
+   "fr": "juin",
+   "en": "Jun"
+  },
+  "nom": {
+   "fr": "juin",
+   "en": "June"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Grand Prix de Monaco",
+     "en": "Monaco Grand Prix"
+    },
+    "genre": {
+     "fr": "Formule 1",
+     "en": "Formula 1"
+    }
+   },
+   {
+    "nom": {
+     "fr": "24 Heures du Mans",
+     "en": "24 Hours of Le Mans"
+    },
+    "genre": {
+     "fr": "endurance",
+     "en": "endurance"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Salon du Bourget",
+     "en": "Paris Air Show"
+    },
+    "genre": {
+     "fr": "années impaires",
+     "en": "odd years"
+    }
+   },
+   {
+    "nom": {
+     "fr": "VivaTech",
+     "en": "VivaTech"
+    },
+    "genre": {
+     "fr": "salon",
+     "en": "trade fair"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Cannes Lions",
+     "en": "Cannes Lions"
+    },
+    "genre": {
+     "fr": "festival",
+     "en": "festival"
+    }
+   }
+  ],
+  "souvenir": {
+   "fr": "Conférence des Nations unies sur l'océan, 2025",
+   "en": "UN Ocean Conference, 2025"
+  }
+ },
+ {
+  "m": 7,
+  "court": {
+   "fr": "juil.",
+   "en": "Jul"
+  },
+  "nom": {
+   "fr": "juillet",
+   "en": "July"
+  },
+  "evenements": [],
+  "souvenir": {
+   "fr": "Jeux olympiques de Paris 2024 : transport d'athlètes",
+   "en": "Paris 2024 Olympic Games: athlete transport"
+  }
+ },
+ {
+  "m": 8,
+  "court": {
+   "fr": "août",
+   "en": "Aug"
+  },
+  "nom": {
+   "fr": "août",
+   "en": "August"
+  },
+  "evenements": [],
+  "souvenir": {
+   "fr": "Sommet du G7, Biarritz 2019",
+   "en": "G7 Summit, Biarritz 2019"
+  }
+ },
+ {
+  "m": 9,
+  "court": {
+   "fr": "sept.",
+   "en": "Sep"
+  },
+  "nom": {
+   "fr": "septembre",
+   "en": "September"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Maison&Objet",
+     "en": "Maison&Objet"
+    },
+    "genre": {
+     "fr": "salon",
+     "en": "trade fair"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Monaco Yacht Show",
+     "en": "Monaco Yacht Show"
+    },
+    "genre": {
+     "fr": "nautisme",
+     "en": "yachting"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Paris Fashion Week Femme",
+     "en": "Paris Fashion Week Women's"
+    },
+    "genre": {
+     "fr": "mode",
+     "en": "fashion"
+    }
+   }
+  ],
+  "souvenir": {
+   "fr": "Coupe du monde de rugby 2023",
+   "en": "Rugby World Cup 2023"
+  }
+ },
+ {
+  "m": 10,
+  "court": {
+   "fr": "oct.",
+   "en": "Oct"
+  },
+  "nom": {
+   "fr": "octobre",
+   "en": "October"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Prix de l'Arc de Triomphe",
+     "en": "Prix de l'Arc de Triomphe"
+    },
+    "genre": {
+     "fr": "courses",
+     "en": "horse racing"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Art Basel Paris",
+     "en": "Art Basel Paris"
+    },
+    "genre": {
+     "fr": "art",
+     "en": "art"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Mondial de l'Auto",
+     "en": "Paris Motor Show"
+    },
+    "genre": {
+     "fr": "années paires",
+     "en": "even years"
+    }
+   },
+   {
+    "nom": {
+     "fr": "SIAL Paris",
+     "en": "SIAL Paris"
+    },
+    "genre": {
+     "fr": "années paires",
+     "en": "even years"
+    }
+   }
+  ],
+  "souvenir": {
+   "fr": "XIXe Sommet de la Francophonie, 2024",
+   "en": "19th Francophonie Summit, 2024"
+  }
+ },
+ {
+  "m": 11,
+  "court": {
+   "fr": "nov.",
+   "en": "Nov"
+  },
+  "nom": {
+   "fr": "novembre",
+   "en": "November"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Rolex Paris Masters",
+     "en": "Rolex Paris Masters"
+    },
+    "genre": {
+     "fr": "tennis",
+     "en": "tennis"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Paris Photo",
+     "en": "Paris Photo"
+    },
+    "genre": {
+     "fr": "art",
+     "en": "art"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Euronaval",
+     "en": "Euronaval"
+    },
+    "genre": {
+     "fr": "années paires",
+     "en": "even years"
+    }
+   },
+   {
+    "nom": {
+     "fr": "Milipol Paris",
+     "en": "Milipol Paris"
+    },
+    "genre": {
+     "fr": "années impaires",
+     "en": "odd years"
+    }
+   }
+  ],
+  "souvenir": null
+ },
+ {
+  "m": 12,
+  "court": {
+   "fr": "déc.",
+   "en": "Dec"
+  },
+  "nom": {
+   "fr": "décembre",
+   "en": "December"
+  },
+  "evenements": [
+   {
+    "nom": {
+     "fr": "Salon nautique de Paris",
+     "en": "Paris Boat Show"
+    },
+    "genre": {
+     "fr": "nautisme",
+     "en": "yachting"
+    }
+   },
+   {
+    "nom": {
+     "fr": "SIMI",
+     "en": "SIMI"
+    },
+    "genre": {
+     "fr": "immobilier",
+     "en": "real estate"
+    }
+   }
+  ],
+  "souvenir": null
+ }
+]

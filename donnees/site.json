@@ -1,0 +1,44 @@
+{
+  "nom": "Platinum Paris",
+  "adresse": "https://platinum-paris-maquette.vercel.app",
+  "siteActuel": "www.platinum-paris.com",
+  "version": 1,
+  "langues": [
+    "fr",
+    "en"
+  ],
+  "navigation": [
+    "accueil",
+    "chauffeur",
+    "flotte",
+    "evenements",
+    "devis"
+  ],
+  "actionEntete": {
+    "page": "devis"
+  },
+  "couleurs": {
+    "fond": "#E9EAEC",
+    "texte": "#14171C",
+    "voile": "#17191D",
+    "theme": "#E9EAEC",
+    "ouverture": "#17191D",
+    "menu": "#17191D"
+  },
+  "formeVoile": "rideau",
+  "contact": {
+    "telephone": "+33 1 80 91 31 58",
+    "telephoneLien": "+33180913158",
+    "whatsapp": "+33 7 56 88 60 97",
+    "whatsappLien": "https://wa.me/33756886097",
+    "email": "contact@platinum-paris.com",
+    "adresse": "83 avenue André Morizet, 92100 Boulogne-Billancourt"
+  },
+  "polices": [
+    "/assets/fonts/gilda-display-400.woff2",
+    "/assets/fonts/mulish-400.woff2",
+    "/assets/fonts/mulish-600.woff2"
+  ],
+  "imagePartage": "grok/une-portiere-1280.webp",
+  "curseur": false
+}
