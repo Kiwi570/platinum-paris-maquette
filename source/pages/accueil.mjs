@@ -28,8 +28,8 @@ export default (c) => {
       ${c.lien('devis', { classe: 'bouton', texte: c.t('commun.actionEntete'), attrs: 'data-action-principale data-survol="magnetique"' })}
       <a class="bouton bouton--contour" href="${c.site.contact.whatsappLien}" target="_blank" rel="noopener">${c.t('commun.whatsapp')}</a>
     </div>
-    <p class="une-info" data-info-cle data-anime="gsap"><span class="pastille"></span>${c.t('accueil.une.info')}</p>
-    <p class="une-prix masque-ecran-bas" data-anime="gsap">${c.t('accueil.une.prix')}</p>
+    <p class="une-info" data-info-cle data-anime="gsap"><span class="pastille pastille--vivante" data-boucle-css></span>${c.t('accueil.une.info')}</p>
+    <p class="une-prix masque-ecran-bas masque-telephone" data-anime="gsap">${c.t('accueil.une.prix')}</p>
   </div>
   <div class="une-photo" data-iris-centre>
     ${c.media({ nom: 'grok/une-portiere', alt: c.s('accueil.une.alt'), cadrage: '55% 50%', priorite: true, classe: 'une-media', sizes: '(max-width: 760px) 100vw, 46vw', attrs: 'data-fx="zoom" data-fx-force="8"' })}
@@ -120,6 +120,15 @@ export default (c) => {
       <div><dt>${c.t('accueil.engagements.c3')}</dt><dd><span data-compteur="10">10</span> <small>${c.t('accueil.engagements.ans')}</small></dd></div>
       <div><dt>${c.t('accueil.engagements.c4')}</dt><dd><span data-compteur="14">14</span></dd></div>
     </dl>
+    <div class="delai" data-visuel>
+      <p class="delai-titre">${c.t('accueil.engagements.delai.titre')}</p>
+      <div class="delai-ligne">
+        <p class="delai-bout"><small>${c.t('accueil.engagements.delai.maintenant')}</small><strong data-delai-debut>—</strong></p>
+        <div class="delai-piste" aria-hidden="true"><span class="delai-plein" data-effet="delai-devis"></span><span class="delai-voiture"></span></div>
+        <p class="delai-bout delai-bout--fin"><small>${c.t('accueil.engagements.delai.avant')}</small><strong data-delai-fin>—</strong></p>
+      </div>
+      <p class="delai-note">${c.t('accueil.engagements.delai.note')}</p>
+    </div>
     <ul class="engagements-liste" data-anime="cascade">
       <li><h3>${c.t('accueil.engagements.e1.titre')}</h3><p>${c.t('accueil.engagements.e1.texte')}</p></li>
       <li><h3>${c.t('accueil.engagements.e2.titre')}</h3><p>${c.t('accueil.engagements.e2.texte')}</p></li>
@@ -142,10 +151,13 @@ export default (c) => {
 </section>
 
 <section class="distinctions conteneur" id="distinctions">
+  <div class="distinctions-texte">
   <h2 data-anime="lignes">${c.t('accueil.distinctions.titre')}</h2>
   <ol class="distinctions-liste" data-anime="cascade">
     ${['d1', 'd2', 'd3', 'd4'].map((d) => html`<li><span class="d-annee">${c.t(`accueil.distinctions.${d}.annee`)}</span><span class="d-nom">${c.t(`accueil.distinctions.${d}.nom`)}</span><span class="d-par">${c.t(`accueil.distinctions.${d}.par`)}</span><span class="d-filet" data-effet="filet" aria-hidden="true"></span></li>`)}
   </ol>
+  </div>
+  ${c.media({ nom: 'trophee-2026', alt: c.s('accueil.distinctions.trophee'), classe: 'trophee-media', sizes: '(max-width: 760px) 80vw, 30vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
 </section>
 
 <section class="appel fond-graphite" id="appel">

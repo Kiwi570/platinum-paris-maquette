@@ -1058,7 +1058,7 @@
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "3e9aca5b04845376",
+    "empreinte": "b3cbb6f0e5315fb5",
     "ratio": "16:10",
     "largeurs": [
       640,
@@ -1071,13 +1071,13 @@
         640,
         1080
       ],
-      "cadrage": "50% 35%"
+      "cadrage": "63% 55%"
     },
-    "cadrage": "57% 35%",
+    "cadrage": "69% 55%",
     "sujet": {
-      "x": 2.2,
+      "x": 0,
       "y": 0.3,
-      "l": 97.8,
+      "l": 92.4,
       "h": 82.5
     },
     "zones_calmes": [
@@ -1104,7 +1104,7 @@
     ],
     "zone_texte": "gauche",
     "recadrage": {
-      "left": 0,
+      "left": 192,
       "top": 0,
       "width": 1728,
       "height": 1080,
@@ -1126,13 +1126,13 @@
       "chauffeur-maybach-mobile-1080.webp"
     ],
     "poids": {
-      "chauffeur-maybach-640.webp": 57296,
-      "chauffeur-maybach-1280.webp": 183954,
-      "chauffeur-maybach-1920.webp": 303790,
-      "chauffeur-maybach-mobile-640.webp": 63512,
-      "chauffeur-maybach-mobile-1080.webp": 145724
+      "chauffeur-maybach-640.webp": 54420,
+      "chauffeur-maybach-1280.webp": 170742,
+      "chauffeur-maybach-1920.webp": 277038,
+      "chauffeur-maybach-mobile-640.webp": 62856,
+      "chauffeur-maybach-mobile-1080.webp": 142422
     },
-    "media": "c.media({ nom: 'chauffeur-maybach', alt: \"Une Mercedes-Maybach de Platinum Paris, portières ouvertes sur l'intérieur crème\", cadrage: '57% 35%', cadrageMobile: '50% 35%', sizes: '100vw', priorite: true })"
+    "media": "c.media({ nom: 'chauffeur-maybach', alt: \"Une Mercedes-Maybach de Platinum Paris, portières ouvertes sur l'intérieur crème\", cadrage: '69% 55%', cadrageMobile: '63% 55%', sizes: '100vw', priorite: true })"
   },
   "chauffeur-jet": {
     "nom": "chauffeur-jet",
@@ -2388,7 +2388,7 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 5,
-    "empreinte": "94123e4b4331be92",
+    "empreinte": "066457128ef630cd",
     "ratio": "16:9",
     "largeurs": [
       640,
@@ -2396,11 +2396,12 @@
       1920
     ],
     "mobile": {
-      "ratio": "9:16",
+      "ratio": "4:3",
       "largeurs": [
-        640
+        640,
+        1080
       ],
-      "cadrage": "50% 32%"
+      "cadrage": "43% 32%"
     },
     "cadrage": "32% 32%",
     "sujet": {
@@ -2445,21 +2446,95 @@
     "faible": false,
     "raisons_faible": [],
     "avertissements": [
-      "version téléphone sans 1080 px (source trop petite)",
       "agrandie 1,07 fois (source de 1792 px après recadrage)"
     ],
     "fichiers": [
       "grok/evenements-tapis-640.webp",
       "grok/evenements-tapis-1280.webp",
       "grok/evenements-tapis-1920.webp",
-      "grok/evenements-tapis-mobile-640.webp"
+      "grok/evenements-tapis-mobile-640.webp",
+      "grok/evenements-tapis-mobile-1080.webp"
     ],
     "poids": {
       "grok/evenements-tapis-640.webp": 7586,
       "grok/evenements-tapis-1280.webp": 21018,
       "grok/evenements-tapis-1920.webp": 38218,
-      "grok/evenements-tapis-mobile-640.webp": 12030
+      "grok/evenements-tapis-mobile-640.webp": 8524,
+      "grok/evenements-tapis-mobile-1080.webp": 20110
     },
-    "media": "c.media({ nom: 'grok/evenements-tapis', alt: \"Un tapis bordeaux la nuit, une invitée descend d'une voiture noire\", cadrage: '32% 32%', cadrageMobile: '50% 32%', sizes: '100vw', priorite: true })"
+    "media": "c.media({ nom: 'grok/evenements-tapis', alt: \"Un tapis bordeaux la nuit, une invitée descend d'une voiture noire\", cadrage: '32% 32%', cadrageMobile: '43% 32%', sizes: '100vw', priorite: true })"
+  },
+  "trophee-2026": {
+    "nom": "trophee-2026",
+    "source": "recu/european-travel-awards-2026.png",
+    "role": "carte-service",
+    "alt": "Le trophée des European Travel Awards 2026 au nom de Platinum Paris",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a212ed51347958df",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 9.1,
+      "l": 70.3,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 481,
+      "top": 0,
+      "width": 819,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 819 px après recadrage)"
+    ],
+    "fichiers": [
+      "trophee-2026-480.webp",
+      "trophee-2026-640.webp",
+      "trophee-2026-1168.webp"
+    ],
+    "poids": {
+      "trophee-2026-480.webp": 26790,
+      "trophee-2026-640.webp": 38500,
+      "trophee-2026-1168.webp": 75754
+    },
+    "media": "c.media({ nom: 'trophee-2026', alt: \"Le trophée des European Travel Awards 2026 au nom de Platinum Paris\", cadrage: '52% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
   }
 }

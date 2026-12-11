@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1">
+<html lang="en" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -39,15 +39,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/gilda-display-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mulish-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mulish-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Gilda Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gilda secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#E9EAEC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -71,6 +71,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="ouverture-nom">Platinum Paris</p>
   <span class="ouverture-trait"></span>
   <p class="ouverture-ligne">Chauffeur · Concierge · 24/7</p>
+  <span class="ouverture-reflet" aria-hidden="true"></span>
 </div>
 <a class="evitement" href="#contenu">Skip to content</a>
 <header data-entete>
@@ -114,7 +115,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <main id="contenu" tabindex="-1">
 <section class="tete-plein fond-graphite" id="debut">
   <figure class="media tete-plein-media" data-grok data-prioritaire data-fx="zoom" data-fx-force="10" data-iris-centre style="--cadrage:60% 55%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/evenements-tapis-mobile-640.webp 640w" sizes="100vw">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/evenements-tapis-mobile-640.webp 640w, /assets/images/grok/evenements-tapis-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/grok/evenements-tapis-1280.webp" srcset="/assets/images/grok/evenements-tapis-640.webp 640w, /assets/images/grok/evenements-tapis-1280.webp 1280w, /assets/images/grok/evenements-tapis-1920.webp 1920w" sizes="100vw" alt="A red carpet at night leads to the open door of a black car" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
   </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
 </figure>
@@ -146,6 +147,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="tableau-col"><p class="tableau-titre">Fashion and art</p><ul><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Paris Fashion Week</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Paris Photo</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Art Basel Paris</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Maison&amp;Objet</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Cannes Film Festival</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Cannes Lions</li></ul></div><div class="tableau-col"><p class="tableau-titre">Sport</p><ul><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Roland-Garros</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Rolex Paris Masters</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Monaco Grand Prix</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">24 Hours of Le Mans</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Prix de l&#39;Arc de Triomphe</li></ul></div><div class="tableau-col"><p class="tableau-titre">Trade fairs</p><ul><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Paris Air Show</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">VivaTech</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">SIAL Paris</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Batimat</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Wine Paris</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Euronaval</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Milipol Paris</li></ul></div><div class="tableau-col"><p class="tableau-titre">French Riviera</p><ul><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">MIPIM</li><li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">Monaco Yacht Show</li></ul></div>
     </div>
   </div>
+</section>
+<section class="ruban-refs" data-fx="mots-geants" data-fx-force="22" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>
+  <p data-fx-rangee>Paris 2024 Olympic Games · G7 Biarritz 2019 · Roland-Garros · NBA Paris Game 2025 · Cannes Film Festival · Paris 2024 Olympic Games · G7 Biarritz 2019 · Roland-Garros · NBA Paris Game 2025 · Cannes Film Festival ·</p>
+  <p data-fx-rangee data-sens="-1" class="ruban-refs-2">Paris Fashion Week · UNESCO · Monaco Grand Prix · OECD · Paris Air Show · Paris Fashion Week · UNESCO · Monaco Grand Prix · OECD · Paris Air Show ·</p>
 </section>
 <section class="references conteneur" id="references">
   <div class="references-tete">

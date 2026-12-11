@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -39,15 +39,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/gilda-display-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mulish-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mulish-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Gilda Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gilda secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#E9EAEC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -71,6 +71,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="ouverture-nom">Platinum Paris</p>
   <span class="ouverture-trait"></span>
   <p class="ouverture-ligne">Chauffeur · Conciergerie · 24 h/24</p>
+  <span class="ouverture-reflet" aria-hidden="true"></span>
 </div>
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header data-entete>
@@ -181,7 +182,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </g>
   <g class="carte-points">
     <circle class="point-base" cx="302.1" cy="163.5" r="6"/>
-    <g class=""><circle data-repere cx="407.8" cy="354.2" r="3.5"/><text x="416.8" y="358.2" text-anchor="start">Lyon</text></g><g class=""><circle data-repere cx="435.5" cy="506.5" r="3.5"/><text x="444.5" y="510.5" text-anchor="start">Marseille</text></g><g class=""><circle data-repere cx="519.4" cy="477.3" r="3.5"/><text x="528.4" y="481.3" text-anchor="start">Nice</text></g><g class=""><circle data-repere cx="330.7" cy="53.6" r="3.5"/><text x="321.7" y="57.6" text-anchor="end">Lille</text></g><g class=""><circle data-repere cx="171.3" cy="409" r="3.5"/><text x="162.3" y="413" text-anchor="end">Bordeaux</text></g><g class=""><circle data-repere cx="523.2" cy="175.3" r="3.5"/><text x="532.2" y="179.3" text-anchor="start">Strasbourg</text></g><g class=""><circle data-repere cx="137" cy="259.6" r="3.5"/><text x="128" y="263.6" text-anchor="end">Nantes</text></g><g class=""><circle data-repere cx="258.6" cy="488.3" r="3.5"/><text x="249.60000000000002" y="492.3" text-anchor="end">Toulouse</text></g><g class="carte-loin"><circle data-repere cx="381.5" cy="39.4" r="3.5"/><text x="390.5" y="43.4" text-anchor="start">Bruxelles</text></g><g class="carte-loin"><circle data-repere cx="463.2" cy="325.2" r="3.5"/><text x="472.2" y="329.2" text-anchor="start">Genève</text></g><g class="carte-loin"><circle data-repere cx="453.7" cy="101.6" r="3.5"/><text x="462.7" y="105.6" text-anchor="start">Luxembourg</text></g><g class="carte-loin"><circle data-repere cx="597.2" cy="363.2" r="3.5"/><text x="606.2" y="367.2" text-anchor="start">Milan</text></g><g class="carte-loin"><circle data-repere cx="554.4" cy="77.6" r="3.5"/><text x="563.4" y="81.6" text-anchor="start">Francfort</text></g>
+    <g class=""><circle data-repere cx="407.8" cy="354.2" r="3.5"/><text x="416.8" y="358.2" text-anchor="start">Lyon</text></g><g class=""><circle data-repere cx="435.5" cy="506.5" r="3.5"/><text x="444.5" y="510.5" text-anchor="start">Marseille</text></g><g class=""><circle data-repere cx="519.4" cy="477.3" r="3.5"/><text x="528.4" y="481.3" text-anchor="start">Nice</text></g><g class=""><circle data-repere cx="330.7" cy="53.6" r="3.5"/><text x="321.7" y="57.6" text-anchor="end">Lille</text></g><g class=""><circle data-repere cx="171.3" cy="409" r="3.5"/><text x="162.3" y="413" text-anchor="end">Bordeaux</text></g><g class=""><circle data-repere cx="523.2" cy="175.3" r="3.5"/><text x="532.2" y="179.3" text-anchor="start">Strasbourg</text></g><g class=""><circle data-repere cx="137" cy="259.6" r="3.5"/><text x="128" y="263.6" text-anchor="end">Nantes</text></g><g class=""><circle data-repere cx="258.6" cy="488.3" r="3.5"/><text x="249.60000000000002" y="492.3" text-anchor="end">Toulouse</text></g><g class="carte-loin"><circle data-repere cx="381.5" cy="39.4" r="3.5"/><text x="390.5" y="43.4" text-anchor="start">Bruxelles</text></g><g class="carte-loin"><circle data-repere cx="463.2" cy="325.2" r="3.5"/><text x="472.2" y="329.2" text-anchor="start">Genève</text></g><g class="carte-loin"><circle data-repere cx="453.7" cy="101.6" r="3.5"/><text x="462.7" y="105.6" text-anchor="start">Luxembourg</text></g><g class="carte-loin"><circle data-repere cx="597.2" cy="363.2" r="3.5"/><text x="588.2" y="367.2" text-anchor="end">Milan</text></g><g class="carte-loin"><circle data-repere cx="554.4" cy="77.6" r="3.5"/><text x="563.4" y="81.6" text-anchor="start">Francfort</text></g>
     <text class="carte-paris" x="312.1" y="151.5">Paris</text>
   </g>
 </svg></div>

@@ -1,6 +1,6 @@
 /* Effets propres à Platinum Paris. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -8,16 +8,53 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const ST = () => window.ScrollTrigger;
 const fr = document.documentElement.lang === 'fr';
 
-/* ——— Reflet chrome : une lumière froide glisse sur la photo de l'ouverture, puis repasse seule toutes les 7 s. ——— */
+/* ——— Une : une lumière froide glisse sur la photo de l'ouverture et repasse seule ; à la souris, elle suit le pointeur,
+   et la photo glisse un peu dans son cadre (sur la peinture laquée, comme un reflet qu'on déplace). ——— */
 function refletChrome() {
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   $$('[data-effet="reflet-chrome"]').forEach((el) => {
+    const cadre = el.parentElement, photo = cadre.querySelector('.une-media');
     const cycle = 6, passe = 4.8;
+    const st = { x: -60, cible: null, px: 0, py: 0, tx: 0, ty: 0 };
+    if (fine && photo) {
+      el.dataset.souris = ''; photo.dataset.souris = '';
+      cadre.addEventListener('pointermove', (e) => {
+        const r = cadre.getBoundingClientRect();
+        const u = (e.clientX - r.left) / r.width, v = (e.clientY - r.top) / r.height;
+        st.cible = -60 + 120 * u; st.tx = (0.5 - u) * 16; st.ty = (0.5 - v) * 12;
+      });
+      cadre.addEventListener('pointerleave', () => { st.cible = null; st.tx = 0; st.ty = 0; });
+    }
     boucle(el, (dt, t) => {
-      const p = (t % cycle) / passe;
-      const x = p >= 1 ? 60 : -60 + 120 * (p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2);
-      el.style.transform = `translate3d(${x.toFixed(2)}%, 0, 0)`;
+      const k = 1 - Math.exp(-dt * 6);
+      if (st.cible === null) {
+        const p = (t % cycle) / passe;
+        const auto = p >= 1 ? 60 : -60 + 120 * (p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2);
+        st.x = Math.abs(auto - st.x) > 40 ? auto : st.x + (auto - st.x) * Math.min(1, k * 3);
+      } else st.x += (st.cible - st.x) * k;
+      el.style.transform = `translate3d(${st.x.toFixed(2)}%, 0, 0)`;
+      if (photo) {
+        st.px += (st.tx - st.px) * k; st.py += (st.ty - st.py) * k;
+        if (Math.abs(st.px) > .01 || Math.abs(st.py) > .01 || st.tx) photo.style.transform = `translate3d(${st.px.toFixed(2)}px, ${st.py.toFixed(2)}px, 0)`;
+      }
     });
   });
+}
+
+/* ——— Engagements : demandé maintenant, répondu au plus tard deux heures après (heure de Paris, en direct). ——— */
+function delaiDevis() {
+  const debut = $('[data-delai-debut]'), fin = $('[data-delai-fin]'), plein = $('[data-effet="delai-devis"]');
+  if (!debut) return;
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hour12: false });
+  const ecrire = (d) => { const [h, m] = fmt.format(d).split(':'); return fr ? `${+h} h ${m}` : `${h}:${m}`; };
+  const maj = () => { const n = new Date(); debut.textContent = ecrire(n); fin.textContent = ecrire(new Date(n.getTime() + 2 * 3600e3)); };
+  maj(); setInterval(maj, 30e3);
+  if (gsap && ST() && plein) {
+    const voiture = plein.parentElement.querySelector('.delai-voiture');
+    gsap.timeline({ scrollTrigger: { trigger: plein.closest('.delai'), start: 'top 85%', end: 'bottom 45%', scrub: .6 } })
+      .fromTo(plein, { scaleX: 0 }, { scaleX: 1, ease: 'none' }, 0)
+      .fromTo(voiture, { left: '0%' }, { left: '100%', ease: 'none' }, 0);
+  }
 }
 
 /* ——— Le moment : l'horloge de bord. Chaque heure est un mois ; l'aiguille se tourne à la souris, au doigt
@@ -44,7 +81,10 @@ function horloge() {
     st.mois = m;
     articles.forEach((ar) => { ar.hidden = +ar.dataset.moisPanneau !== m; });
     const ar = articles.find((x) => +x.dataset.moisPanneau === m);
-    if (ar) gsap.fromTo(ar.querySelectorAll('.mois-nom, li, .mois-vide, .mois-souvenir, .bouton'), { y: 14 }, { y: 0, duration: .45, stagger: .04, ease: 'power3.out', overwrite: true });
+    if (ar) {
+      gsap.fromTo(ar.querySelector('.mois-nom'), { yPercent: 55, clipPath: 'inset(0% -5% 100% -5%)' }, { yPercent: 0, clipPath: 'inset(-20% -5% -20% -5%)', duration: .5, ease: 'power3.out', overwrite: true });
+      gsap.fromTo(ar.querySelectorAll('li, .mois-vide, .mois-souvenir, .bouton'), { y: 14 }, { y: 0, duration: .45, stagger: .04, ease: 'power3.out', overwrite: true, delay: .05 });
+    }
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.choisirMois === m)));
     points.forEach((p) => p.classList.toggle('courant', +p.dataset.mois === m));
     const b = boutons.find((x) => +x.dataset.choisirMois === m);
@@ -309,6 +349,7 @@ function arriveeUne(tl, t0) {
 demarrer({
   preparer() {
     refletChrome();
+    delaiDevis();
     horloge();
     flotte();
     ondeBoulogne();
@@ -324,6 +365,7 @@ demarrer({
     if (!gsap) return null;
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
     tl.fromTo('.ouverture-trait', { scaleX: 0 }, { scaleX: 1, duration: .6 }, .05)
+      .fromTo('.ouverture-reflet', { xPercent: -100 }, { xPercent: 100, duration: .9, ease: 'power2.inOut' }, .1)
       .to('.ouverture-ligne, .ouverture-trait', { opacity: 0, duration: .3 }, .85);
     versObjet(tl, { a: 1.0 });
     arriveeUne(tl, 1.5);

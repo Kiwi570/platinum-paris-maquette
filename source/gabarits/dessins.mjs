@@ -61,7 +61,9 @@ export function carteZones(c) {
   <g class="carte-onde" data-effet="onde-boulogne"><circle cx="${b[0]}" cy="${b[1]}" r="10"/><circle cx="${b[0]}" cy="${b[1]}" r="10"/></g>
   <g class="carte-points">
     <circle class="point-base" cx="${b[0]}" cy="${b[1]}" r="6" data-repere/>
-    ${villes.map(([k, nom, cote]) => html`<g><circle data-repere cx="${p[k][0]}" cy="${p[k][1]}" r="3.5"/><text x="${p[k][0] + (cote === 'd' ? 9 : -9)}" y="${p[k][1] + 4}" text-anchor="${cote === 'd' ? 'start' : 'end'}">${nom}</text></g>`)}
+    ${villes.map(([k, nom, cote]) => html`<g><circle data-repere cx="${p[k][0]}" cy="${p[k][1]}" r="3.5"/><text class="etiquette-detail" x="${p[k][0] + (cote === 'd' ? 9 : -9)}" y="${p[k][1] + 4}" text-anchor="${cote === 'd' ? 'start' : 'end'}">${nom}</text></g>`)}
+    <text class="etiquette-groupe" x="${p.megeve[0] - 16}" y="${p.megeve[1] + 2}" text-anchor="end">${c.s('zones.alpes')}</text>
+    <text class="etiquette-groupe" x="${p.sttropez[0] - 18}" y="${p.sttropez[1] + 34}" text-anchor="end">${c.s('zones.riviera')}</text>
     <text class="carte-paris" x="${b[0] + 12}" y="${b[1] - 10}">${c.s('zones.paris')}</text>
     ${dest.map((x) => html`<g class="carte-loin"><circle data-repere cx="${x.x}" cy="${x.y}" r="3.5"/><text x="${x.x + (x.x > 300 ? -9 : 9)}" y="${x.y + (x.y < 40 ? 16 : -10)}" text-anchor="${x.x > 300 ? 'end' : 'start'}">${x.nom}</text></g>`)}
   </g>
@@ -75,7 +77,7 @@ export function carteRoutes(c) {
   const loin = ['bruxelles', 'geneve', 'luxembourg', 'milan', 'francfort'];
   const pa = pts.paris;
   const courbe = (z, k) => { const mx = (pa[0] + z[0]) / 2, my = (pa[1] + z[1]) / 2; const dx = z[0] - pa[0], dy = z[1] - pa[1]; return `M${pa[0]} ${pa[1]} Q${(mx - dy * k).toFixed(1)} ${(my + dx * k).toFixed(1)} ${z[0]} ${z[1]}`; };
-  const cote = (k) => (['nantes', 'bordeaux', 'toulouse', 'lille'].includes(k) ? 'g' : 'd');
+  const cote = (k) => (['nantes', 'bordeaux', 'toulouse', 'lille', 'milan'].includes(k) ? 'g' : 'd');
   return html`<svg class="carte carte-routes-fr" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="carte-routes-titre">
   <title id="carte-routes-titre">${c.s('chauffeur.routes.carteAlt')}</title>
   <path class="carte-voisins" d="${autres}"/>

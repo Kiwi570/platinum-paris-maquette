@@ -149,6 +149,12 @@
       "e3": {
         "titre": "Sécurité et confidentialité",
         "texte": "Un transport discret, du personnel choisi avec soin, et votre vie privée respectée."
+      },
+      "delai": {
+        "titre": "Demandé maintenant, répondu avant",
+        "maintenant": "Maintenant",
+        "avant": "Réponse au plus tard",
+        "note": "Heure de Paris, calculée en direct."
       }
     },
     "zones": {
@@ -191,7 +197,8 @@
         "annee": "2026",
         "nom": "Parmi les entreprises les plus admirées à suivre",
         "par": "BizTech Outlook"
-      }
+      },
+      "trophee": "Le trophée des European Travel Awards 2026 au nom de Platinum Paris"
     },
     "appel": {
       "titre": "Dites-nous où, quand et combien.",
@@ -211,7 +218,9 @@
     "londres": "Londres",
     "newyork": "New York",
     "milan": "Milan",
-    "dubai": "Dubaï"
+    "dubai": "Dubaï",
+    "alpes": "Alpes",
+    "riviera": "Côte d'Azur"
   },
   "villes": {
     "lyon": "Lyon",

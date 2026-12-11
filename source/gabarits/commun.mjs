@@ -146,6 +146,7 @@ ${voile(c)}
   <p class="ouverture-nom">${c.site.nom}</p>
   <span class="ouverture-trait"></span>
   <p class="ouverture-ligne">${c.t('commun.introLigne')}</p>
+  <span class="ouverture-reflet" aria-hidden="true"></span>
 </div>
 <a class="evitement" href="#contenu">${c.t('commun.evitement')}</a>
 ${entete(c)}

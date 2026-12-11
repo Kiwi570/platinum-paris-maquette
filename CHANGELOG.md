@@ -1,5 +1,18 @@
 # Journal des versions · Platinum Paris
 
+## v2 · 11 décembre 2026
+
+Revue complète de l'expérience, page par page, sur ordinateur et sur téléphone.
+
+- Accueil : à la souris, la lumière glisse sur la photo de l'ouverture en suivant le pointeur et la photo bouge légèrement ; la pastille « 24 h/24 » respire ; dans l'horloge, le nom du mois roule à chaque changement, les points du mois courant battent et l'anneau s'allume quand on tient l'aiguille.
+- Accueil : nouveau bloc « Demandé maintenant, répondu avant » (heure de Paris en direct, réponse au plus tard deux heures après), trophée des European Travel Awards 2026 à côté des distinctions.
+- Intro : un reflet traverse le logo.
+- Cartes : sur téléphone, étiquettes lisibles, regroupées en « Alpes » et « Côte d'Azur ».
+- Chauffeur : la Maybach est recadrée sur ses portières ouvertes.
+- Flotte : deux colonnes compactes sur téléphone, cartes qui se soulèvent au survol.
+- Événements : sur téléphone, l'image en bandeau puis le texte ; bandeau de grandes références qui défilent au défilement ; références en pastilles sur téléphone ; tableau des rendez-vous en deux colonnes.
+- Pied de page en deux colonnes sur téléphone ; survols sur les métiers.
+
 ## v1 · 11 décembre 2026
 
 Première version de la maquette, direction « Platine » (fond platine, bandes graphite, accent bordeaux ; Gilda Display et Mulish), en français et en anglais.

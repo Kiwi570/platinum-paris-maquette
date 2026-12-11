@@ -73,7 +73,7 @@ h3 { font-size: clamp(1.25rem, 1.1rem + .5vw, 1.6rem); }
 .une-info { font-weight: 700; margin: 0 0 1.4em; }
 .une-prix { margin: auto 0 0; padding-top: 1em; border-top: 1px solid var(--ligne); font-size: .92rem; color: var(--texte-doux); max-width: 36em; }
 .une-photo { position: relative; min-height: 0; overflow: hidden; border-radius: var(--rayon); isolation: isolate; }
-.une-media { position: absolute; inset: 0; height: 100%; border-radius: 0; }
+.une-media { position: absolute; inset: -14px; height: auto; border-radius: 0; }
 .reflet { position: absolute; inset: -20% -60%; z-index: 1; pointer-events: none; background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, .28) 50%, rgba(255, 255, 255, 0) 60%, transparent 62%); transform: translate3d(-60%, 0, 0); mix-blend-mode: normal; }
 @media (max-width: 760px) {
   .une { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-top: calc(var(--entete-h) + 12px); }
@@ -517,3 +517,91 @@ html:not(.js) .tete-scindee-media { height: calc(100svh - 160px); }
   .tete-plein-texte { padding-top: calc(var(--entete-h) + 30svh); }
 }
 @media (max-width: 760px) and (max-height: 700px) { .tete-plein-texte { padding-top: calc(var(--entete-h) + 6svh); } }
+
+/* ——— v2 ——— */
+@media (max-width: 760px) { .masque-telephone { display: none !important; } }
+/* Pastille « 24 h/24 » qui respire. */
+.pastille--vivante { animation: respire 2.4s ease-in-out infinite; }
+@keyframes respire { 0%, 100% { box-shadow: 0 0 0 4px color-mix(in srgb, #2E8B57 22%, transparent); } 50% { box-shadow: 0 0 0 8px color-mix(in srgb, #2E8B57 0%, transparent); } }
+/* Une : la photo suit un peu la souris (léger glissement), le reflet suit le pointeur. */
+.une-media { will-change: transform; }
+/* Intro : un reflet traverse le logo. */
+.ouverture-reflet { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(100deg, transparent 40%, rgba(233, 234, 236, .14) 50%, transparent 60%); transform: translate3d(-100%, 0, 0); }
+/* Métiers et flotte : survol. */
+.metier-media img, .metier-vedette-media img { transition: transform .8s var(--courbe); }
+@media (hover: hover) and (pointer: fine) {
+  .metier:hover .metier-media img, .metier-vedette:hover .metier-vedette-media img { transform: scale(1.06); }
+  .carte-vehicule, .vehicule { transition: box-shadow .35s var(--courbe), translate .35s var(--courbe); }
+  .carte-vehicule:hover, .vehicule:hover { translate: 0 -4px; box-shadow: 0 18px 40px -24px rgba(20, 23, 28, .45); }
+  .carte-vehicule.convient:hover { box-shadow: inset 0 0 0 2px #8E1B2E, 0 18px 40px -24px rgba(20, 23, 28, .45); }
+}
+/* Horloge : l'anneau s'allume pendant qu'on tient l'aiguille ; les points du mois courant respirent. */
+.horloge-cadran.glisse .cadran-anneau { stroke: #B32A40; stroke-width: 2; }
+.cadran-points circle.courant { transform-box: fill-box; transform-origin: center; animation: point 1.6s ease-in-out infinite; }
+@keyframes point { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.5); } }
+.mois-nom { display: block; }
+.horloge-mois { min-height: clamp(240px, 32svh, 330px); }
+/* Engagements : le délai du devis, en direct. */
+.delai { margin: 0 0 clamp(32px, 4vw, 56px); padding: clamp(20px, 3vw, 32px); background: var(--graphite); color: var(--platine); border-radius: var(--rayon); }
+.delai-titre { font-family: var(--police-titres); font-size: clamp(1.3rem, 1rem + 1vw, 1.9rem); margin: 0 0 18px; }
+.delai-ligne { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: clamp(12px, 2vw, 28px); align-items: center; }
+.delai-bout { margin: 0; display: flex; flex-direction: column; }
+.delai-bout small { color: var(--acier); font-size: .86rem; }
+.delai-bout strong { font-family: var(--police-titres); font-weight: 400; font-size: clamp(1.8rem, 1.2rem + 2vw, 3rem); line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.delai-bout--fin { text-align: right; }
+.delai-piste { position: relative; height: 2px; background: #3A3F47; }
+.delai-plein { position: absolute; inset: 0; background: linear-gradient(90deg, #8E1B2E, #E3A5B0); transform-origin: 0 50%; transform: scaleX(0); }
+.delai-voiture { position: absolute; top: 50%; left: 0; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #E9EAEC; box-shadow: 0 0 0 5px rgba(233, 234, 236, .15); }
+.delai-note { margin: 14px 0 0; font-size: .86rem; color: var(--acier); }
+@media (max-width: 560px) { .delai-ligne { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .delai-piste { grid-column: 1 / -1; grid-row: 2; } }
+/* Distinctions : liste et trophée. */
+.distinctions { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .5fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+.trophee-media { aspect-ratio: 4 / 5; max-width: 360px; justify-self: end; width: 100%; }
+@media (max-width: 760px) { .distinctions { grid-template-columns: minmax(0, 1fr); } .trophee-media { justify-self: start; max-width: 280px; } }
+/* Cartes : sur téléphone, étiquettes plus grandes, regroupées pour les Alpes et la Côte d'Azur. */
+.etiquette-groupe { display: none; }
+@media (max-width: 760px) {
+  .carte-points text { font-size: 24px; stroke-width: 6px; }
+  .carte-points .carte-paris { font-size: 32px; }
+  .carte-zones .etiquette-detail { display: none; }
+  .carte-zones .etiquette-groupe { display: inline; }
+  .carte-routes-fr .carte-points text { font-size: 22px; }
+}
+/* Flotte : deux colonnes compactes sur téléphone. */
+@media (max-width: 640px) {
+  .grille-vehicules { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .carte-vehicule-texte { padding: 10px 12px 12px; }
+  .carte-vehicule h3 { font-size: 1.05rem; }
+  .carte-vehicule-cat { font-size: .8rem; }
+  .carte-vehicule .places { gap: 3px; }
+  .carte-vehicule .places i { width: 7px; height: 7px; }
+  .carte-vehicule .lien-fleche { font-size: .86rem; }
+}
+/* Événements : sur téléphone, l'image en bandeau puis le texte. */
+@media (max-width: 760px) {
+  .tete-plein { display: block; min-height: 0; }
+  .tete-plein::before { display: none; }
+  .tete-plein-media { position: relative; inset: auto; height: 34svh; margin-top: var(--entete-h); z-index: 0; }
+  .tete-plein-texte { padding-top: 20px; padding-bottom: 28px; }
+}
+@media (max-width: 760px) and (max-height: 700px) { .tete-plein-media { height: 26svh; } .tete-plein-texte { padding-top: 14px; } }
+.ruban-refs { padding-block: clamp(36px, 6vw, 80px); background: var(--perle); }
+.ruban-refs p { font-family: var(--police-titres); font-size: clamp(2.6rem, 1.4rem + 5vw, 6.4rem); line-height: 1.15; color: var(--encre); }
+.ruban-refs .ruban-refs-2 { color: #8E1B2E; }
+@media (max-width: 900px) { .tableau-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .tableau-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .tableau-nom { font-size: 1.05rem; padding-left: 14px; } }
+@media (max-width: 560px) {
+  .references-grille ul { display: flex; flex-wrap: wrap; gap: 6px 8px; padding-top: 10px; }
+  .references-grille li { border: 1px solid var(--ligne); border-radius: 999px; padding: 4px 10px; font-size: .88rem; }
+}
+/* Pied de page : deux colonnes sur téléphone. */
+@media (max-width: 760px) {
+  .pied-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 16px; }
+  .pied-grille > div:first-child { grid-column: 1 / -1; }
+}
+.une-media .mention-ia { right: 22px; bottom: 22px; }
+@media (max-width: 760px) and (max-height: 700px) {
+  .tete-plein-media { height: 22svh; }
+  .tete-plein h1 { font-size: 1.9rem; }
+  .tete-plein .tete-actions .bouton--contour { display: none; }
+}

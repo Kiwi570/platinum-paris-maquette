@@ -1,4 +1,4 @@
-# Platinum Paris · maquette v1
+# Platinum Paris · maquette v2
 
 Maquette de démonstration du nouveau site de Platinum Paris (chauffeur privé, conciergerie et coordination de sécurité, Boulogne-Billancourt), en français et en anglais.
 Adresse prévue : https://platinum-paris-maquette.vercel.app

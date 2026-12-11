@@ -149,6 +149,12 @@
       "e3": {
         "titre": "Security and confidentiality",
         "texte": "Discreet transport, carefully chosen staff, and your privacy respected."
+      },
+      "delai": {
+        "titre": "Asked now, answered before",
+        "maintenant": "Now",
+        "avant": "Answer at the latest",
+        "note": "Paris time, computed live."
       }
     },
     "zones": {
@@ -191,7 +197,8 @@
         "annee": "2026",
         "nom": "One of the Most Admired Companies to Watch",
         "par": "BizTech Outlook"
-      }
+      },
+      "trophee": "The European Travel Awards 2026 trophy bearing the Platinum Paris name"
     },
     "appel": {
       "titre": "Tell us where, when and how many.",
@@ -211,7 +218,9 @@
     "londres": "London",
     "newyork": "New York",
     "milan": "Milan",
-    "dubai": "Dubai"
+    "dubai": "Dubai",
+    "alpes": "Alps",
+    "riviera": "Riviera"
   },
   "villes": {
     "lyon": "Lyon",

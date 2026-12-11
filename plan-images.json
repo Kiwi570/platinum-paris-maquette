@@ -168,7 +168,11 @@
   "ratio": "16:10",
   "mobile": "4:3",
   "zone_texte": "gauche",
-  "page": "chauffeur"
+  "page": "chauffeur",
+  "cadrage": [
+   72,
+   55
+  ]
  },
  {
   "source": "recu/tailored-transport-2.jpg",
@@ -335,11 +339,20 @@
   "source": "recu/grok/evenements-tapis.jpg",
   "nom": "grok/evenements-tapis",
   "role": "ouverture",
-  "mobile": true,
+  "mobile": "4:3",
   "zone_texte": "gauche",
   "page": "evenements",
   "beaute": 5,
   "alt": "Un tapis bordeaux la nuit, une invitée descend d'une voiture noire",
   "alt_en": "A burgundy carpet at night, a guest steps out of a black car"
+ },
+ {
+  "source": "recu/european-travel-awards-2026.png",
+  "nom": "trophee-2026",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Le trophée des European Travel Awards 2026 au nom de Platinum Paris",
+  "alt_en": "The European Travel Awards 2026 trophy bearing the Platinum Paris name"
  }
 ]

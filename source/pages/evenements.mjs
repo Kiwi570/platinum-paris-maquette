@@ -16,6 +16,10 @@ const REFS = {
   salons: ['Salon du Bourget', 'Salon du Bourget 2025 · The Dionne Company', 'Eurosatory', 'Euronaval', "Mondial de l'Auto", 'MIPIM'],
   culture: ['Paris Fashion Week', 'Festival de Cannes', 'Cannes Lions', 'KAYALI', 'OTR II · Jay-Z et Beyoncé, Stade de France', 'Commémorations du Débarquement'],
 };
+const RUBAN = [
+  ['Jeux olympiques de Paris 2024', 'G7 Biarritz 2019', 'Roland-Garros', 'NBA Paris Game 2025', 'Festival de Cannes'],
+  ['Paris Fashion Week', 'UNESCO', 'Grand Prix de Monaco', 'OCDE', 'Salon du Bourget'],
+];
 const REFS_EN = { 'Jeux olympiques de Paris 2024': 'Paris 2024 Olympic Games', 'Coupe du monde de rugby 2023': 'Rugby World Cup 2023', 'Finale de la Ligue des champions 2022': 'Champions League final 2022', 'Fédération ivoirienne de football': 'Ivorian Football Federation', 'Coupe du monde féminine 2019': "Women's World Cup 2019", 'OCDE': 'OECD', 'Délégations du PNUD': 'UNDP delegations', 'XIXe Sommet de la Francophonie': '19th Francophonie Summit', "Sommet pour l'action sur l'IA": 'AI Action Summit', 'Salon du Bourget': 'Paris Air Show', 'Salon du Bourget 2025 · The Dionne Company': 'Paris Air Show 2025 · The Dionne Company', "Mondial de l'Auto": 'Paris Motor Show', 'Festival de Cannes': 'Cannes Film Festival', 'OTR II · Jay-Z et Beyoncé, Stade de France': 'OTR II · Jay-Z and Beyoncé, Stade de France', 'Commémorations du Débarquement': 'D-Day commemorations', 'Grand Prix de Monaco': 'Monaco Grand Prix', '24 Heures du Mans': '24 Hours of Le Mans', '24 Heures du Mans 2025': '24 Hours of Le Mans 2025' };
 
 export default (c) => {
@@ -50,6 +54,11 @@ export default (c) => {
       ${Object.entries(RDV).map(([k, l]) => html`<div class="tableau-col"><p class="tableau-titre">${c.t('evenements.rendezvous.' + k)}</p><ul>${l.map((n) => html`<li class="tableau-nom" data-effet="rendez-vous-qui-s-allument">${tr(n)}</li>`)}</ul></div>`)}
     </div>
   </div>
+</section>
+
+<section class="ruban-refs" data-fx="mots-geants" data-fx-force="22" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>
+  <p data-fx-rangee>${RUBAN[0].map(tr).join(' · ')} · ${RUBAN[0].map(tr).join(' · ')} ·</p>
+  <p data-fx-rangee data-sens="-1" class="ruban-refs-2">${RUBAN[1].map(tr).join(' · ')} · ${RUBAN[1].map(tr).join(' · ')} ·</p>
 </section>
 
 <section class="references conteneur" id="references">
